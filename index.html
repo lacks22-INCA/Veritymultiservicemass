@@ -413,7 +413,6 @@
         return;
       }
 
-      // Client-side size check
       if (fileInput && fileInput.files) {
         for (var i = 0; i < fileInput.files.length; i++) {
           if (fileInput.files[i].size > MAX_FILE_SIZE) {
