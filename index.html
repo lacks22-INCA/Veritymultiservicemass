@@ -1,489 +1,1060 @@
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Plumbing, roofing, insulation, cleaning and laundry, and bathroom, kitchen and basement projects in Massachusetts. English, Español, Português, 中文.">
-<style>:root{color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}img{max-width:100%}[hidden]{display:none!important}</style>
-<link rel="canonical" href="https://veritymultiservicemass.com/">
-<meta property="og:url" content="https://veritymultiservicemass.com/">
-<meta property="og:title" content="Verity Multiservices Massachusetts">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 38 38%27%3E%3Crect width=%2738%27 height=%2738%27 rx=%278%27 fill=%27%230f3a63%27/%3E%3Cpath d=%27M8 10l11 19 11-19%27 fill=%27none%27 stroke=%27%23ffc21a%27 stroke-width=%275%27/%3E%3C/svg%3E">
-<title>Verity Multiservices Massachusetts</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..850&family=Public+Sans:wght@400;600;700&display=swap">
+<meta name="description" content="Verity Multiservice Massachusetts: plumbing, roofing, insulation, cleaning, laundry, and home improvement services. English, Spanish, Portuguese and Chinese.">
+<meta name="theme-color" content="#102b46">
+<title>Verity Multiservice | Massachusetts Home Services</title>
+
 <style>
-/* Layout: sticky header, split hero, service cards with colour tags like trade pipe markers, work-order style request form */
-:root{--bg:#f7f9fb;--surface:#ffffff;--fg:#122033;--muted:#4f6073;--line:#d5dee8;--brand:#0f3a63;--brand-fg:#ffffff;--accent:#ffc21a;--accent-fg:#1c1600;
---c1:#1668c4;--c2:#c28a00;--c3:#0c8a86;--c4:#b0432f;--c5:#6a5a46;--c6:#2f8a43;--c7:#6b4fb3;
---display:'Archivo','Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;--body:'Public Sans','PingFang SC','Microsoft YaHei',system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1420;--surface:#142033;--fg:#e8eef6;--muted:#a7b6c9;--line:#2a3b54;--brand:#8fc2f2;--brand-fg:#08182a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0c1420;--surface:#142033;--fg:#e8eef6;--muted:#a7b6c9;--line:#2a3b54;--brand:#8fc2f2;--brand-fg:#08182a;color-scheme:dark}
+:root {
+  --navy:#102b46;
+  --blue:#1769aa;
+  --blue2:#2386cf;
+  --gold:#f0b94b;
+  --ink:#1c2937;
+  --muted:#687789;
+  --light:#f4f7fa;
+  --white:#fff;
+  --border:#e1e7ed;
+  --green:#168454;
+  --shadow:0 12px 35px rgba(16,43,70,.10);
+  --radius:17px;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 var(--body)}
-h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
-h1{font-size:clamp(2.1rem,6vw,3.8rem);font-weight:850;font-stretch:110%}
-h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:750}
-p{margin:0}
-a{color:inherit}
-.wrap{max-width:72rem;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-:focus-visible{outline:3px solid var(--c1);outline-offset:2px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--surface);border-bottom:1px solid var(--line)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:12;background:var(--surface)}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.25rem;padding-block:.65rem}
-.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--display);font-weight:850;font-size:1.25rem;font-stretch:115%;margin-right:auto;line-height:1.1}
-.logo small{display:block;font:600 .72rem var(--body);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
-nav{display:flex;gap:1rem;font-weight:600;font-size:.95rem}
-nav a{text-decoration:none}nav a:hover{text-decoration:underline}
-.langs{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.seg{font:600 .9rem var(--body);background:none;border:0;color:var(--fg);padding:.45rem .7rem;cursor:pointer;min-height:40px}
-.seg[aria-pressed="true"]{background:var(--brand);color:var(--brand-fg)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.6rem 1.15rem;border-radius:6px;border:2px solid var(--brand);background:transparent;color:var(--brand);font:700 1rem var(--body);text-decoration:none;cursor:pointer;text-align:center}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding-block:3rem}
-.hero p{font-size:1.2rem;color:var(--muted);margin-top:1rem;max-width:34rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
-.photo{position:relative;aspect-ratio:4/3;width:100%;background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--line) 45%,transparent) 14px 15px),var(--surface);border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--muted);font-size:.9rem;font-weight:600;overflow:hidden}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.photo.filled{border:0;padding:0}
-section.block{padding-block:3rem}
-.head{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:end;margin-bottom:1.5rem}
-.head p{color:var(--muted);margin-top:.5rem;max-width:40rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1.25rem}
-.card{background:var(--surface);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:8px;padding:1.1rem;display:flex;flex-direction:column;gap:.75rem;min-width:0}
-.card ul{margin:0;padding-left:1.1rem;color:var(--muted)}
-.card .btn{margin-top:auto}
-.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.25rem}
-.steps li{counter-increment:s;border-top:3px solid var(--brand);padding-top:.8rem}
-.steps li::before{content:counter(s);font:850 2rem var(--display);color:var(--brand)}
-.steps p{color:var(--muted)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:1rem}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2rem;align-items:start}
-.two>*{min-width:0}
-.warn{border:2px solid var(--c4);border-radius:8px;padding:1rem 1.1rem;background:var(--surface)}
-dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;margin:1rem 0 0}
-dt{font-weight:700}dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
-details{border-bottom:1px solid var(--line);padding:.8rem 0}
-summary{font-weight:700;cursor:pointer}
-details p{color:var(--muted);margin-top:.5rem}
-form{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-label{display:flex;flex-direction:column;gap:.3rem;font-weight:600;font-size:.92rem;min-width:0}
-.full{grid-column:1/-1}
-input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--muted);border-radius:6px;padding:.6rem;min-height:46px;width:100%}
-label.check{flex-direction:row;align-items:flex-start;gap:.6rem;font-weight:400}
-label.check input{width:1.2rem;height:1.2rem;min-height:0;flex:none;margin-top:.2rem}
-.hp{position:absolute;left:-9999px}
-#result{grid-column:1/-1;border-left:0;border:2px solid var(--brand);border-radius:8px;padding:1rem}
-#result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.95rem}
-footer{border-top:1px solid var(--line);background:var(--surface)}
-footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid;gap:.5rem}
-@media (max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-block:2rem}nav{display:none}.logo{margin-right:0;width:100%}}
-@media (max-width:520px){form{grid-template-columns:1fr}header{position:static}}
-.quick{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
-.btn[aria-disabled="true"]{border-style:dashed;border-color:var(--muted);color:var(--muted);background:transparent;cursor:default}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.25rem}
-.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem;display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;min-width:0}
-.tile p{color:var(--muted)}.tile .addr{overflow-wrap:anywhere;user-select:all;color:var(--fg);font-weight:600}
-.photo video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.wrap{width:min(1160px,92%);margin:auto}
+section{padding:76px 0}
+h1,h2,h3{line-height:1.2;margin-top:0;color:var(--navy)}
+h1{font-size:clamp(2.3rem,5vw,4.2rem);letter-spacing:-1.5px}
+h2{font-size:clamp(1.8rem,3vw,2.65rem);letter-spacing:-.5px}
+h3{font-size:1.25rem}
+p{margin-top:0}
+.muted{color:var(--muted)}
+.center{text-align:center}
+.eyebrow{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.section-heading{max-width:720px;margin:0 auto 38px;text-align:center}
+.section-heading p{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border:0;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;transition:.2s}
+.btn:hover{background:var(--navy);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#142b40}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.65);color:white}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.small{font-size:.87rem}
+header{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 3px 16px rgba(0,0,0,.07)}
+.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:1.25rem;color:var(--navy);white-space:nowrap}
+.brand-mark{width:43px;height:43px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900;font-size:1.3rem}
+nav{display:flex;align-items:center;gap:20px}
+nav a{font-size:.9rem;font-weight:700;color:#33485d}
+nav a:hover{color:var(--blue)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.language-select{padding:9px 10px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--navy)}
+.menu-button{display:none;background:var(--navy);color:white;border:0;border-radius:8px;padding:9px 12px;font-size:1.2rem}
+.hero{padding:55px 0 65px;background:linear-gradient(120deg,#edf5fb,#f9fbfd)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+.hero-copy p{font-size:1.12rem;color:#53677b;max-width:580px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.hero-image{position:relative}
+.hero-image img{width:100%;height:440px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.hero-label{position:absolute;bottom:20px;left:20px;background:white;border-radius:12px;padding:13px 17px;box-shadow:var(--shadow);font-weight:800;color:var(--navy)}
+.trust-strip{background:var(--navy);color:white;padding:20px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.trust-item strong{display:block;color:var(--gold);font-size:1.05rem}
+.trust-item span{font-size:.85rem;color:#d5e1ec}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 5px 20px rgba(0,0,0,.035);transition:.2s}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.service-card img{width:100%;height:205px;object-fit:cover}
+.card-content{padding:22px}
+.card-content p{color:var(--muted);font-size:.94rem}
+.card-link{color:var(--blue);font-weight:800;font-size:.9rem}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-photo img{height:410px;width:100%;object-fit:cover;border-radius:20px}
+.check-list{padding:0;list-style:none}
+.check-list li{padding:8px 0}
+.check-list li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.process-card{padding:25px;border:1px solid var(--border);border-radius:14px}
+.process-number{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#e7f2fb;color:var(--blue);font-weight:900;margin-bottom:15px}
+.gallery{background:var(--light)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery-grid img{height:240px;width:100%;object-fit:cover;border-radius:13px;transition:.2s}
+.gallery-grid img:hover{transform:scale(1.015)}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.video-box{background:var(--light);padding:18px;border-radius:14px}
+.video-box video{width:100%;border-radius:10px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info-card{padding:22px;border:1px solid var(--border);border-radius:14px}
+.info-card .symbol{font-size:1.8rem}
+.faq-list{max-width:850px;margin:auto}
+details{padding:18px 0;border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:800;color:var(--navy)}
+details p{margin:12px 0 0;color:var(--muted)}
+.contact{background:var(--light)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.contact-info{background:var(--navy);color:white;padding:30px;border-radius:18px}
+.contact-info h2,.contact-info h3{color:white}
+.contact-info a{color:var(--gold)}
+.contact-info p{color:#d7e3ed}
+form{background:white;border:1px solid var(--border);border-radius:16px;padding:28px;box-shadow:0 7px 25px rgba(0,0,0,.04)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:15px}
+.field.full{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px;color:var(--navy)}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid #ccd6df;border-radius:8px;background:#fff;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(35,134,207,.12)}
+textarea{min-height:125px;resize:vertical}
+input[type=file]{padding:10px;background:#f8fafc}
+.consent{display:flex;align-items:flex-start;gap:10px;font-size:.86rem;color:var(--muted)}
+.consent input{width:auto;margin-top:5px}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:8px}
+.form-error{color:#b42318;font-weight:700;margin-top:12px;display:none}
+.form-success{background:#e9f7ef;color:#17633c;padding:14px;border-radius:9px;margin-bottom:15px}
+.club{background:#fff8e9}
+.club-inner{max-width:850px;margin:auto;text-align:center}
+.club form{max-width:650px;margin:25px auto 0;text-align:left}
+footer{background:#0b2035;color:#d6e0e9;padding:40px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}
+footer h3{color:white}
+footer a{color:#d6e0e9}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:30px;padding-top:20px;font-size:.85rem}
+.back-top{position:fixed;right:18px;bottom:18px;width:45px;height:45px;border-radius:50%;background:var(--blue);color:white;border:0;font-size:1.2rem;z-index:50;box-shadow:var(--shadow)}
+.hidden{display:none!important}
+@media(max-width:900px){
+  nav{gap:11px}
+  nav a{font-size:.82rem}
+  .hero-grid{gap:25px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+  .header-inner{flex-wrap:wrap;padding:12px 0}
+  .menu-button{display:block}
+  .header-actions{margin-left:auto}
+  nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 12px}
+  nav.open{display:flex}
+  nav a{padding:11px 8px;border-top:1px solid var(--border);font-size:.95rem}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-image img{height:300px}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .grid,.process-grid,.info-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid img{height:170px}
+  .video-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:55px 0}
+  form{padding:20px}
+}
+@media(max-width:430px){
+  .form-grid{grid-template-columns:1fr}
+  .field.full{grid-column:auto}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid img{height:145px}
+  .brand{font-size:1.05rem}
+}
 </style>
-
 </head>
+
 <body>
-<header><div class="wrap">
-<a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#0f3a63"/><path d="M8 10l11 19 11-19" fill="none" stroke="#ffc21a" stroke-width="5"/></svg><span>Verity<small>Multiservices Massachusetts</small></span></a>
-<nav><a href="#services" data-t="navServices"></a><a href="#work" data-t="navWork"></a><a href="#videos" data-t="navVideos"></a><a href="#connect" data-t="navPay"></a><a href="#safety" data-t="navSafety"></a><a href="#contact" data-t="navContact"></a></nav>
-<div class="langs" role="group" aria-label="Language"></div>
-</div></header>
 
-<main id="top">
-<div class="hero"><div class="wrap">
-<div><h1 data-t="h1"></h1><p data-t="sub"></p>
-<div class="actions"><a class="btn primary" href="#contact" data-t="cta"></a><a class="btn" href="#services" data-t="see"></a></div>
-<div class="quick" id="quick"></div><p id="heroPhone"></p></div>
-<div class="photo" data-photo="hero"></div>
-</div></div>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="Verity Multiservice home">
+      <span class="brand-mark">V</span>
+      <span>VERITY <span style="color:var(--blue)">MULTISERVICE</span></span>
+    </a>
 
-<section class="block" id="services"><div class="wrap">
-<div class="head"><div><h2 data-t="svcTitle"></h2><p data-t="svcSub"></p></div>
-<div class="langs" role="group" id="audience"><button type="button" class="seg" data-a="home" data-t="forHome"></button><button type="button" class="seg" data-a="biz" data-t="forBiz"></button></div></div>
-<div class="grid" id="cards"></div>
-</div></section>
+    <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
 
-<section class="block"><div class="wrap"><div class="head"><h2 data-t="howTitle"></h2></div><ol class="steps" id="steps"></ol></div></section>
+    <nav id="mainNav">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
 
-<section class="block" id="work"><div class="wrap"><div class="head"><div><h2 data-t="workTitle"></h2><p data-t="workSub"></p></div></div><div class="gallery" id="gallery"></div></div></section>
+    <div class="header-actions">
+      <select class="language-select" id="languageSelect" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="pt">Português</option>
+        <option value="zh">中文</option>
+      </select>
+    </div>
+  </div>
+</header>
 
-<section class="block" id="videos"><div class="wrap"><div class="head"><div><h2 data-t="vidTitle"></h2><p data-t="vidSub"></p></div></div><div class="tiles" id="vids"></div></div></section>
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow" data-i18n="heroEyebrow">Your home. Our commitment.</div>
+      <h1 data-i18n="heroTitle">Reliable Home Services, All in One Place.</h1>
+      <p data-i18n="heroText">From plumbing and roofing to cleaning, insulation, laundry and home improvement, Verity Multiservice helps Massachusetts homeowners and businesses get projects done with confidence.</p>
+      <div class="hero-buttons">
+        <a class="btn" href="#contact" data-i18n="heroButton">Request a Free Estimate</a>
+        <a class="btn outline" style="background:var(--navy)" href="#services" data-i18n="servicesButton">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="photos/Complete Home Improvement Services Collage (1).png" alt="Verity Multiservice home improvement services" onerror="this.src='photos/Complete%20Home%20Improvement%20Services%20Collage.png'">
+      <div class="hero-label" data-i18n="heroLabel">Serving Massachusetts</div>
+    </div>
+  </div>
+</section>
 
-<section class="block" id="connect"><div class="wrap"><div class="head"><h2 data-t="conTitle"></h2></div><div class="tiles">
-<div class="tile"><h3 data-t="payTitle"></h3><p data-t="paySub"></p><div id="payBtn"></div><p data-t="paySafe"></p></div>
-<div class="tile"><h3 data-t="callTitle"></h3><p data-t="callSub"></p><div id="videoBtn"></div></div>
-<div class="tile"><h3 data-t="mailTitle"></h3><p data-t="mailSub"></p><p class="addr" id="mailAddr"></p><div id="mailBtn"></div></div>
-</div></div></section>
-
-<section class="block" id="safety"><div class="wrap two">
-<div><h2 data-t="safeTitle"></h2><p data-t="safeSub" style="margin-top:.6rem"></p><dl id="licenses"></dl><p class="warn" data-t="emergency" style="margin-top:1.25rem"></p></div>
-<div><h2 data-t="faqTitle"></h2><div id="faq"></div></div>
-</div></section>
-
-<section class="block" id="contact"><div class="wrap two">
-<div><h2 data-t="contactTitle"></h2><p data-t="contactSub" style="margin-top:.6rem"></p><dl id="info"></dl></div>
-
-<form id="form" method="POST" enctype="multipart/form-data">
-
-<input type="hidden" name="_subject" value="New Quote Request - Verity Multiservices">
-<input type="hidden" name="_template" value="table">
-
-<label><span data-t="fName"></span><input id="name" name="Customer Name" autocomplete="name" required maxlength="80"></label>
-
-<label><span data-t="fPhone"></span><input id="phone" name="Phone" type="tel" autocomplete="tel" required maxlength="30"></label>
-
-<label><span data-t="fEmail"></span><input id="email" name="Email" type="email" autocomplete="email" maxlength="120"></label>
-
-<label><span data-t="fTown"></span><input id="town" name="City or Town" autocomplete="address-level2" maxlength="80"></label>
-<label>
-  <span data-t="fService"></span>
-  <select id="service" required></select>
-</label>
-
-<label>
-  <span data-t="fType"></span>
-  <select id="ptype"></select>
-</label>
-
-<input type="hidden" id="serviceEmail" name="Service Requested">
-<input type="hidden" id="propertyEmail" name="Property Type">
-
-<label class="full"><span data-t="fMsg"></span><textarea id="msg" name="Project Description" rows="4" maxlength="1500"></textarea></label>
-
-<label class="full">
-<span>Upload Photos or Videos (Optional)</span>
-<input
-  type="file"
-  id="attachments"
-  name="attachments"
-  accept="image/*,video/*"
-  multiple
->
-<small>Attach pictures or videos of your project. Maximum combined size: 10 MB.</small>
-</label>
-
-<label class="check full"><input type="checkbox" id="ok" name="Consent" value="Yes" required><span data-t="consent"></span></label>
-
-<input class="hp" id="website" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-<button class="btn primary full" type="submit" data-t="send"></button>
-
-<p class="full" id="err" role="alert"></p>
-
-<div id="result" hidden role="status">
-<p id="resultText"></p>
-<pre id="summary"></pre>
-<a class="btn primary" id="mailReq" data-t="mailReq"></a>
-<button type="button" class="btn" id="copy" data-t="copy"></button>
+<div class="trust-strip">
+  <div class="wrap trust-grid">
+    <div class="trust-item"><strong data-i18n="trust1Title">Multiple Services</strong><span data-i18n="trust1Text">One convenient contact</span></div>
+    <div class="trust-item"><strong data-i18n="trust2Title">Customer Focused</strong><span data-i18n="trust2Text">Clear communication</span></div>
+    <div class="trust-item"><strong data-i18n="trust3Title">Massachusetts</strong><span data-i18n="trust3Text">Local service area</span></div>
+    <div class="trust-item"><strong data-i18n="trust4Title">Free Estimates</strong><span data-i18n="trust4Text">Tell us about your project</span></div>
+  </div>
 </div>
 
-</form>
-</div></section>
-<footer><div class="wrap"><p><strong>Verity Multiservices Massachusetts</strong></p><p data-t="privacy"></p><p>© <span id="year"></span> Verity Multiservices Massachusetts</p></div></footer>
+<section id="services">
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="servicesEyebrow">What we do</div>
+      <h2 data-i18n="servicesTitle">Our Services</h2>
+      <p data-i18n="servicesIntro">Practical solutions for residential and commercial properties. Contact us to discuss your project and availability.</p>
+    </div>
+
+    <div class="grid">
+      <article class="service-card">
+        <img src="photos/Friendly Kitchen Plumbing Inspection.png" alt="Plumbing service">
+        <div class="card-content">
+          <h3 data-i18n="plumbingTitle">Plumbing</h3>
+          <p data-i18n="plumbingText">Plumbing repairs, fixture installation, maintenance and plumbing improvement projects.</p>
+          <a class="card-link" href="#contact" data-service="Plumbing" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="photos/Sunset Rooftop Roofing Crew.png" alt="Roofing service">
+        <div class="card-content">
+          <h3 data-i18n="roofingTitle">Roofing</h3>
+          <p data-i18n="roofingText">Roof inspections, repairs, replacement planning and roofing improvement projects.</p>
+          <a class="card-link" href="#contact" data-service="Roofing" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="photos/Installing Pink Fiberglass Insulation.png" alt="Insulation installation">
+        <div class="card-content">
+          <h3 data-i18n="insulationTitle">Insulation</h3>
+          <p data-i18n="insulationText">Insulation improvements to help support comfort and energy efficiency.</p>
+          <a class="card-link" href="#contact" data-service="Insulation" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="photos/Smiling Woman Folding Laundry.png" alt="Cleaning and laundry">
+        <div class="card-content">
+          <h3 data-i18n="cleaningTitle">Cleaning & Laundry</h3>
+          <p data-i18n="cleaningText">Cleaning, laundry and wash-and-fold services for residential and commercial needs.</p>
+          <a class="card-link" href="#contact" data-service="Cleaning and Laundry" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="photos/Collaborative Kitchen Renovation Planning.png" alt="Home renovation planning">
+        <div class="card-content">
+          <h3 data-i18n="renovationTitle">Home Improvement</h3>
+          <p data-i18n="renovationText">Bathroom, kitchen, basement and general home improvement projects.</p>
+          <a class="card-link" href="#contact" data-service="Home Improvement" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="photos/work6.png" alt="Property and maintenance work">
+        <div class="card-content">
+          <h3 data-i18n="propertyTitle">Property Projects</h3>
+          <p data-i18n="propertyText">Discuss maintenance, repairs and custom property improvement needs with our team.</p>
+          <a class="card-link" href="#contact" data-service="Property Project" data-i18n="requestService">Request this service →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <img src="photos/Collaborative Kitchen Renovation Planning.png" alt="Planning a home improvement project">
+    </div>
+    <div>
+      <div class="eyebrow" data-i18n="aboutEyebrow">About Verity</div>
+      <h2 data-i18n="aboutTitle">A Simpler Way to Manage Your Property Projects</h2>
+      <p data-i18n="aboutText">Verity Multiservice brings multiple home and property services together through one convenient point of contact. We focus on understanding your needs, communicating clearly and helping you move your project forward.</p>
+      <ul class="check-list">
+        <li data-i18n="aboutPoint1">Residential and commercial project inquiries</li>
+        <li data-i18n="aboutPoint2">Multiple service categories in one place</li>
+        <li data-i18n="aboutPoint3">Convenient online estimate requests</li>
+        <li data-i18n="aboutPoint4">Multilingual website and customer communication</li>
+      </ul>
+      <a class="btn" href="#contact" data-i18n="aboutButton">Talk About Your Project</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="processEyebrow">How it works</div>
+      <h2 data-i18n="processTitle">Getting Started Is Easy</h2>
+      <p data-i18n="processIntro">Tell us what you need. We will review your request and follow up.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-number">1</div>
+        <h3 data-i18n="step1Title">Submit Your Request</h3>
+        <p data-i18n="step1Text">Complete the contact form with your information and project details. Attach photos or documents if helpful.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-number">2</div>
+        <h3 data-i18n="step2Title">We Review Your Project</h3>
+        <p data-i18n="step2Text">Our team receives your request and reviews the service, property and information you provided.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-number">3</div>
+        <h3 data-i18n="step3Title">We Follow Up</h3>
+        <p data-i18n="step3Text">We contact you to discuss the next steps, availability and estimate details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="galleryEyebrow">Our work</div>
+      <h2 data-i18n="galleryTitle">Project Gallery</h2>
+      <p data-i18n="galleryIntro">A look at home services, property improvements and project inspiration.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="photos/work1.png" alt="Project gallery image 1" loading="lazy">
+      <img src="photos/work2.png" alt="Project gallery image 2" loading="lazy">
+      <img src="photos/work3.png" alt="Project gallery image 3" loading="lazy">
+      <img src="photos/work4.png" alt="Project gallery image 4" loading="lazy">
+      <img src="photos/work5.png" alt="Project gallery image 5" loading="lazy">
+      <img src="photos/work6.png" alt="Project gallery image 6" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="videoEyebrow">See more</div>
+      <h2 data-i18n="videoTitle">Videos & Project Updates</h2>
+      <p data-i18n="videoIntro">You can add your project videos below whenever they are ready.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-box">
+        <h3 data-i18n="video1Title">Project Video 1</h3>
+        <video controls preload="metadata" class="hidden" id="video1"></video>
+        <p class="muted small" id="video1Placeholder" data-i18n="videoPlaceholder">Video coming soon.</p>
+      </div>
+      <div class="video-box">
+        <h3 data-i18n="video2Title">Project Video 2</h3>
+        <video controls preload="metadata" class="hidden" id="video2"></video>
+        <p class="muted small" id="video2Placeholder" data-i18n="videoPlaceholder">Video coming soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="moreEyebrow">Customer convenience</div>
+      <h2 data-i18n="moreTitle">More Ways to Connect</h2>
+      <p data-i18n="moreIntro">We are working to make it easier to communicate and coordinate your project.</p>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="symbol">✉️</div>
+        <h3 data-i18n="emailTitle">Email</h3>
+        <p data-i18n="emailText">Send us your project details through our online request form.</p>
+        <a class="card-link" href="#contact" data-i18n="contactUs">Contact us →</a>
+      </div>
+      <div class="info-card">
+        <div class="symbol">📅</div>
+        <h3 data-i18n="meetingTitle">Schedule a Conversation</h3>
+        <p data-i18n="meetingText">Submit your request and tell us the best time to reach you.</p>
+        <a class="card-link" href="#contact" data-i18n="requestCallback">Request a callback →</a>
+      </div>
+      <div class="info-card">
+        <div class="symbol">💳</div>
+        <h3 data-i18n="paymentTitle">Payment Information</h3>
+        <p data-i18n="paymentText">Payment arrangements can be discussed after your project details are reviewed.</p>
+        <a class="card-link" href="#contact" data-i18n="askUs">Ask us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="about">
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="faqEyebrow">Questions</div>
+      <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary data-i18n="faq1Q">What areas do you serve?</summary>
+        <p data-i18n="faq1A">We serve customers in Massachusetts. Contact us with your town or ZIP code to discuss service availability.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq2Q">How do I request an estimate?</summary>
+        <p data-i18n="faq2A">Complete the contact form on this website. Include your project details and the best way to reach you.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq3Q">Can I attach photos or documents?</summary>
+        <p data-i18n="faq3A">Yes. You can attach photos, videos and supported documents to your request. The combined upload limit is 10 MB.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq4Q">Do you handle commercial projects?</summary>
+        <p data-i18n="faq4A">You can submit residential or commercial project inquiries through the same form.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq5Q">How soon will I receive a response?</summary>
+        <p data-i18n="faq5A">Response times depend on request volume and project details. Please include your preferred contact method.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="club" id="priority">
+  <div class="wrap club-inner">
+    <div class="eyebrow" data-i18n="clubEyebrow">Stay connected</div>
+    <h2 data-i18n="clubTitle">Verity Priority Club</h2>
+    <p data-i18n="clubText">Interested in updates and information about our services? Submit your details below.</p>
+
+    <form id="priorityForm" action="https://formsubmit.co/1cc5f1285056f30eeb49715838ca0749" method="POST">
+      <input type="hidden" name="_subject" value="New Verity Priority Club Registration">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="clubName" data-i18n="nameLabel">Full Name *</label>
+          <input id="clubName" name="Full Name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="clubEmail" data-i18n="emailLabel">Email *</label>
+          <input id="clubEmail" name="Email" type="email" required autocomplete="email">
+        </div>
+        <div class="field full">
+          <label for="clubPhone" data-i18n="phoneLabel">Phone *</label>
+          <input id="clubPhone" name="Phone" type="tel" required autocomplete="tel">
+        </div>
+      </div>
+      <button class="btn" type="submit" data-i18n="clubButton">Join the Priority Club</button>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-heading">
+      <div class="eyebrow" data-i18n="contactEyebrow">Let's get started</div>
+      <h2 data-i18n="contactTitle">Request Your Project Estimate</h2>
+      <p data-i18n="contactIntro">Tell us about your project. Complete the form below and our team will receive your request by email.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2 data-i18n="contactInfoTitle">Contact Verity</h2>
+        <p data-i18n="contactInfoText">For a quote or service inquiry, send us your information using the form. We will follow up using the contact details you provide.</p>
+        <h3 data-i18n="emailTitle">Email</h3>
+        <p><a href="mailto:service_quotes@veritymultiservicemass.com">service_quotes@veritymultiservicemass.com</a></p>
+        <h3 data-i18n="serviceAreaTitle">Service Area</h3>
+        <p data-i18n="serviceAreaText">Massachusetts</p>
+        <h3 data-i18n="hoursTitle">Business Hours</h3>
+        <p data-i18n="hoursText">Please submit your request online. We will follow up regarding availability.</p>
+      </div>
+
+      <!-- MAIN CUSTOMER REQUEST FORM -->
+      <!-- FormSubmit sends submissions to Verityservicemass@gmail.com -->
+      <form id="quoteForm"
+        action="https://formsubmit.co/Verityservicemass@gmail.com"
+        method="POST"
+        enctype="multipart/form-data">
+
+        <input type="hidden" name="_subject" id="emailSubject" value="NEW QUOTE REQUEST - Verity Multiservice">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_replyto" id="replyTo">
+        <input type="hidden" name="Website" value="https://veritymultiservicemass.com">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="customerName" data-i18n="nameLabel">Full Name *</label>
+            <input id="customerName" name="Customer Name" type="text" required maxlength="100" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="customerPhone" data-i18n="phoneLabel">Phone *</label>
+            <input id="customerPhone" name="Phone" type="tel" required maxlength="35" autocomplete="tel">
+          </div>
+
+          <div class="field">
+            <label for="customerEmail" data-i18n="emailLabel">Email *</label>
+            <input id="customerEmail" name="Customer Email" type="email" required maxlength="150" autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="customerTown" data-i18n="townLabel">City or Town *</label>
+            <input id="customerTown" name="City or Town" type="text" required maxlength="100" autocomplete="address-level2">
+          </div>
+
+          <div class="field">
+            <label for="customerAddress" data-i18n="addressLabel">Project Address</label>
+            <input id="customerAddress" name="Project Address" type="text" maxlength="200" autocomplete="street-address">
+          </div>
+
+          <div class="field">
+            <label for="customerService" data-i18n="serviceLabel">Service Needed *</label>
+            <select id="customerService" name="Service Requested" required>
+              <option value="" data-i18n="selectService">Select a service</option>
+              <option value="Plumbing">Plumbing</option>
+              <option value="Roofing">Roofing</option>
+              <option value="Insulation">Insulation</option>
+              <option value="Cleaning and Laundry">Cleaning & Laundry</option>
+              <option value="Home Improvement">Home Improvement</option>
+              <option value="Bathroom Renovation">Bathroom Renovation</option>
+              <option value="Kitchen Renovation">Kitchen Renovation</option>
+              <option value="Basement Project">Basement Project</option>
+              <option value="Property Maintenance">Property Maintenance</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="propertyType" data-i18n="propertyLabel">Property Type *</label>
+            <select id="propertyType" name="Property Type" required>
+              <option value="" data-i18n="selectProperty">Select property type</option>
+              <option value="Residential">Residential</option>
+              <option value="Commercial">Commercial</option>
+              <option value="Rental Property">Rental Property</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="preferredContact" data-i18n="preferredLabel">Preferred Contact Method</label>
+            <select id="preferredContact" name="Preferred Contact Method">
+              <option value="Phone">Phone</option>
+              <option value="Email">Email</option>
+              <option value="Either">Either</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="projectDetails" data-i18n="detailsLabel">Describe Your Project *</label>
+            <textarea id="projectDetails" name="Project Description" required maxlength="5000" placeholder="Please describe the work you need..."></textarea>
+          </div>
+
+          <div class="field full">
+            <label for="attachments" data-i18n="uploadLabel">Upload Photos, Videos or Documents (Optional)</label>
+            <input id="attachments" type="file" name="attachment[]" multiple accept="image/*,video/*,.pdf,.doc,.docx">
+            <p class="form-note" data-i18n="uploadNote">You may attach photos, videos, PDF or Word documents. Maximum combined upload size: 10 MB.</p>
+          </div>
+
+          <div class="field full">
+            <label class="consent">
+              <input type="checkbox" id="consent" name="Customer Consent" value="Yes" required>
+              <span data-i18n="consentText">I agree that Verity Multiservice may contact me about this request. *</span>
+            </label>
+          </div>
+        </div>
+
+        <p class="form-error" id="formError" role="alert"></p>
+
+        <button class="btn" type="submit" id="submitButton" data-i18n="submitButton">Send My Request</button>
+        <p class="form-note" data-i18n="privacyNote">Your information will be used to respond to your service inquiry.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:white;margin-bottom:15px">
+          <span class="brand-mark">V</span>
+          <span style="color:white">VERITY MULTISERVICE</span>
+        </div>
+        <p data-i18n="footerText">Home and property services in Massachusetts. One convenient place to start your next project.</p>
+      </div>
+      <div>
+        <h3 data-i18n="footerLinks">Quick Links</h3>
+        <p><a href="#services" data-i18n="navServices">Services</a></p>
+        <p><a href="#about" data-i18n="navAbout">About</a></p>
+        <p><a href="#gallery" data-i18n="navGallery">Gallery</a></p>
+        <p><a href="#contact" data-i18n="navContact">Contact</a></p>
+      </div>
+      <div>
+        <h3 data-i18n="footerContact">Contact</h3>
+        <p><a href="mailto:service_quotes@veritymultiservicemass.com">service_quotes@veritymultiservicemass.com</a></p>
+        <p>Massachusetts, USA</p>
+        <p><a href="https://veritymultiservicemass.com">veritymultiservicemass.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> Verity Multiservice. <span data-i18n="rights">All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
 
 <script>
-/* =====================================================================
-   EDIT YOUR BUSINESS DETAILS HERE. Leave "" until you have the real value.
-   ===================================================================== */
+/* =========================================================
+   VERITY MULTISERVICE WEBSITE SETTINGS
+   ========================================================= */
+
 const CONFIG = {
-  phone: "",            // e.g. "(617) 555-0123"
-  email: "service_quotes@veritymultiservicemass.com",
-  hours: "",            // e.g. "Mon-Sat 7am-6pm"
-  paymentUrl: "",       // secure payment link from Stripe, Square or PayPal (starts with https://)
-  videoCallUrl: "",     // booking or meeting link (Calendly, Zoom, Google Meet)
-  videos: ["", "", ""], // "videos/job1.mp4" (file next to the site) or a YouTube link
- formEndpoint: "https://formsubmit.co/Verityservicemass@gmail.com",
-  licenses: {           // show only real, current numbers
-    plumbing: "",       // MA plumber / gas fitter license
-    csl: "",            // Construction Supervisor License
-    hic: "",            // Home Improvement Contractor registration
-    insurance: ""       // insurer and policy number
-  },
-  photos: {             // save pictures in a "photos" folder with these names and they appear by themselves
-    hero: "photos/Complete Home Improvement Services Collage (1).png", plumbing: "photos/Friendly Kitchen Plumbing Inspection.png", roofing: "photos/Sunset Rooftop Roofing Crew.png",
-    insulation: "photos/Installing Pink Fiberglass Insulation.png", cleaning: "photos/Smiling Woman Folding Laundry.png", building: "photos/Collaborative Kitchen Renovation Planning.png",
-    work1: "photos/work1.png", work2: "photos/work2.png", work3: "photos/work3.png",
-    work4: "photos/work4.png", work5: "photos/work5.png", work6: "photos/work6.png"
-  }
+  quoteEmail: "Verityservicemass@gmail.com",
+  displayEmail: "service_quotes@veritymultiservicemass.com",
+  website: "https://veritymultiservicemass.com",
+
+  // Add video paths here when you have videos:
+  video1: "",
+  video2: ""
 };
 
-/* =====================================================================
-   TEXT IN EACH LANGUAGE. s = services: [name, description, home list, business list]
-   ===================================================================== */
-const SERVICES = [["plumbing","--c1"],["roofing","--c4"],["insulation","--c2"],["cleaning","--c6"],["building","--c5"]];
-const T = {
-en:{label:"EN",html:"en",
-navVideos:"Videos",navPay:"Pay online",vidTitle:"Videos",vidSub:"See our team and our work.",vid:"Video",watch:"Watch video",conTitle:"Payments, video calls and email",payTitle:"Online payment",paySub:"Pay your invoice or deposit on a secure payment page.",paySafe:"Pay only the amount on your written estimate or invoice. For home improvement work, Massachusetts limits the deposit before work starts, generally to one third of the price. We never ask for gift cards.",payNow:"Pay online",callTitle:"Video call",callSub:"Show us the problem with your phone.",callNow:"Video call",mailTitle:"Email",mailSub:"Send us your questions and photos.",mailNow:"Send email",soon:"coming soon",
-navServices:"Services",navWork:"Our work",navSafety:"Licenses",navContact:"Contact",
-h1:"One call for your home or business in Massachusetts",sub:"One company for plumbing, roofing, insulation, cleaning, laundry, and bathroom, kitchen and basement projects.",cta:"Request an estimate",see:"See services",call:"Call or text",
-svcTitle:"Our services",svcSub:"Choose home or business to see the kind of work we take on.",forHome:"For home",forBiz:"For business",ask:"Request this service",photo:"Photo",
-s:{plumbing:["Plumbing","Repairs, installations and drain work.",["Leaks and clogged drains","Water heaters","Kitchen and bathroom fixtures"],["Restroom and kitchen plumbing","Drain maintenance","Fixtures for new tenant space"]],
-roofing:["Roofing","Repairs and replacement for New England weather.",["Shingle roofs","Leak and storm repairs","Gutters and flashing"],["Flat roofs","Membrane repairs","Roof inspections"]],
-insulation:["Insulation","Insulation and air sealing for New England winters and summers.",["Attic insulation","Wall and basement insulation","Air sealing and drafts"],["Wall and ceiling insulation","Roof insulation","Pipe insulation"]],
-cleaning:["Cleaning and laundry","Regular or one-time cleaning, plus wash and fold laundry.",["House and apartment cleaning","Deep, move-in and move-out cleaning","Wash and fold: ask about pickup and delivery"],["Offices and common areas","After-construction cleanup","Uniforms and linens"]],
-building:["Building projects","Bathrooms, kitchens and basements, remodeled or newly built.",["Bathrooms","Kitchens","Basements"],["Restrooms","Kitchens and break rooms","Basements and storage areas"]]},
-howTitle:"How it works",steps:[["Tell us what you need","Send the form or email us. Photos of the problem help."],["We review and visit","We ask questions and visit the site when needed."],["You get a written estimate","Price and scope in writing before work starts."],["We do the work","We agree on a date and check the result with you."]],
-workTitle:"Our work",workSub:"Photos of recent projects.",
-safeTitle:"Licenses and safety",safeSub:"Massachusetts requires licenses for many of these trades. Ask us to show them before work begins.",
-lic:{plumbing:"Plumbing and gas",csl:"Construction supervisor",hic:"Home improvement registration",insurance:"Insurance"},pending:"Number to be added",
-emergency:"Do you smell gas, see fire or hear a carbon monoxide alarm? Leave the building now and call 911 from outside. Do not wait for a form reply.",
-faqTitle:"Common questions",faq:[["Do you work with both homes and businesses?","Yes. Choose home or business in the form."],["Can I ask for more than one service?","Yes. Pick the main one and describe the others in the message."],["Which languages can I use?","You can write to us in English, Spanish, Portuguese or Chinese."],["Do you help with permits?","Many plumbing, roofing, insulation and building jobs need a permit. Ask us who will apply for it, and make sure your written estimate says so."]],
-contactTitle:"Request an estimate",contactSub:"Tell us about the job. Your name, phone number and service are required.",
-fName:"Your name",fPhone:"Phone",fEmail:"Email (optional)",fTown:"City or town",fService:"Service",fType:"Property",choose:"Choose a service",types:["Home","Business"],fMsg:"What do you need?",consent:"You may contact me about this request.",send:"Send request",
-errReq:"Please add your name, phone number and service, and check the consent box.",errEmail:"Please check the email address.",sent:"Thank you. Your request was sent.",failed:"Your request was not sent. Email it to us, or copy it below.",ready:"Your request has not been sent yet. Email it to us, or copy it below.",copy:"Copy request",copied:"Copied",
-phone:"Phone",email:"Email",hours:"Hours",area:"Service area",toAdd:"To be added",
-areaValue:"Massachusetts",mailReq:"Email this request",
-privacy:"We use the information you send only to respond to your request. Please do not include card numbers, Social Security numbers or passwords."},
+/* =========================================================
+   TRANSLATIONS: ENGLISH, SPANISH, PORTUGUESE, CHINESE
+   ========================================================= */
 
-es:{label:"ES",html:"es",
-navVideos:"Videos",navPay:"Pagar en línea",vidTitle:"Videos",vidSub:"Conozca a nuestro equipo y nuestro trabajo.",vid:"Video",watch:"Ver video",conTitle:"Pagos, videollamadas y correo",payTitle:"Pago en línea",paySub:"Pague su factura o depósito en una página de pago segura.",paySafe:"Pague solo la cantidad de su presupuesto o factura escrita. En mejoras del hogar, Massachusetts limita el depósito antes de empezar, por lo general a un tercio del precio. Nunca pedimos tarjetas de regalo.",payNow:"Pagar en línea",callTitle:"Videollamada",callSub:"Muéstrenos el problema desde su teléfono.",callNow:"Videollamada",mailTitle:"Correo electrónico",mailSub:"Envíenos sus preguntas y fotos.",mailNow:"Enviar correo",soon:"próximamente",
-navServices:"Servicios",navWork:"Trabajos",navSafety:"Licencias",navContact:"Contacto",
-h1:"Una sola llamada para su casa o negocio en Massachusetts",sub:"Una sola empresa para plomería, techos, aislamiento, limpieza, lavandería y proyectos de baños, cocinas y sótanos.",cta:"Pedir presupuesto",see:"Ver servicios",call:"Llame o envíe texto",
-svcTitle:"Nuestros servicios",svcSub:"Elija hogar o negocio para ver los trabajos que hacemos.",forHome:"Hogar",forBiz:"Negocio",ask:"Pedir este servicio",photo:"Foto",
-s:{plumbing:["Plomería","Reparaciones, instalaciones y desagües.",["Fugas y desagües tapados","Calentadores de agua","Accesorios de cocina y baño"],["Plomería de baños y cocinas","Mantenimiento de desagües","Instalaciones para locales nuevos"]],
-roofing:["Techos","Reparación y reemplazo para el clima de Nueva Inglaterra.",["Techos de tejas","Goteras y daños por tormenta","Canaletas y tapajuntas"],["Techos planos","Reparación de membranas","Inspección de techos"]],
-insulation:["Aislamiento","Aislamiento y sellado para los inviernos y veranos de Nueva Inglaterra.",["Aislamiento de ático","Aislamiento de paredes y sótanos","Sellado contra corrientes de aire"],["Aislamiento de paredes y cielos rasos","Aislamiento de techos","Aislamiento de tuberías"]],
-cleaning:["Limpieza y lavandería","Limpieza regular o de una sola vez, además de lavado y doblado de ropa.",["Casas y apartamentos","Limpieza profunda y de mudanza","Lavado y doblado: pregunte por recogida y entrega"],["Oficinas y áreas comunes","Limpieza después de obra","Uniformes y lencería"]],
-building:["Proyectos de construcción","Baños, cocinas y sótanos, remodelados o nuevos.",["Baños","Cocinas","Sótanos"],["Baños para personal y clientes","Cocinas y salas de descanso","Sótanos y áreas de almacén"]]},
-howTitle:"Cómo funciona",steps:[["Díganos qué necesita","Envíe el formulario o escríbanos. Las fotos del problema ayudan."],["Revisamos y visitamos","Hacemos preguntas y visitamos el lugar si es necesario."],["Recibe un presupuesto escrito","Precio y alcance por escrito antes de empezar."],["Hacemos el trabajo","Acordamos una fecha y revisamos el resultado con usted."]],
-workTitle:"Nuestros trabajos",workSub:"Fotos de proyectos recientes.",
-safeTitle:"Licencias y seguridad",safeSub:"Massachusetts exige licencias para muchos de estos oficios. Pida verlas antes de comenzar.",
-lic:{plumbing:"Plomería y gas",csl:"Supervisor de construcción",hic:"Registro de mejoras del hogar",insurance:"Seguro"},pending:"Número por agregar",
-emergency:"¿Huele a gas, ve fuego o escucha la alarma de monóxido de carbono? Salga del edificio ya y llame al 911 desde afuera. No espere respuesta del formulario.",
-faqTitle:"Preguntas frecuentes",faq:[["¿Trabajan con casas y negocios?","Sí. Elija hogar o negocio en el formulario."],["¿Puedo pedir más de un servicio?","Sí. Elija el principal y describa los demás en el mensaje."],["¿En qué idiomas puedo escribir?","En inglés, español, portugués o chino."],["¿Ayudan con los permisos?","Muchos trabajos de plomería, techos, aislamiento y construcción requieren permiso. Pregúntenos quién lo tramita e inclúyalo en el presupuesto escrito."]],
-contactTitle:"Pedir presupuesto",contactSub:"Cuéntenos sobre el trabajo. Nombre, teléfono y servicio son obligatorios.",
-fName:"Su nombre",fPhone:"Teléfono",fEmail:"Correo (opcional)",fTown:"Ciudad o pueblo",fService:"Servicio",fType:"Propiedad",choose:"Elija un servicio",types:["Hogar","Negocio"],fMsg:"¿Qué necesita?",consent:"Pueden contactarme sobre esta solicitud.",send:"Enviar solicitud",
-errReq:"Escriba su nombre, teléfono y servicio, y marque la casilla de permiso.",errEmail:"Revise el correo electrónico.",sent:"Gracias. Su solicitud fue enviada.",failed:"Su solicitud no se envió. Envíela por correo o cópiela abajo.",ready:"Su solicitud todavía no se ha enviado. Envíela por correo o cópiela abajo.",copy:"Copiar solicitud",copied:"Copiado",
-phone:"Teléfono",email:"Correo",hours:"Horario",area:"Área de servicio",toAdd:"Por agregar",
-areaValue:"Massachusetts",mailReq:"Enviar por correo",
-privacy:"Usamos sus datos solo para responder su solicitud. No incluya números de tarjeta, de Seguro Social ni contraseñas."},
+const translations = {
+en: {
+  navHome:"Home",navServices:"Services",navAbout:"About",navGallery:"Gallery",navFaq:"FAQ",navContact:"Contact",
+  heroEyebrow:"Your home. Our commitment.",heroTitle:"Reliable Home Services, All in One Place.",
+  heroText:"From plumbing and roofing to cleaning, insulation, laundry and home improvement, Verity Multiservice helps Massachusetts homeowners and businesses get projects done with confidence.",
+  heroButton:"Request a Free Estimate",servicesButton:"Explore Services",heroLabel:"Serving Massachusetts",
+  trust1Title:"Multiple Services",trust1Text:"One convenient contact",trust2Title:"Customer Focused",trust2Text:"Clear communication",
+  trust3Title:"Massachusetts",trust3Text:"Local service area",trust4Title:"Free Estimates",trust4Text:"Tell us about your project",
+  servicesEyebrow:"What we do",servicesTitle:"Our Services",servicesIntro:"Practical solutions for residential and commercial properties. Contact us to discuss your project and availability.",
+  plumbingTitle:"Plumbing",plumbingText:"Plumbing repairs, fixture installation, maintenance and plumbing improvement projects.",
+  roofingTitle:"Roofing",roofingText:"Roof inspections, repairs, replacement planning and roofing improvement projects.",
+  insulationTitle:"Insulation",insulationText:"Insulation improvements to help support comfort and energy efficiency.",
+  cleaningTitle:"Cleaning & Laundry",cleaningText:"Cleaning, laundry and wash-and-fold services for residential and commercial needs.",
+  renovationTitle:"Home Improvement",renovationText:"Bathroom, kitchen, basement and general home improvement projects.",
+  propertyTitle:"Property Projects",propertyText:"Discuss maintenance, repairs and custom property improvement needs with our team.",
+  requestService:"Request this service →",aboutEyebrow:"About Verity",aboutTitle:"A Simpler Way to Manage Your Property Projects",
+  aboutText:"Verity Multiservice brings multiple home and property services together through one convenient point of contact. We focus on understanding your needs, communicating clearly and helping you move your project forward.",
+  aboutPoint1:"Residential and commercial project inquiries",aboutPoint2:"Multiple service categories in one place",
+  aboutPoint3:"Convenient online estimate requests",aboutPoint4:"Multilingual website and customer communication",
+  aboutButton:"Talk About Your Project",processEyebrow:"How it works",processTitle:"Getting Started Is Easy",
+  processIntro:"Tell us what you need. We will review your request and follow up.",
+  step1Title:"Submit Your Request",step1Text:"Complete the contact form with your information and project details. Attach photos or documents if helpful.",
+  step2Title:"We Review Your Project",step2Text:"Our team receives your request and reviews the service, property and information you provided.",
+  step3Title:"We Follow Up",step3Text:"We contact you to discuss the next steps, availability and estimate details.",
+  galleryEyebrow:"Our work",galleryTitle:"Project Gallery",galleryIntro:"A look at home services, property improvements and project inspiration.",
+  videoEyebrow:"See more",videoTitle:"Videos & Project Updates",videoIntro:"You can add your project videos below whenever they are ready.",
+  video1Title:"Project Video 1",video2Title:"Project Video 2",videoPlaceholder:"Video coming soon.",
+  moreEyebrow:"Customer convenience",moreTitle:"More Ways to Connect",moreIntro:"We are working to make it easier to communicate and coordinate your project.",
+  emailTitle:"Email",emailText:"Send us your project details through our online request form.",contactUs:"Contact us →",
+  meetingTitle:"Schedule a Conversation",meetingText:"Submit your request and tell us the best time to reach you.",requestCallback:"Request a callback →",
+  paymentTitle:"Payment Information",paymentText:"Payment arrangements can be discussed after your project details are reviewed.",askUs:"Ask us →",
+  faqEyebrow:"Questions",faqTitle:"Frequently Asked Questions",
+  faq1Q:"What areas do you serve?",faq1A:"We serve customers in Massachusetts. Contact us with your town or ZIP code to discuss service availability.",
+  faq2Q:"How do I request an estimate?",faq2A:"Complete the contact form on this website. Include your project details and the best way to reach you.",
+  faq3Q:"Can I attach photos or documents?",faq3A:"Yes. You can attach photos, videos and supported documents to your request. The combined upload limit is 10 MB.",
+  faq4Q:"Do you handle commercial projects?",faq4A:"You can submit residential or commercial project inquiries through the same form.",
+  faq5Q:"How soon will I receive a response?",faq5A:"Response times depend on request volume and project details. Please include your preferred contact method.",
+  clubEyebrow:"Stay connected",clubTitle:"Verity Priority Club",clubText:"Interested in updates and information about our services? Submit your details below.",
+  clubButton:"Join the Priority Club",contactEyebrow:"Let's get started",contactTitle:"Request Your Project Estimate",
+  contactIntro:"Tell us about your project. Complete the form below and our team will receive your request by email.",
+  contactInfoTitle:"Contact Verity",contactInfoText:"For a quote or service inquiry, send us your information using the form. We will follow up using the contact details you provide.",
+  serviceAreaTitle:"Service Area",serviceAreaText:"Massachusetts",hoursTitle:"Business Hours",
+  hoursText:"Please submit your request online. We will follow up regarding availability.",
+  nameLabel:"Full Name *",phoneLabel:"Phone *",emailLabel:"Email *",townLabel:"City or Town *",
+  addressLabel:"Project Address",serviceLabel:"Service Needed *",selectService:"Select a service",
+  propertyLabel:"Property Type *",selectProperty:"Select property type",preferredLabel:"Preferred Contact Method",
+  detailsLabel:"Describe Your Project *",uploadLabel:"Upload Photos, Videos or Documents (Optional)",
+  uploadNote:"You may attach photos, videos, PDF or Word documents. Maximum combined upload size: 10 MB.",
+  consentText:"I agree that Verity Multiservice may contact me about this request. *",
+  submitButton:"Send My Request",privacyNote:"Your information will be used to respond to your service inquiry.",
+  footerText:"Home and property services in Massachusetts. One convenient place to start your next project.",
+  footerLinks:"Quick Links",footerContact:"Contact",rights:"All rights reserved.",
+  errorRequired:"Please complete all required fields.",errorFiles:"Your attachments exceed the 10 MB total limit.",
+  errorFileCount:"Please select no more than 5 files.",errorFileType:"One or more files have an unsupported format.",
+  errorEmail:"Please enter a valid email address."
+},
 
-pt:{label:"PT",html:"pt-BR",
-navVideos:"Vídeos",navPay:"Pagar online",vidTitle:"Vídeos",vidSub:"Conheça nossa equipe e nosso trabalho.",vid:"Vídeo",watch:"Ver vídeo",conTitle:"Pagamentos, videochamadas e e-mail",payTitle:"Pagamento online",paySub:"Pague sua fatura ou sinal em uma página de pagamento segura.",paySafe:"Pague apenas o valor do orçamento ou fatura por escrito. Em reformas residenciais, Massachusetts limita o sinal antes do início, em geral a um terço do preço. Nunca pedimos cartões-presente.",payNow:"Pagar online",callTitle:"Videochamada",callSub:"Mostre o problema pelo seu celular.",callNow:"Videochamada",mailTitle:"E-mail",mailSub:"Envie suas perguntas e fotos.",mailNow:"Enviar e-mail",soon:"em breve",
-navServices:"Serviços",navWork:"Trabalhos",navSafety:"Licenças",navContact:"Contato",
-h1:"Uma só ligação para sua casa ou empresa em Massachusetts",sub:"Uma só empresa para encanamento, telhados, isolamento, limpeza, lavanderia e reformas de banheiros, cozinhas e porões.",cta:"Pedir orçamento",see:"Ver serviços",call:"Ligue ou mande mensagem",
-svcTitle:"Nossos serviços",svcSub:"Escolha casa ou empresa para ver os trabalhos que fazemos.",forHome:"Casa",forBiz:"Empresa",ask:"Pedir este serviço",photo:"Foto",
-s:{plumbing:["Encanamento","Consertos, instalações e desentupimento.",["Vazamentos e ralos entupidos","Aquecedores de água","Louças e metais de cozinha e banheiro"],["Banheiros e cozinhas comerciais","Manutenção de drenagem","Instalações para novos pontos"]],
-roofing:["Telhados","Consertos e troca para o clima da Nova Inglaterra.",["Telhados de telha asfáltica","Goteiras e danos de tempestade","Calhas e rufos"],["Telhados planos","Reparo de membranas","Inspeção de telhados"]],
-insulation:["Isolamento térmico","Isolamento e vedação para o inverno e o verão da Nova Inglaterra.",["Isolamento de sótão","Isolamento de paredes e porões","Vedação contra correntes de ar"],["Isolamento de paredes e forros","Isolamento de telhados","Isolamento de tubulações"]],
-cleaning:["Limpeza e lavanderia","Limpeza regular ou avulsa, além de lavar e dobrar roupas.",["Casas e apartamentos","Faxina pesada e de mudança","Lavar e dobrar: pergunte sobre coleta e entrega"],["Escritórios e áreas comuns","Limpeza pós-obra","Uniformes e enxoval"]],
-building:["Obras e reformas","Banheiros, cozinhas e porões, reformados ou novos.",["Banheiros","Cozinhas","Porões"],["Banheiros comerciais","Cozinhas e copas","Porões e áreas de depósito"]]},
-howTitle:"Como funciona",steps:[["Conte o que precisa","Envie o formulário ou escreva para nós. Fotos do problema ajudam."],["Avaliamos e visitamos","Fazemos perguntas e visitamos o local quando necessário."],["Você recebe um orçamento escrito","Preço e escopo por escrito antes de começar."],["Fazemos o serviço","Combinamos a data e conferimos o resultado com você."]],
-workTitle:"Nossos trabalhos",workSub:"Fotos de projetos recentes.",
-safeTitle:"Licenças e segurança",safeSub:"Massachusetts exige licença para muitos desses ofícios. Peça para ver antes do início.",
-lic:{plumbing:"Encanamento e gás",csl:"Supervisor de obras",hic:"Registro de reforma residencial",insurance:"Seguro"},pending:"Número a adicionar",
-emergency:"Sentiu cheiro de gás, viu fogo ou ouviu o alarme de monóxido de carbono? Saia do prédio agora e ligue para o 911 do lado de fora. Não espere resposta do formulário.",
-faqTitle:"Perguntas frequentes",faq:[["Atendem casas e empresas?","Sim. Escolha casa ou empresa no formulário."],["Posso pedir mais de um serviço?","Sim. Escolha o principal e descreva os outros na mensagem."],["Em quais idiomas posso escrever?","Em inglês, espanhol, português ou chinês."],["Vocês ajudam com as licenças de obra (permits)?","Muitos serviços de encanamento, telhado, isolamento e construção precisam de permit. Pergunte quem vai solicitar e inclua isso no orçamento escrito."]],
-contactTitle:"Pedir orçamento",contactSub:"Conte sobre o serviço. Nome, telefone e serviço são obrigatórios.",
-fName:"Seu nome",fPhone:"Telefone",fEmail:"E-mail (opcional)",fTown:"Cidade",fService:"Serviço",fType:"Imóvel",choose:"Escolha um serviço",types:["Casa","Empresa"],fMsg:"Do que você precisa?",consent:"Podem entrar em contato comigo sobre este pedido.",send:"Enviar pedido",
-errReq:"Preencha nome, telefone e serviço, e marque a autorização.",errEmail:"Confira o e-mail.",sent:"Obrigado. Seu pedido foi enviado.",failed:"Seu pedido não foi enviado. Mande por e-mail ou copie abaixo.",ready:"Seu pedido ainda não foi enviado. Mande por e-mail ou copie abaixo.",copy:"Copiar pedido",copied:"Copiado",
-phone:"Telefone",email:"E-mail",hours:"Horário",area:"Área de atendimento",toAdd:"A adicionar",
-areaValue:"Massachusetts",mailReq:"Enviar por e-mail",
-privacy:"Usamos seus dados apenas para responder ao pedido. Não inclua números de cartão, Social Security ou senhas."},
+es: {
+  navHome:"Inicio",navServices:"Servicios",navAbout:"Nosotros",navGallery:"Galería",navFaq:"Preguntas",navContact:"Contacto",
+  heroEyebrow:"Su hogar. Nuestro compromiso.",heroTitle:"Servicios confiables para su hogar, en un solo lugar.",
+  heroText:"Desde plomería y techos hasta limpieza, aislamiento, lavandería y mejoras del hogar, Verity Multiservice ayuda a propietarios y empresas de Massachusetts.",
+  heroButton:"Solicitar presupuesto gratis",servicesButton:"Ver servicios",heroLabel:"Al servicio de Massachusetts",
+  trust1Title:"Múltiples servicios",trust1Text:"Un solo contacto",trust2Title:"Enfoque al cliente",trust2Text:"Comunicación clara",
+  trust3Title:"Massachusetts",trust3Text:"Área de servicio local",trust4Title:"Presupuestos gratis",trust4Text:"Cuéntenos su proyecto",
+  servicesEyebrow:"Lo que hacemos",servicesTitle:"Nuestros servicios",servicesIntro:"Soluciones prácticas para propiedades residenciales y comerciales. Contáctenos para hablar sobre su proyecto.",
+  plumbingTitle:"Plomería",plumbingText:"Reparaciones de plomería, instalación de accesorios y mantenimiento.",
+  roofingTitle:"Techos",roofingText:"Inspecciones, reparaciones y proyectos de mejora de techos.",
+  insulationTitle:"Aislamiento",insulationText:"Mejoras de aislamiento para apoyar la comodidad y eficiencia energética.",
+  cleaningTitle:"Limpieza y lavandería",cleaningText:"Servicios de limpieza, lavandería y lavado y doblado.",
+  renovationTitle:"Mejoras del hogar",renovationText:"Proyectos de baños, cocinas, sótanos y mejoras generales.",
+  propertyTitle:"Proyectos de propiedades",propertyText:"Mantenimiento, reparaciones y mejoras personalizadas.",
+  requestService:"Solicitar este servicio →",aboutEyebrow:"Sobre Verity",aboutTitle:"Una forma más sencilla de administrar sus proyectos",
+  aboutText:"Verity Multiservice reúne diversos servicios para el hogar y propiedades en un solo punto de contacto. Nos enfocamos en comprender sus necesidades y comunicarnos claramente.",
+  aboutPoint1:"Proyectos residenciales y comerciales",aboutPoint2:"Múltiples categorías de servicios",
+  aboutPoint3:"Solicitudes de presupuesto en línea",aboutPoint4:"Sitio web y comunicación multilingües",
+  aboutButton:"Hable sobre su proyecto",processEyebrow:"Cómo funciona",processTitle:"Comenzar es fácil",
+  processIntro:"Cuéntenos qué necesita. Revisaremos su solicitud y nos comunicaremos con usted.",
+  step1Title:"Envíe su solicitud",step1Text:"Complete el formulario con sus datos y detalles del proyecto. Puede adjuntar fotos o documentos.",
+  step2Title:"Revisamos su proyecto",step2Text:"Nuestro equipo recibe su solicitud y revisa la información proporcionada.",
+  step3Title:"Nos comunicamos",step3Text:"Nos comunicaremos para hablar sobre los próximos pasos y el presupuesto.",
+  galleryEyebrow:"Nuestro trabajo",galleryTitle:"Galería de proyectos",galleryIntro:"Servicios para el hogar, mejoras de propiedades e inspiración.",
+  videoEyebrow:"Vea más",videoTitle:"Videos y proyectos",videoIntro:"Puede agregar videos de sus proyectos cuando estén disponibles.",
+  video1Title:"Video del proyecto 1",video2Title:"Video del proyecto 2",videoPlaceholder:"Video próximamente.",
+  moreEyebrow:"Comodidad del cliente",moreTitle:"Más formas de comunicarse",moreIntro:"Queremos facilitar la comunicación y coordinación de su proyecto.",
+  emailTitle:"Correo electrónico",emailText:"Envíenos los detalles de su proyecto mediante nuestro formulario.",contactUs:"Contáctenos →",
+  meetingTitle:"Programar una conversación",meetingText:"Envíe su solicitud e indique el mejor horario para contactarlo.",requestCallback:"Solicitar llamada →",
+  paymentTitle:"Información de pago",paymentText:"Los detalles de pago se pueden conversar después de revisar su proyecto.",askUs:"Consúltenos →",
+  faqEyebrow:"Preguntas",faqTitle:"Preguntas frecuentes",
+  faq1Q:"¿Qué áreas atienden?",faq1A:"Atendemos clientes en Massachusetts. Envíenos su ciudad o código postal para consultar disponibilidad.",
+  faq2Q:"¿Cómo solicito un presupuesto?",faq2A:"Complete el formulario de contacto e incluya los detalles de su proyecto.",
+  faq3Q:"¿Puedo adjuntar fotos o documentos?",faq3A:"Sí. Puede adjuntar fotos, videos y documentos compatibles. El límite total es de 10 MB.",
+  faq4Q:"¿Realizan proyectos comerciales?",faq4A:"Puede enviar solicitudes residenciales o comerciales mediante el mismo formulario.",
+  faq5Q:"¿Cuándo recibiré una respuesta?",faq5A:"El tiempo de respuesta depende del volumen de solicitudes y los detalles del proyecto.",
+  clubEyebrow:"Manténgase conectado",clubTitle:"Club Prioritario Verity",clubText:"¿Desea recibir novedades e información sobre nuestros servicios? Envíe sus datos.",
+  clubButton:"Unirse al club",contactEyebrow:"Comencemos",contactTitle:"Solicite un presupuesto",
+  contactIntro:"Cuéntenos sobre su proyecto. Nuestro equipo recibirá su solicitud por correo electrónico.",
+  contactInfoTitle:"Contacte a Verity",contactInfoText:"Para solicitar un presupuesto o servicio, envíe su información mediante el formulario.",
+  serviceAreaTitle:"Área de servicio",serviceAreaText:"Massachusetts",hoursTitle:"Horario",
+  hoursText:"Envíe su solicitud en línea. Nos comunicaremos sobre la disponibilidad.",
+  nameLabel:"Nombre completo *",phoneLabel:"Teléfono *",emailLabel:"Correo electrónico *",townLabel:"Ciudad o pueblo *",
+  addressLabel:"Dirección del proyecto",serviceLabel:"Servicio solicitado *",selectService:"Seleccione un servicio",
+  propertyLabel:"Tipo de propiedad *",selectProperty:"Seleccione el tipo",preferredLabel:"Método de contacto preferido",
+  detailsLabel:"Describa su proyecto *",uploadLabel:"Adjuntar fotos, videos o documentos (opcional)",
+  uploadNote:"Puede adjuntar fotos, videos, PDF o documentos Word. Tamaño total máximo: 10 MB.",
+  consentText:"Acepto que Verity Multiservice se comunique conmigo sobre esta solicitud. *",
+  submitButton:"Enviar solicitud",privacyNote:"Su información se utilizará para responder a su consulta.",
+  footerText:"Servicios para hogares y propiedades en Massachusetts. Un solo lugar para comenzar su próximo proyecto.",
+  footerLinks:"Enlaces",footerContact:"Contacto",rights:"Todos los derechos reservados.",
+  errorRequired:"Complete todos los campos obligatorios.",errorFiles:"Los archivos adjuntos superan el límite total de 10 MB.",
+  errorFileCount:"Seleccione un máximo de 5 archivos.",errorFileType:"Uno o más archivos tienen un formato no compatible.",
+  errorEmail:"Ingrese un correo electrónico válido."
+},
 
-zh:{label:"中文",html:"zh-CN",
-navVideos:"视频",navPay:"在线支付",vidTitle:"视频",vidSub:"看看我们的团队和工程。",vid:"视频",watch:"观看视频",conTitle:"付款、视频通话与邮件",payTitle:"在线支付",paySub:"在安全的支付页面支付账单或定金。",paySafe:"请只按书面报价或账单上的金额付款。家居装修工程在开工前的定金，麻州规定一般不得超过总价的三分之一。我们绝不要求用礼品卡付款。",payNow:"在线支付",callTitle:"视频通话",callSub:"用手机向我们展示问题。",callNow:"视频通话",mailTitle:"电子邮件",mailSub:"发送您的问题和照片。",mailNow:"发送邮件",soon:"即将开通",
-navServices:"服务项目",navWork:"工程实例",navSafety:"执照",navContact:"联系我们",
-h1:"麻州住宅与商业服务，一个电话搞定",sub:"水管、屋顶、保温隔热、清洁与洗衣，以及浴室、厨房和地下室装修，一家公司全包。",cta:"索取报价",see:"查看服务",call:"电话或短信",
-svcTitle:"服务项目",svcSub:"选择住宅或商业，查看我们承接的工作。",forHome:"住宅",forBiz:"商业",ask:"预约此服务",photo:"照片",
-s:{plumbing:["水管工程","维修、安装和下水道疏通。",["漏水和堵塞","热水器","厨房和卫浴设备"],["商用卫生间和厨房管道","下水道保养","新租户空间安装"]],
-roofing:["屋顶工程","适应新英格兰气候的维修与更换。",["瓦片屋顶","漏水和风暴维修","排水槽和防水板"],["平屋顶","防水膜维修","屋顶检查"]],
-insulation:["保温隔热","适应新英格兰冬夏气候的保温与密封。",["阁楼保温","墙体和地下室保温","密封缝隙、防漏风"],["墙体和天花板保温","屋顶保温","管道保温"]],
-cleaning:["清洁与洗衣","定期或单次清洁，并提供衣物洗涤折叠。",["住宅和公寓清洁","深度清洁与搬家清洁","洗衣折叠：取送服务请咨询"],["办公室和公共区域","装修后清洁","员工制服和布草"]],
-building:["建筑装修","浴室、厨房和地下室的翻新与新建。",["浴室","厨房","地下室"],["商用卫生间","厨房和员工休息室","地下室和储物区"]]},
-howTitle:"服务流程",steps:[["告诉我们您的需求","填写表格或发送邮件。附上问题照片更有帮助。"],["评估与上门","我们了解情况，必要时上门查看。"],["收到书面报价","开工前书面说明价格和工作范围。"],["施工","约定日期，完工后与您一起验收。"]],
-workTitle:"工程实例",workSub:"近期项目照片。",
-safeTitle:"执照与安全",safeSub:"麻州规定许多工种必须持有执照。开工前请要求查看。",
-lic:{plumbing:"水管与燃气",csl:"建筑主管执照",hic:"家居装修注册",insurance:"保险"},pending:"编号待补充",
-emergency:"闻到燃气味、看到火情或一氧化碳报警器响起？请立即离开建筑物，到室外拨打 911。不要等待表格回复。",
-faqTitle:"常见问题",faq:[["住宅和商业都做吗？","都做。请在表格中选择住宅或商业。"],["可以同时预约多项服务吗？","可以。选择主要项目，其他内容写在留言中。"],["可以用哪些语言留言？","英语、西班牙语、葡萄牙语或中文。"],["能协助办理施工许可吗？","许多水管、屋顶、保温和建筑工程需要许可。请询问由谁申请，并写入书面报价。"]],
-contactTitle:"索取报价",contactSub:"请说明工作内容。姓名、电话和服务项目为必填。",
-fName:"姓名",fPhone:"电话",fEmail:"电子邮箱（选填）",fTown:"城市或城镇",fService:"服务项目",fType:"物业类型",choose:"请选择服务",types:["住宅","商业"],fMsg:"您需要什么服务？",consent:"同意就此请求与我联系。",send:"提交请求",
-errReq:"请填写姓名、电话和服务项目，并勾选同意。",errEmail:"请检查电子邮箱。",sent:"谢谢，您的请求已发送。",failed:"请求未发送成功。请通过邮件发给我们，或复制下面内容。",ready:"您的请求尚未发送。请通过邮件发给我们，或复制下面内容。",copy:"复制内容",copied:"已复制",
-phone:"电话",email:"邮箱",hours:"营业时间",area:"服务区域",toAdd:"待补充",
-areaValue:"马萨诸塞州（麻州）",mailReq:"通过邮件发送",
-privacy:"您提供的信息仅用于回复您的请求。请勿填写银行卡号、社会安全号或密码。"}
+pt: {
+  navHome:"Início",navServices:"Serviços",navAbout:"Sobre nós",navGallery:"Galeria",navFaq:"Perguntas",navContact:"Contato",
+  heroEyebrow:"Sua casa. Nosso compromisso.",heroTitle:"Serviços confiáveis para sua casa em um só lugar.",
+  heroText:"De encanamento e telhados a limpeza, isolamento, lavanderia e reformas, a Verity Multiservice ajuda proprietários e empresas de Massachusetts.",
+  heroButton:"Solicitar orçamento grátis",servicesButton:"Ver serviços",heroLabel:"Atendendo Massachusetts",
+  trust1Title:"Vários serviços",trust1Text:"Um contato conveniente",trust2Title:"Foco no cliente",trust2Text:"Comunicação clara",
+  trust3Title:"Massachusetts",trust3Text:"Área de atendimento local",trust4Title:"Orçamentos grátis",trust4Text:"Conte-nos seu projeto",
+  servicesEyebrow:"O que fazemos",servicesTitle:"Nossos serviços",servicesIntro:"Soluções práticas para imóveis residenciais e comerciais. Entre em contato para conversar sobre seu projeto.",
+  plumbingTitle:"Encanamento",plumbingText:"Reparos hidráulicos, instalação de acessórios e manutenção.",
+  roofingTitle:"Telhados",roofingText:"Inspeções, reparos e projetos de melhoria de telhados.",
+  insulationTitle:"Isolamento",insulationText:"Melhorias de isolamento para conforto e eficiência energética.",
+  cleaningTitle:"Limpeza e lavanderia",cleaningText:"Serviços de limpeza, lavanderia e lavagem e dobra.",
+  renovationTitle:"Melhorias residenciais",renovationText:"Projetos de banheiros, cozinhas, porões e melhorias gerais.",
+  propertyTitle:"Projetos imobiliários",propertyText:"Manutenção, reparos e melhorias personalizadas.",
+  requestService:"Solicitar este serviço →",aboutEyebrow:"Sobre a Verity",aboutTitle:"Uma maneira mais simples de gerenciar seus projetos",
+  aboutText:"A Verity Multiservice reúne vários serviços residenciais e imobiliários em um único ponto de contato. Nosso foco é entender suas necessidades e manter uma comunicação clara.",
+  aboutPoint1:"Projetos residenciais e comerciais",aboutPoint2:"Várias categorias de serviços",
+  aboutPoint3:"Solicitações de orçamento on-line",aboutPoint4:"Site e comunicação multilíngues",
+  aboutButton:"Converse sobre seu projeto",processEyebrow:"Como funciona",processTitle:"Começar é fácil",
+  processIntro:"Conte-nos o que você precisa. Analisaremos sua solicitação e entraremos em contato.",
+  step1Title:"Envie sua solicitação",step1Text:"Preencha o formulário com seus dados e detalhes do projeto. Anexe fotos ou documentos, se desejar.",
+  step2Title:"Analisamos seu projeto",step2Text:"Nossa equipe recebe sua solicitação e analisa as informações fornecidas.",
+  step3Title:"Entramos em contato",step3Text:"Entraremos em contato para conversar sobre os próximos passos e o orçamento.",
+  galleryEyebrow:"Nosso trabalho",galleryTitle:"Galeria de projetos",galleryIntro:"Serviços residenciais, melhorias de imóveis e inspiração.",
+  videoEyebrow:"Veja mais",videoTitle:"Vídeos e projetos",videoIntro:"Você poderá adicionar vídeos dos projetos quando estiverem disponíveis.",
+  video1Title:"Vídeo do projeto 1",video2Title:"Vídeo do projeto 2",videoPlaceholder:"Vídeo em breve.",
+  moreEyebrow:"Conveniência",moreTitle:"Mais maneiras de entrar em contato",moreIntro:"Queremos facilitar a comunicação e a coordenação do seu projeto.",
+  emailTitle:"E-mail",emailText:"Envie os detalhes do seu projeto pelo nosso formulário.",contactUs:"Fale conosco →",
+  meetingTitle:"Agendar uma conversa",meetingText:"Envie sua solicitação e informe o melhor horário para contato.",requestCallback:"Solicitar retorno →",
+  paymentTitle:"Informações de pagamento",paymentText:"Os detalhes de pagamento podem ser discutidos após a análise do projeto.",askUs:"Consulte-nos →",
+  faqEyebrow:"Dúvidas",faqTitle:"Perguntas frequentes",
+  faq1Q:"Quais regiões vocês atendem?",faq1A:"Atendemos clientes em Massachusetts. Informe sua cidade ou CEP para consultar disponibilidade.",
+  faq2Q:"Como solicito um orçamento?",faq2A:"Preencha o formulário de contato e inclua os detalhes do projeto.",
+  faq3Q:"Posso anexar fotos ou documentos?",faq3A:"Sim. Você pode anexar fotos, vídeos e documentos compatíveis. O limite total é de 10 MB.",
+  faq4Q:"Vocês fazem projetos comerciais?",faq4A:"Você pode enviar solicitações residenciais ou comerciais pelo mesmo formulário.",
+  faq5Q:"Quando receberei uma resposta?",faq5A:"O prazo depende do volume de solicitações e dos detalhes do projeto.",
+  clubEyebrow:"Fique conectado",clubTitle:"Clube Prioritário Verity",clubText:"Quer receber novidades e informações sobre nossos serviços? Envie seus dados.",
+  clubButton:"Participar do clube",contactEyebrow:"Vamos começar",contactTitle:"Solicite seu orçamento",
+  contactIntro:"Conte-nos sobre seu projeto. Nossa equipe receberá sua solicitação por e-mail.",
+  contactInfoTitle:"Entre em contato com a Verity",contactInfoText:"Para solicitar um orçamento ou serviço, envie seus dados pelo formulário.",
+  serviceAreaTitle:"Área de atendimento",serviceAreaText:"Massachusetts",hoursTitle:"Horário de atendimento",
+  hoursText:"Envie sua solicitação on-line. Entraremos em contato sobre disponibilidade.",
+  nameLabel:"Nome completo *",phoneLabel:"Telefone *",emailLabel:"E-mail *",townLabel:"Cidade *",
+  addressLabel:"Endereço do projeto",serviceLabel:"Serviço necessário *",selectService:"Selecione um serviço",
+  propertyLabel:"Tipo de imóvel *",selectProperty:"Selecione o tipo",preferredLabel:"Método de contato preferido",
+  detailsLabel:"Descreva seu projeto *",uploadLabel:"Enviar fotos, vídeos ou documentos (opcional)",
+  uploadNote:"Você pode anexar fotos, vídeos, PDF ou documentos Word. Tamanho total máximo: 10 MB.",
+  consentText:"Concordo que a Verity Multiservice entre em contato sobre esta solicitação. *",
+  submitButton:"Enviar solicitação",privacyNote:"Suas informações serão usadas para responder à sua solicitação.",
+  footerText:"Serviços residenciais e imobiliários em Massachusetts. Um só lugar para começar seu próximo projeto.",
+  footerLinks:"Links rápidos",footerContact:"Contato",rights:"Todos os direitos reservados.",
+  errorRequired:"Preencha todos os campos obrigatórios.",errorFiles:"Os anexos ultrapassam o limite total de 10 MB.",
+  errorFileCount:"Selecione no máximo 5 arquivos.",errorFileType:"Um ou mais arquivos têm formato não compatível.",
+  errorEmail:"Digite um endereço de e-mail válido."
+},
+
+zh: {
+  navHome:"首页",navServices:"服务",navAbout:"关于我们",navGallery:"项目展示",navFaq:"常见问题",navContact:"联系我们",
+  heroEyebrow:"您的家，我们的承诺。",heroTitle:"可靠的家庭服务，一站式解决。",
+  heroText:"从管道维修、屋顶工程到清洁、保温、洗衣和房屋改造，Verity Multiservice 为马萨诸塞州的家庭和企业提供服务。",
+  heroButton:"申请免费报价",servicesButton:"查看服务",heroLabel:"服务马萨诸塞州",
+  trust1Title:"多种服务",trust1Text:"一个便捷联系人",trust2Title:"客户至上",trust2Text:"清晰沟通",
+  trust3Title:"马萨诸塞州",trust3Text:"本地服务区域",trust4Title:"免费报价",trust4Text:"告诉我们您的项目",
+  servicesEyebrow:"我们的业务",servicesTitle:"我们的服务",servicesIntro:"为住宅和商业物业提供实用服务。请联系我们讨论您的项目。",
+  plumbingTitle:"管道服务",plumbingText:"管道维修、设备安装和维护。",
+  roofingTitle:"屋顶工程",roofingText:"屋顶检查、维修和改造项目。",
+  insulationTitle:"保温工程",insulationText:"改善保温效果，帮助提高舒适度和能源效率。",
+  cleaningTitle:"清洁与洗衣",cleaningText:"住宅和商业清洁、洗衣及洗涤折叠服务。",
+  renovationTitle:"房屋改造",renovationText:"浴室、厨房、地下室和一般房屋改造项目。",
+  propertyTitle:"物业项目",propertyText:"维护、维修和定制物业改进需求。",
+  requestService:"申请此项服务 →",aboutEyebrow:"关于 Verity",aboutTitle:"更简单地管理您的物业项目",
+  aboutText:"Verity Multiservice 将多种家庭和物业服务整合到一个便捷的联系渠道。我们重视了解您的需求并保持清晰沟通。",
+  aboutPoint1:"住宅和商业项目咨询",aboutPoint2:"多种服务类别",
+  aboutPoint3:"便捷的在线报价申请",aboutPoint4:"多语言网站和客户沟通",
+  aboutButton:"讨论您的项目",processEyebrow:"服务流程",processTitle:"开始非常简单",
+  processIntro:"告诉我们您的需求。我们将审核您的申请并与您联系。",
+  step1Title:"提交申请",step1Text:"填写联系表格并提供项目详情。您也可以附上照片或文件。",
+  step2Title:"审核项目",step2Text:"我们的团队将收到您的申请并审核相关信息。",
+  step3Title:"后续联系",step3Text:"我们将与您讨论后续步骤和报价详情。",
+  galleryEyebrow:"项目展示",galleryTitle:"项目图片",galleryIntro:"家庭服务、物业改善和项目灵感。",
+  videoEyebrow:"了解更多",videoTitle:"视频与项目更新",videoIntro:"准备好后，您可以在此添加项目视频。",
+  video1Title:"项目视频 1",video2Title:"项目视频 2",videoPlaceholder:"视频即将推出。",
+  moreEyebrow:"客户便利",moreTitle:"更多联系方式",moreIntro:"我们希望让项目沟通和协调更加方便。",
+  emailTitle:"电子邮件",emailText:"通过在线表格向我们发送项目详情。",contactUs:"联系我们 →",
+  meetingTitle:"安排沟通",meetingText:"提交申请并告诉我们方便联系您的时间。",requestCallback:"申请回电 →",
+  paymentTitle:"付款信息",paymentText:"审核项目详情后可以讨论付款安排。",askUs:"咨询我们 →",
+  faqEyebrow:"问题",faqTitle:"常见问题",
+  faq1Q:"你们服务哪些地区？",faq1A:"我们服务马萨诸塞州客户。请提供城市或邮政编码以确认服务范围。",
+  faq2Q:"如何申请报价？",faq2A:"请填写网站上的联系表格，并提供项目详情。",
+  faq3Q:"可以上传照片或文件吗？",faq3A:"可以。您可以上传照片、视频和支持的文件。总大小限制为 10 MB。",
+  faq4Q:"你们承接商业项目吗？",faq4A:"您可以通过同一表格提交住宅或商业项目申请。",
+  faq5Q:"多久可以收到回复？",faq5A:"回复时间取决于申请数量和项目详情。请提供您偏好的联系方式。",
+  clubEyebrow:"保持联系",clubTitle:"Verity 优先俱乐部",clubText:"希望获得服务更新和相关信息？请提交您的联系方式。",
+  clubButton:"加入优先俱乐部",contactEyebrow:"开始合作",contactTitle:"申请项目报价",
+  contactIntro:"告诉我们您的项目需求。我们的团队将通过电子邮件收到您的申请。",
+  contactInfoTitle:"联系 Verity",contactInfoText:"如需报价或服务，请通过表格提交您的信息。",
+  serviceAreaTitle:"服务区域",serviceAreaText:"马萨诸塞州",hoursTitle:"营业时间",
+  hoursText:"请在线提交申请。我们将与您联系确认时间。",
+  nameLabel:"姓名 *",phoneLabel:"电话 *",emailLabel:"电子邮件 *",townLabel:"城市或城镇 *",
+  addressLabel:"项目地址",serviceLabel:"所需服务 *",selectService:"选择服务",
+  propertyLabel:"物业类型 *",selectProperty:"选择物业类型",preferredLabel:"首选联系方式",
+  detailsLabel:"描述您的项目 *",uploadLabel:"上传照片、视频或文件（可选）",
+  uploadNote:"可以上传照片、视频、PDF 或 Word 文件。总大小最多 10 MB。",
+  consentText:"我同意 Verity Multiservice 就此申请与我联系。*",
+  submitButton:"发送申请",privacyNote:"您的信息将用于回复您的服务咨询。",
+  footerText:"马萨诸塞州家庭和物业服务。一个便捷的项目联系渠道。",
+  footerLinks:"快速链接",footerContact:"联系方式",rights:"版权所有。",
+  errorRequired:"请填写所有必填项目。",errorFiles:"附件总大小超过 10 MB。",
+  errorFileCount:"最多只能选择 5 个文件。",errorFileType:"一个或多个文件格式不受支持。",
+  errorEmail:"请输入有效的电子邮件地址。"
+}
 };
 
-/* ---------- Site code (no need to edit below to change text or details) ---------- */
-const $ = s => document.querySelector(s);
-const $$ = s => [...document.querySelectorAll(s)];
-   $("#form").action = CONFIG.formEndpoint;
-const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
-const store = { get(){ try { return localStorage.getItem("lang"); } catch(e) { return null; } }, set(v){ try { localStorage.setItem("lang", v); } catch(e) {} } };
-let lang = store.get() || (navigator.language || "en").slice(0,2).toLowerCase();
-if (!T[lang]) lang = "en";
-let audience = "home";
+/* =========================================================
+   LANGUAGE SWITCHER
+   ========================================================= */
 
-function photo(box, key, label){
-  box.replaceChildren(); box.classList.remove("filled");
-  box.textContent = T[lang].photo + ": " + label;
-  if (!CONFIG.photos[key]) return;
-  const i = el("img"); i.alt = label; i.decoding = "async";
-  i.onload = () => { box.replaceChildren(i); box.classList.add("filled"); };  // the label stays if the file is missing
-  i.src = CONFIG.photos[key];
+const languageSelect = document.getElementById("languageSelect");
+
+function setLanguage(language) {
+  const dictionary = translations[language] || translations.en;
+  document.documentElement.lang = language;
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.getAttribute("data-i18n");
+    if (dictionary[key]) element.textContent = dictionary[key];
+  });
+
+  languageSelect.value = language;
+  try { localStorage.setItem("verityLanguage", language); } catch(e) {}
 }
 
-function cards(){
-  const t = T[lang];
-  $("#cards").replaceChildren(...SERVICES.map(([id,color]) => {
-    const [name, desc, home, biz] = t.s[id];
-    const card = el("article","","card"); card.style.setProperty("--c", `var(${color})`);
-    const pic = el("div","","photo"); photo(pic, id, name);
-    const ul = el("ul"); (audience === "home" ? home : biz).forEach(x => ul.append(el("li",x)));
-    const a = el("a", t.ask, "btn"); a.href = "#contact";
-    a.addEventListener("click", () => { $("#service").value = id; $("#ptype").value = audience === "home" ? 0 : 1; });
-    card.append(pic, el("h3",name), el("p",desc), ul, a);
-    return card;
-  }));
-  $$("#audience button").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === audience));
-}
+let savedLanguage = "en";
+try { savedLanguage = localStorage.getItem("verityLanguage") || "en"; } catch(e) {}
+if (!translations[savedLanguage]) savedLanguage = "en";
+setLanguage(savedLanguage);
 
-function pairs(target, rows){
-  $(target).replaceChildren(...rows.flatMap(([k,v]) => [el("dt",k), el("dd",v)]));
-}
-
-function action(label, url, primary){
-  const ok = /^(https:\/\/|mailto:)/.test(url);
-  const a = el("a", ok ? label : label + " (" + T[lang].soon + ")", primary ? "btn primary" : "btn");
-  if (ok) { a.href = url; if (url.startsWith("https")) { a.target = "_blank"; a.rel = "noopener noreferrer"; } }
-  else a.setAttribute("aria-disabled", "true");
-  return a;
-}
-
-function extras(){
-  const t = T[lang], mail = CONFIG.email ? "mailto:" + CONFIG.email : "";
-  const make = () => [action(t.mailNow, mail), action(t.callNow, CONFIG.videoCallUrl), action(t.payNow, CONFIG.paymentUrl, true)];
-  $("#quick").replaceChildren(...make());
-  const [m, c, p] = make();
-  $("#mailBtn").replaceChildren(m); $("#videoBtn").replaceChildren(c); $("#payBtn").replaceChildren(p);
-  $("#mailAddr").textContent = CONFIG.email;
-  $("#vids").replaceChildren(...CONFIG.videos.map((src, i) => {
-    const box = el("div","","photo"), name = t.vid + " " + (i+1);
-    if (/^https:\/\//.test(src)) box.append(action(t.watch + " " + (i+1), src));
-    else if (src) { const v = el("video"); v.src = src; v.controls = true; v.preload = "metadata"; v.playsInline = true; v.setAttribute("aria-label", name); box.append(v); box.classList.add("filled"); }
-    else box.textContent = name;
-    return box;
-  }));
-}
-
-function render(){
-  const t = T[lang];
-  document.documentElement.lang = t.html;
-  $$("[data-t]").forEach(e => e.textContent = t[e.dataset.t]);
-  photo($('[data-photo="hero"]'), "hero", "Verity");
-  cards();
-  extras();
-  $("#steps").replaceChildren(...t.steps.map(([h,p]) => { const li = el("li"); li.append(el("h3",h), el("p",p)); return li; }));
-  $("#gallery").replaceChildren(...[1,2,3,4,5,6].map(n => { const d = el("div","","photo"); photo(d, "work"+n, t.workTitle+" "+n); return d; }));
-  pairs("#licenses", Object.keys(t.lic).map(k => [t.lic[k], CONFIG.licenses[k] || t.pending]));
-  pairs("#info", [[t.phone,CONFIG.phone],[t.email,CONFIG.email],[t.hours,CONFIG.hours],[t.area,t.areaValue]].filter(r => r[1]));
-  $("#faq").replaceChildren(...t.faq.map(([q,a]) => { const d = el("details"); d.append(el("summary",q), el("p",a)); return d; }));
-  const hp = $("#heroPhone"); hp.replaceChildren();
-  if (CONFIG.phone) { const a = el("a", CONFIG.phone); a.href = "tel:" + CONFIG.phone.replace(/[^\d+]/g,""); hp.append(t.call + ": ", a); }
-  const sv = $("#service").value, pt = $("#ptype").value;
-  $("#service").replaceChildren(new Option(t.choose,""), ...SERVICES.map(([id]) => new Option(t.s[id][0], id)));
-  $("#ptype").replaceChildren(...t.types.map((x,i) => new Option(x,i)));
-  $("#service").value = sv; $("#ptype").value = pt || 0;
-  $("#err").textContent = ""; $("#result").hidden = true;
-  $$(".langs [data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-}
-
-Object.keys(T).forEach(k => {
-  const b = el("button", T[k].label, "seg"); b.type = "button"; b.dataset.lang = k; b.lang = T[k].html;
-  b.addEventListener("click", () => { lang = k; store.set(k); render(); });
-  $("header .langs").append(b);
+languageSelect.addEventListener("change", event => {
+  setLanguage(event.target.value);
 });
-$$("#audience button").forEach(b => b.addEventListener("click", () => { audience = b.dataset.a; cards(); }));
 
+/* =========================================================
+   MOBILE NAVIGATION
+   ========================================================= */
 
-$("#form").addEventListener("submit", ev => {
+const menuButton = document.getElementById("menuButton");
+const mainNav = document.getElementById("mainNav");
 
-  const form = $("#form");
-  const v = id => $("#" + id).value.trim();
-  const files = $("#attachments").files;
-
-  $("#err").textContent = "";
-
-  // Spam protection
-  if ($("#website").value) {
-    ev.preventDefault();
-    return;
-  }
-
-  // Required information
-  if (!v("name") || !v("phone") ||
-      !v("service") || !$("#ok").checked) {
-
-    ev.preventDefault();
-    $("#err").textContent = T[lang].errReq;
-    return;
-  }
-
-  // Check email if provided
-  if (v("email") && !$("#email").checkValidity()) {
-    ev.preventDefault();
-    $("#err").textContent = T[lang].errEmail;
-    return;
-  }
-
-  // Check combined attachment size
-  const totalSize = Array.from(files)
-    .reduce((sum, file) => sum + file.size, 0);
-
-  if (totalSize > 10 * 1024 * 1024) {
-    ev.preventDefault();
-    $("#err").textContent =
-      "Attachments exceed 10 MB. Please select smaller files.";
-    return;
-  }
-
-  // Customer-readable service and property
-  $("#serviceEmail").value =
-    $("#service").selectedOptions[0]?.textContent || "";
-
-  $("#propertyEmail").value =
-    $("#ptype").selectedOptions[0]?.textContent || "";
-
-  // Reply directly to the customer
-  let replyTo = form.querySelector('[name="_replyto"]');
-
-  if (!replyTo) {
-    replyTo = document.createElement("input");
-    replyTo.type = "hidden";
-    replyTo.name = "_replyto";
-    form.appendChild(replyTo);
-  }
-
-  replyTo.value = v("email");
-
-  // Dynamic email subject
-  const subject = form.querySelector('[name="_subject"]');
-
-  subject.value =
-    "NEW QUOTE REQUEST | " + v("name") + " | " + v("phone");
-
-  // FormSubmit native submission
-  form.action = CONFIG.formEndpoint;
-  form.method = "POST";
-  form.enctype = "multipart/form-data";
-
-  // IMPORTANT:
-  // Do not call preventDefault() here.
-  // The browser must submit the actual files and form data.
-
+menuButton.addEventListener("click", () => {
+  const isOpen = mainNav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.textContent = isOpen ? "✕" : "☰";
 });
-   $("#year").textContent = new Date().getFullYear();
-render();
+
+mainNav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    mainNav.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.textContent = "☰";
+  });
+});
+
+/* =========================================================
+   SERVICE SHORTCUTS
+   Clicking a service fills the quote form automatically.
+   ========================================================= */
+
+document.querySelectorAll("[data-service]").forEach(link => {
+  link.addEventListener("click", () => {
+    const service = link.getAttribute("data-service");
+    const select = document.getElementById("customerService");
+
+    for (const option of select.options) {
+      if (option.value.toLowerCase() === service.toLowerCase()) {
+        select.value = option.value;
+        break;
+      }
+    }
+  });
+});
+
+/* =========================================================
+   MAIN CUSTOMER FORM VALIDATION
+   IMPORTANT:
+   The form submits normally to FormSubmit.
+   Do not use AJAX or prevent the valid form submission.
+   This is necessary for file attachments to be included.
+   ========================================================= */
+
+const quoteForm = document.getElementById("quoteForm");
+const fileInput = document.getElementById("attachments");
+const formError = document.getElementById("formError");
+const submitButton = document.getElementById("submitButton");
+
+const MAX_TOTAL_BYTES = 10 * 1024 * 1024;
+const MAX_FILES = 5;
+
+const allowedExtensions = [
+  "jpg","jpeg","png","gif","webp","heic",
+  "mp4","mov","webm","pdf","doc","docx"
+];
+
+quoteForm.addEventListener("submit", function(event) {
+  formError.style.display = "none";
+  formError.textContent = "";
+
+  const language = languageSelect.value;
+  const dictionary = translations[language] || translations.en;
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const email = document.getElementById("customerEmail").value.trim();
+  const town = document.getElementById("customerTown").value.trim();
+  const service = document.getElementById("customerService").value;
+  const property = document.getElementById("propertyType").value;
+  const details = document.getElementById("projectDetails").value.trim();
+  const consent = document.getElementById("consent").checked;
+
+  function showError(message) {
+    event.preventDefault();
+    formError.textContent = message;
+    formError.style.display = "block";
+    formError.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+
+  if (!name || !phone || !email || !town || !service || !property || !details || !consent) {
+    showError(dictionary.errorRequired);
+    return;
+  }
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+    showError(dictionary.errorEmail);
+    return;
+  }
+
+  const files = Array.from(fileInput.files || []);
+
+  if (files.length > MAX_FILES) {
+    showError(dictionary.errorFileCount);
+    return;
+  }
+
+  const totalSize = files.reduce((total,file) => total + file.size, 0);
+
+  if (totalSize > MAX_TOTAL_BYTES) {
+    showError(dictionary.errorFiles);
+    return;
+  }
+
+  for (const file of files) {
+    const extension = file.name.split(".").pop().toLowerCase();
+    if (!allowedExtensions.includes(extension)) {
+      showError(dictionary.errorFileType);
+      return;
+    }
+  }
+
+  document.getElementById("replyTo").value = email;
+
+  document.getElementById("emailSubject").value =
+    "NEW QUOTE REQUEST - " + service + " - " + name;
+
+  // Allow the browser to submit the complete multipart form to FormSubmit.
+  submitButton.disabled = true;
+  submitButton.textContent = "Sending...";
+});
+
+/* =========================================================
+   OPTIONAL VIDEO SETTINGS
+   Add video file paths in CONFIG above.
+   Example: CONFIG.video1 = "videos/project1.mp4";
+   ========================================================= */
+
+function loadVideo(videoId, placeholderId, source) {
+  if (!source) return;
+
+  const video = document.getElementById(videoId);
+  const placeholder = document.getElementById(placeholderId);
+
+  video.src = source;
+  video.classList.remove("hidden");
+  placeholder.classList.add("hidden");
+}
+
+loadVideo("video1","video1Placeholder",CONFIG.video1);
+loadVideo("video2","video2Placeholder",CONFIG.video2);
+
+/* =========================================================
+   FOOTER YEAR AND BACK TO TOP
+   ========================================================= */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("backTop").addEventListener("click", () => {
+  window.scrollTo({top:0,behavior:"smooth"});
+});
 </script>
+
 </body>
 </html>
-
