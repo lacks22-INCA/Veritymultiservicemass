@@ -1,3 +1,4 @@
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -86,132 +87,8 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 .tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem;display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;min-width:0}
 .tile p{color:var(--muted)}.tile .addr{overflow-wrap:anywhere;user-select:all;color:var(--fg);font-weight:600}
 .photo video{position:absolute;inset:0;width:100%;height:100%;background:#000}
-
-/* VERITY PRIORITY CLUB */
-.priority-club {
-  padding: 70px 20px;
-  background: linear-gradient(135deg, #102c36, #174b50);
-  color: #fff;
-  border-radius: 22px;
-  margin: 45px auto;
-}
-
-.priority-club .club-inner {
-  max-width: 1050px;
-  margin: auto;
-  text-align: center;
-}
-
-.priority-club h2 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  margin-bottom: 12px;
-  color: #fff;
-}
-
-.priority-club .club-intro {
-  max-width: 680px;
-  margin: 0 auto 30px;
-  color: #e0eeee;
-  line-height: 1.7;
-}
-
-.club-benefits {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 18px;
-  margin: 30px 0;
-}
-
-.club-benefit {
-  padding: 23px 17px;
-  background: rgba(255,255,255,.09);
-  border: 1px solid rgba(255,255,255,.18);
-  border-radius: 15px;
-}
-
-.club-benefit .club-icon {
-  font-size: 30px;
-  margin-bottom: 12px;
-}
-
-.club-benefit h3 {
-  color: #fff;
-  margin-bottom: 8px;
-}
-
-.club-benefit p {
-  color: #e0eeee;
-  font-size: .95rem;
-  line-height: 1.6;
-}
-
-.club-discount {
-  color: #b8f1d2;
-  font-size: 2rem;
-  font-weight: 800;
-}
-
-.club-form {
-  max-width: 650px;
-  margin: 30px auto 0;
-  padding: 25px;
-  background: #fff;
-  color: #172b30;
-  border-radius: 16px;
-  text-align: left;
-}
-
-.club-form h3 {
-  color: #172b30;
-  text-align: center;
-  margin-bottom: 8px;
-}
-
-.club-form p {
-  text-align: center;
-  color: #53666b;
-  margin-bottom: 20px;
-}
-
-.club-form label {
-  display: block;
-  margin: 13px 0 6px;
-  font-weight: 600;
-}
-
-.club-form input {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ccd8da;
-  border-radius: 9px;
-  font: inherit;
-}
-
-.club-form button {
-  width: 100%;
-  margin-top: 20px;
-  padding: 15px;
-  border: 0;
-  border-radius: 9px;
-  background: #16845e;
-  color: #fff;
-  font-weight: 700;
-  font-size: 1rem;
-  cursor: pointer;
-}
-
-.club-form button:hover {
-  background: #116b4b;
-}
-
-.club-terms {
-  font-size: .8rem;
-  color: #68787b;
-  margin-top: 14px;
-  line-height: 1.5;
-}
-
 </style>
+
 </head>
 <body>
 <header><div class="wrap">
@@ -234,118 +111,6 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <div class="grid" id="cards"></div>
 </div></section>
 
-<section class="priority-club" id="priority-club">
-  <div class="club-inner">
-
-    <h2>Join the Verity Priority Club</h2>
-
-    <p class="club-intro">
-      Become a loyal Verity customer and enjoy exclusive savings,
-      priority scheduling, and rewards for referring friends and family.
-      Membership is completely FREE!
-    </p>
-
-    <div class="club-benefits">
-
-      <div class="club-benefit">
-        <div class="club-icon">⭐</div>
-        <div class="club-discount">10% OFF</div>
-        <h3>Member Savings</h3>
-        <p>Enjoy 10% off eligible Verity services as a Priority Club member.</p>
-      </div>
-
-      <div class="club-benefit">
-        <div class="club-icon">📅</div>
-        <h3>Priority Scheduling</h3>
-        <p>Receive priority consideration when scheduling your service.</p>
-      </div>
-
-      <div class="club-benefit">
-        <div class="club-icon">🤝</div>
-        <div class="club-discount">+5% OFF</div>
-        <h3>Refer & Earn</h3>
-        <p>Refer a friend who completes a paid service and receive an additional 5% discount on your next eligible service.</p>
-      </div>
-
-    </div>
-
-    <div class="club-form">
-      <h3>Become a Member Today</h3>
-      <p>Complete this short form to request your free membership.</p>
-
-      <!-- ============================================================
-           WEB3FORMS — no activation. Replace YOUR_WEB3FORMS_ACCESS_KEY
-           with the key from https://web3forms.com
-           ============================================================ -->
-      <form
-        id="clubForm"
-        action="https://api.web3forms.com/submit"
-        method="POST"
-        enctype="multipart/form-data"
-      >
-
-        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-        <input type="hidden" name="subject" value="New Verity Priority Club Membership Request">
-        <input type="hidden" name="from_name" value="Verity Multiservices Website">
-        <input type="hidden" name="Membership Program" value="Verity Priority Club">
-        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-        <label for="club-name">Full Name *</label>
-        <input
-          id="club-name"
-          type="text"
-          name="Full Name"
-          placeholder="Your full name"
-          required
-        >
-
-        <label for="club-email">Email Address *</label>
-        <input
-          id="club-email"
-          type="email"
-          name="Email"
-          placeholder="you@example.com"
-          required
-        >
-
-        <label for="club-phone">Phone Number</label>
-        <input
-          id="club-phone"
-          type="tel"
-          name="Phone"
-          placeholder="Your phone number"
-        >
-
-        <label for="club-referral">Referral Code (Optional)</label>
-        <input
-          id="club-referral"
-          type="text"
-          name="Referred By"
-          placeholder="Enter a friend's referral code"
-        >
-
-        <button type="submit">
-          JOIN THE PRIORITY CLUB — FREE
-        </button>
-
-        <p id="club-status" role="status" aria-live="polite"
-           style="text-align:center;margin-top:12px;font-weight:600;min-height:1.2em;"></p>
-
-        <div class="club-terms">
-          By submitting, you request free membership in the
-          Verity Priority Club and agree to be contacted about
-          your membership. Discounts apply to eligible services.
-          Referral rewards are issued after the referred customer's
-          first completed and paid service. Discounts cannot be
-          applied to taxes or third-party costs.
-        </div>
-
-      </form>
-    </div>
-
-  </div>
-</section>
-
 <section class="block"><div class="wrap"><div class="head"><h2 data-t="howTitle"></h2></div><ol class="steps" id="steps"></ol></div></section>
 
 <section class="block" id="work"><div class="wrap"><div class="head"><div><h2 data-t="workTitle"></h2><p data-t="workSub"></p></div></div><div class="gallery" id="gallery"></div></div></section>
@@ -366,16 +131,10 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <section class="block" id="contact"><div class="wrap two">
 <div><h2 data-t="contactTitle"></h2><p data-t="contactSub" style="margin-top:.6rem"></p><dl id="info"></dl></div>
 
-<!-- ============================================================
-     WEB3FORMS — no activation. Replace YOUR_WEB3FORMS_ACCESS_KEY
-     with the key from https://web3forms.com
-     ============================================================ -->
-<form id="form" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
+<form id="form" method="POST" enctype="multipart/form-data">
 
-<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-<input type="hidden" name="subject" value="New Quote Request - Verity Multiservices">
-<input type="hidden" name="from_name" value="Verity Multiservices Website">
-<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="New Quote Request - Verity Multiservices">
+<input type="hidden" name="_template" value="table">
 
 <label><span data-t="fName"></span><input id="name" name="Customer Name" autocomplete="name" required maxlength="80"></label>
 
@@ -404,11 +163,11 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <input
   type="file"
   id="attachments"
-  name="attachment"
+  name="attachments"
   accept="image/*,video/*"
   multiple
 >
-<small>Attach pictures or videos of your project. Maximum 5 MB per file.</small>
+<small>Attach pictures or videos of your project. Maximum combined size: 10 MB.</small>
 </label>
 
 <label class="check full"><input type="checkbox" id="ok" name="Consent" value="Yes" required><span data-t="consent"></span></label>
@@ -430,7 +189,6 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 </div></section>
 <footer><div class="wrap"><p><strong>Verity Multiservices Massachusetts</strong></p><p data-t="privacy"></p><p>© <span id="year"></span> Verity Multiservices Massachusetts</p></div></footer>
 
-
 <script>
 /* =====================================================================
    EDIT YOUR BUSINESS DETAILS HERE. Leave "" until you have the real value.
@@ -442,7 +200,7 @@ const CONFIG = {
   paymentUrl: "",       // secure payment link from Stripe, Square or PayPal (starts with https://)
   videoCallUrl: "",     // booking or meeting link (Calendly, Zoom, Google Meet)
   videos: ["", "", ""], // "videos/job1.mp4" (file next to the site) or a YouTube link
-  formEndpoint: "https://api.web3forms.com/submit",
+ formEndpoint: "https://formsubmit.co/Verityservicemass@gmail.com",
   licenses: {           // show only real, current numbers
     plumbing: "",       // MA plumber / gas fitter license
     csl: "",            // Construction Supervisor License
@@ -558,7 +316,7 @@ privacy:"您提供的信息仅用于回复您的请求。请勿填写银行卡�
 /* ---------- Site code (no need to edit below to change text or details) ---------- */
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
-$("#form").action = CONFIG.formEndpoint;
+   $("#form").action = CONFIG.formEndpoint;
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const store = { get(){ try { return localStorage.getItem("lang"); } catch(e) { return null; } }, set(v){ try { localStorage.setItem("lang", v); } catch(e) {} } };
 let lang = store.get() || (navigator.language || "en").slice(0,2).toLowerCase();
@@ -570,7 +328,7 @@ function photo(box, key, label){
   box.textContent = T[lang].photo + ": " + label;
   if (!CONFIG.photos[key]) return;
   const i = el("img"); i.alt = label; i.decoding = "async";
-  i.onload = () => { box.replaceChildren(i); box.classList.add("filled"); };
+  i.onload = () => { box.replaceChildren(i); box.classList.add("filled"); };  // the label stays if the file is missing
   i.src = CONFIG.photos[key];
 }
 
@@ -646,131 +404,86 @@ Object.keys(T).forEach(k => {
 });
 $$("#audience button").forEach(b => b.addEventListener("click", () => { audience = b.dataset.a; cards(); }));
 
-/* =====================================================================
-   PRIORITY CLUB FORM — Web3Forms (no activation, all fields to your inbox)
-   ===================================================================== */
-$("#clubForm").addEventListener("submit", async ev => {
-  ev.preventDefault();
-  const form = ev.target;
-  const btn = form.querySelector('button[type="submit"]');
-  const status = $("#club-status");
 
-  // Set reply-to dynamically
-  let rt = form.querySelector('[name="replyto"]');
-  if (!rt) { rt = document.createElement("input"); rt.type = "hidden"; rt.name = "replyto"; form.appendChild(rt); }
-  rt.value = (form.querySelector('#club-email').value || "").trim();
-
-  btn.disabled = true;
-  status.textContent = "Sending…";
-  status.style.color = "#53666b";
-
-  try {
-    const res = await fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { "Accept": "application/json" }
-    });
-    const json = await res.json().catch(() => ({}));
-
-    if (res.ok && json.success) {
-      form.reset();
-      status.textContent = "Thank you! We received your membership request.";
-      status.style.color = "#116b4b";
-    } else {
-      status.textContent = json.message || "Submission failed. Please email us.";
-      status.style.color = "#b0432f";
-    }
-  } catch (e) {
-    status.textContent = "Submission failed. Please email us.";
-    status.style.color = "#b0432f";
-  } finally {
-    btn.disabled = false;
-  }
-});
-
-/* =====================================================================
-   ESTIMATE FORM — Web3Forms (no activation, files attached)
-   ===================================================================== */
-$("#form").addEventListener("submit", async ev => {
-  ev.preventDefault();
+$("#form").addEventListener("submit", ev => {
 
   const form = $("#form");
   const v = id => $("#" + id).value.trim();
   const files = $("#attachments").files;
-  const errEl = $("#err");
 
-  errEl.textContent = "";
+  $("#err").textContent = "";
 
-  // Honeypot — silently reject
-  if ($("#website").value) return;
-
-  // Required
-  if (!v("name") || !v("phone") || !v("service") || !$("#ok").checked) {
-    errEl.textContent = T[lang].errReq;
+  // Spam protection
+  if ($("#website").value) {
+    ev.preventDefault();
     return;
   }
 
-  // Email format
+  // Required information
+  if (!v("name") || !v("phone") ||
+      !v("service") || !$("#ok").checked) {
+
+    ev.preventDefault();
+    $("#err").textContent = T[lang].errReq;
+    return;
+  }
+
+  // Check email if provided
   if (v("email") && !$("#email").checkValidity()) {
-    errEl.textContent = T[lang].errEmail;
+    ev.preventDefault();
+    $("#err").textContent = T[lang].errEmail;
     return;
   }
 
-  // Per-file size check (Web3Forms: 5 MB per file)
-  for (const f of files) {
-    if (f.size > 5 * 1024 * 1024) {
-      errEl.textContent = 'File "' + f.name + '" is over 5 MB. Please compress it.';
-      return;
-    }
+  // Check combined attachment size
+  const totalSize = Array.from(files)
+    .reduce((sum, file) => sum + file.size, 0);
+
+  if (totalSize > 10 * 1024 * 1024) {
+    ev.preventDefault();
+    $("#err").textContent =
+      "Attachments exceed 10 MB. Please select smaller files.";
+    return;
   }
 
-  // Human-readable service and property
-  $("#serviceEmail").value = $("#service").selectedOptions[0]?.textContent || "";
-  $("#propertyEmail").value = $("#ptype").selectedOptions[0]?.textContent || "";
+  // Customer-readable service and property
+  $("#serviceEmail").value =
+    $("#service").selectedOptions[0]?.textContent || "";
 
-  // Reply-To
-  let replyField = form.querySelector('[name="replyto"]');
-  if (!replyField) { replyField = document.createElement("input"); replyField.type = "hidden"; replyField.name = "replyto"; form.appendChild(replyField); }
-  replyField.value = v("email");
+  $("#propertyEmail").value =
+    $("#ptype").selectedOptions[0]?.textContent || "";
 
-  // Subject
-  const subjectField = form.querySelector('[name="subject"]');
-  if (subjectField) {
-    subjectField.value = "NEW QUOTE REQUEST | " + v("name") + " | " + v("phone");
+  // Reply directly to the customer
+  let replyTo = form.querySelector('[name="_replyto"]');
+
+  if (!replyTo) {
+    replyTo = document.createElement("input");
+    replyTo.type = "hidden";
+    replyTo.name = "_replyto";
+    form.appendChild(replyTo);
   }
 
-  const btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true;
+  replyTo.value = v("email");
 
-  try {
-    const res = await fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { "Accept": "application/json" }
-    });
-    const json = await res.json().catch(() => ({}));
+  // Dynamic email subject
+  const subject = form.querySelector('[name="_subject"]');
 
-    if (res.ok && json.success) {
-      form.reset();
-      $("#resultText").textContent = T[lang].sent;
-      $("#summary").hidden = true;
-      $("#mailReq").hidden = true;
-      $("#copy").hidden = true;
-      $("#result").hidden = false;
-    } else {
-      errEl.textContent = json.message || T[lang].failed;
-      $("#result").hidden = true;
-    }
-  } catch (e) {
-    errEl.textContent = T[lang].failed;
-    $("#result").hidden = true;
-  } finally {
-    btn.disabled = false;
-  }
+  subject.value =
+    "NEW QUOTE REQUEST | " + v("name") + " | " + v("phone");
+
+  // FormSubmit native submission
+  form.action = CONFIG.formEndpoint;
+  form.method = "POST";
+  form.enctype = "multipart/form-data";
+
+  // IMPORTANT:
+  // Do not call preventDefault() here.
+  // The browser must submit the actual files and form data.
+
 });
-
-$("#year").textContent = new Date().getFullYear();
+   $("#year").textContent = new Date().getFullYear();
 render();
 </script>
 </body>
 </html>
+
