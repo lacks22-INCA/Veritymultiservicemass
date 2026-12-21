@@ -169,6 +169,11 @@
 
   .form textarea { resize: vertical; min-height: 100px; }
 
+  .form input[type="file"] {
+    padding: .5rem;
+    background: var(--soft);
+  }
+
   .form button[type="submit"] {
     justify-self: start;
     padding: .8rem 1.4rem;
@@ -261,11 +266,11 @@
       <form
         id="priorityClubForm"
         class="form"
-        action="https://formspree.io/f/YOUR_CLUB_FORM_ID"
+        action="send.php"
         method="POST"
+        enctype="multipart/form-data"
         novalidate
       >
-        <!-- Honeypot: real users never see or fill this -->
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
                style="position:absolute;left:-9999px" aria-hidden="true">
 
@@ -295,6 +300,10 @@
         <label for="club-notes">Notes</label>
         <textarea id="club-notes" name="notes" rows="3"></textarea>
 
+        <label for="club-files">Attachments (optional, max 10 MB each)</label>
+        <input id="club-files" name="attachments[]" type="file" multiple
+               accept="image/*,.pdf,.doc,.docx">
+
         <p class="required-note">* Required</p>
 
         <button type="submit">Join Priority Club</button>
@@ -311,8 +320,9 @@
       <form
         id="estimateForm"
         class="form"
-        action="https://formspree.io/f/YOUR_ESTIMATE_FORM_ID"
+        action="send.php"
         method="POST"
+        enctype="multipart/form-data"
         novalidate
       >
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
@@ -348,6 +358,10 @@
         <label for="est-details">Project details *</label>
         <textarea id="est-details" name="details" rows="5" required></textarea>
 
+        <label for="est-files">Attachments (photos, plans, etc. — max 10 MB each)</label>
+        <input id="est-files" name="attachments[]" type="file" multiple
+               accept="image/*,.pdf,.doc,.docx">
+
         <p class="required-note">* Required</p>
 
         <button type="submit">Request Estimate</button>
@@ -378,31 +392,42 @@
 (function () {
   'use strict';
 
-  // Footer year
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
-  /**
-   * Attach AJAX submit handler to a form.
-   * Falls back gracefully with a visible error message.
-   */
+  var MAX_FILE_SIZE = 10 * 1024 * 1024; // 10 MB per file
+
   function wireForm(formId) {
     var form = document.getElementById(formId);
     if (!form) return;
 
     var status = form.querySelector('.form-status');
     var button = form.querySelector('button[type="submit"]');
+    var fileInput = form.querySelector('input[type="file"]');
 
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
 
-      // 1. Validate
       if (!form.checkValidity()) {
         form.reportValidity();
         return;
       }
 
-      // 2. Disable button to prevent double-submit
+      // Client-side size check
+      if (fileInput && fileInput.files) {
+        for (var i = 0; i < fileInput.files.length; i++) {
+          if (fileInput.files[i].size > MAX_FILE_SIZE) {
+            if (status) {
+              status.textContent =
+                'File "' + fileInput.files[i].name +
+                '" is over 10 MB. Please compress it and try again.';
+              status.className = 'form-status error';
+            }
+            return;
+          }
+        }
+      }
+
       if (button) button.disabled = true;
       if (status) {
         status.textContent = 'Sending…';
@@ -417,7 +442,10 @@
           headers: { 'Accept': 'application/json' }
         });
 
-        if (res.ok) {
+        var json = {};
+        try { json = await res.json(); } catch (_) {}
+
+        if (res.ok && json.ok) {
           form.reset();
           if (status) {
             status.textContent =
@@ -425,8 +453,7 @@
             status.className = 'form-status success';
           }
         } else {
-          var err = await res.json().catch(function () { return {}; });
-          throw new Error(err.error || 'Submission failed');
+          throw new Error(json.error || 'Submission failed');
         }
       } catch (err) {
         console.error('[form]', formId, err);
