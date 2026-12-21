@@ -4,2062 +4,595 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Plumbing, roofing, insulation, cleaning and laundry, and bathroom, kitchen and basement projects in Massachusetts. English, Español, Português, 中文.">
-<meta name="theme-color" content="#0f3a63">
-<meta property="og:url" content="https://veritymultiservicemass.com/">
-<meta property="og:title" content="Verity Multiservices Massachusetts">
-<meta property="og:description" content="Home and business services throughout Massachusetts.">
-<link rel="canonical" href="https://veritymultiservicemass.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 38 38%27%3E%3Crect width=%2738%27 height=%2738%27 rx=%278%27 fill=%27%230f3a63%27/%3E%3Cpath d=%27M8 10l11 19 11-19%27 fill=%27none%27 stroke=%27%23ffc21a%27 stroke-width=%275%27/%3E%3C/svg%3E">
-<title>Verity Multiservices Massachusetts</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..850&family=Public+Sans:wght@400;600;700&display=swap">
+<meta name="theme-color" content="#0f172a">
+<title>Home Services in Massachusetts | Plumbing, Roofing, Insulation, Remodeling</title>
+<link rel="canonical" href="https://your-username.github.io/your-repo/">
 
 <style>
-:root {
-  color-scheme: light;
-  --bg:#f7f9fb;
-  --surface:#ffffff;
-  --fg:#122033;
-  --muted:#4f6073;
-  --line:#d5dee8;
-  --brand:#0f3a63;
-  --brand-fg:#ffffff;
-  --accent:#ffc21a;
-  --accent-fg:#1c1600;
-  --c1:#1668c4;
-  --c2:#c28a00;
-  --c3:#0c8a86;
-  --c4:#b0432f;
-  --c5:#6a5a46;
-  --c6:#2f8a43;
-  --c7:#6b4fb3;
-  --display:'Archivo','Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
-  --body:'Public Sans','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
-}
-
-@media(prefers-color-scheme:dark) {
-  :root:not([data-theme="light"]) {
-    --bg:#0c1420;
-    --surface:#142033;
-    --fg:#e8eef6;
-    --muted:#a7b6c9;
-    --line:#2a3b54;
-    --brand:#8fc2f2;
-    --brand-fg:#08182a;
-    color-scheme:dark;
+  :root{
+    color-scheme:light;
+    --navy:#0f172a; --blue:#1d4ed8; --blue-dark:#1e40af;
+    --accent:#f97316; --accent-dark:#ea580c;
+    --ink:#0f172a; --muted:#64748b; --line:#e2e8f0;
+    --bg:#fff; --soft:#f8fafc;
+    --success:#15803d; --error:#b91c1c;
+    --radius:14px; --maxw:1120px;
   }
-}
-
-:root[data-theme="dark"] {
-  --bg:#0c1420;
-  --surface:#142033;
-  --fg:#e8eef6;
-  --muted:#a7b6c9;
-  --line:#2a3b54;
-  --brand:#8fc2f2;
-  --brand-fg:#08182a;
-  color-scheme:dark;
-}
-
-* {box-sizing:border-box}
-
-html {
-  scroll-behavior:smooth;
-  scroll-padding-top:5rem;
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html {scroll-behavior:auto}
-}
-
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--fg);
-  font:400 1.0625rem/1.6 var(--body);
-}
-
-h1,h2,h3 {
-  font-family:var(--display);
-  line-height:1.12;
-  margin:0;
-  text-wrap:balance;
-}
-
-h1 {
-  font-size:clamp(2.1rem,6vw,3.8rem);
-  font-weight:850;
-  font-stretch:110%;
-}
-
-h2 {
-  font-size:clamp(1.6rem,3.6vw,2.4rem);
-  font-weight:800;
-}
-
-h3 {
-  font-size:1.2rem;
-  font-weight:750;
-}
-
-p {margin:0}
-a {color:inherit}
-img {max-width:100%}
-[hidden] {display:none!important}
-
-.wrap {
-  max-width:72rem;
-  margin-inline:auto;
-  padding-left:max(16px,env(safe-area-inset-left,0px));
-  padding-right:max(16px,env(safe-area-inset-right,0px));
-}
-
-:focus-visible {
-  outline:3px solid var(--c1);
-  outline-offset:2px;
-}
-
-header {
-  position:sticky;
-  top:env(safe-area-inset-top,0px);
-  z-index:11;
-  background:var(--surface);
-  border-bottom:1px solid var(--line);
-}
-
-header .wrap {
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:.6rem 1.25rem;
-  padding-block:.65rem;
-}
-
-.logo {
-  display:flex;
-  align-items:center;
-  gap:.6rem;
-  text-decoration:none;
-  font-family:var(--display);
-  font-weight:850;
-  font-size:1.25rem;
-  font-stretch:115%;
-  margin-right:auto;
-  line-height:1.1;
-}
-
-.logo small {
-  display:block;
-  font:600 .72rem var(--body);
-  letter-spacing:.08em;
-  color:var(--muted);
-  text-transform:uppercase;
-}
-
-nav {
-  display:flex;
-  gap:1rem;
-  font-weight:600;
-  font-size:.95rem;
-}
-
-nav a {text-decoration:none}
-nav a:hover {text-decoration:underline}
-
-.langs {
-  display:flex;
-  border:1px solid var(--line);
-  border-radius:6px;
-  overflow:hidden;
-}
-
-.seg {
-  font:600 .9rem var(--body);
-  background:none;
-  border:0;
-  color:var(--fg);
-  padding:.45rem .7rem;
-  cursor:pointer;
-  min-height:40px;
-}
-
-.seg[aria-pressed="true"] {
-  background:var(--brand);
-  color:var(--brand-fg);
-}
-
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:46px;
-  padding:.6rem 1.15rem;
-  border-radius:6px;
-  border:2px solid var(--brand);
-  background:transparent;
-  color:var(--brand);
-  font:700 1rem var(--body);
-  text-decoration:none;
-  cursor:pointer;
-  text-align:center;
-}
-
-.btn.primary {
-  background:var(--accent);
-  border-color:var(--accent);
-  color:var(--accent-fg);
-}
-
-.btn:disabled {
-  opacity:.6;
-  cursor:not-allowed;
-}
-
-.hero .wrap {
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:2.5rem;
-  align-items:center;
-  padding-block:3rem;
-}
-
-.hero p {
-  font-size:1.2rem;
-  color:var(--muted);
-  margin-top:1rem;
-  max-width:34rem;
-}
-
-.actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:.75rem;
-  margin-top:1.6rem;
-}
-
-.photo {
-  position:relative;
-  aspect-ratio:4/3;
-  width:100%;
-  background:
-    repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--line) 45%,transparent) 14px 15px),
-    var(--surface);
-  border:2px dashed var(--line);
-  border-radius:8px;
-  display:grid;
-  place-items:center;
-  text-align:center;
-  padding:1rem;
-  color:var(--muted);
-  font-size:.9rem;
-  font-weight:600;
-  overflow:hidden;
-}
-
-.photo img {
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.photo video {
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background:#000;
-}
-
-.photo.filled {
-  border:0;
-  padding:0;
-}
-
-section.block {padding-block:3rem}
-
-.head {
-  display:flex;
-  flex-wrap:wrap;
-  gap:1rem;
-  justify-content:space-between;
-  align-items:end;
-  margin-bottom:1.5rem;
-}
-
-.head p {
-  color:var(--muted);
-  margin-top:.5rem;
-  max-width:40rem;
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));
-  gap:1.25rem;
-}
-
-.card {
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-top:8px solid var(--c);
-  border-radius:8px;
-  padding:1.1rem;
-  display:flex;
-  flex-direction:column;
-  gap:.75rem;
-  min-width:0;
-}
-
-.card ul {
-  margin:0;
-  padding-left:1.1rem;
-  color:var(--muted);
-}
-
-.card .btn {margin-top:auto}
-
-.steps {
-  list-style:none;
-  counter-reset:s;
-  padding:0;
-  margin:0;
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));
-  gap:1.25rem;
-}
-
-.steps li {
-  counter-increment:s;
-  border-top:3px solid var(--brand);
-  padding-top:.8rem;
-}
-
-.steps li::before {
-  content:counter(s);
-  font:850 2rem var(--display);
-  color:var(--brand);
-}
-
-.steps p {color:var(--muted)}
-
-.gallery {
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));
-  gap:1rem;
-}
-
-.two {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));
-  gap:2rem;
-  align-items:start;
-}
-
-.two>* {min-width:0}
-
-.warn {
-  border:2px solid var(--c4);
-  border-radius:8px;
-  padding:1rem 1.1rem;
-  background:var(--surface);
-}
-
-dl {
-  display:grid;
-  grid-template-columns:auto 1fr;
-  gap:.4rem 1rem;
-  margin:1rem 0 0;
-}
-
-dt {font-weight:700}
-
-dd {
-  margin:0;
-  color:var(--muted);
-  overflow-wrap:anywhere;
-}
-
-details {
-  border-bottom:1px solid var(--line);
-  padding:.8rem 0;
-}
-
-summary {
-  font-weight:700;
-  cursor:pointer;
-}
-
-details p {
-  color:var(--muted);
-  margin-top:.5rem;
-}
-
-form {
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:8px;
-  padding:1.25rem;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:1rem;
-}
-
-label {
-  display:flex;
-  flex-direction:column;
-  gap:.3rem;
-  font-weight:600;
-  font-size:.92rem;
-  min-width:0;
-}
-
-.full {grid-column:1/-1}
-
-input,select,textarea {
-  font:inherit;
-  color:var(--fg);
-  background:var(--bg);
-  border:1px solid var(--muted);
-  border-radius:6px;
-  padding:.6rem;
-  min-height:46px;
-  width:100%;
-}
-
-textarea {
-  resize:vertical;
-  min-height:110px;
-}
-
-input:focus,select:focus,textarea:focus {
-  border-color:var(--brand);
-}
-
-label.check {
-  flex-direction:row;
-  align-items:flex-start;
-  gap:.6rem;
-  font-weight:400;
-}
-
-label.check input {
-  width:1.2rem;
-  height:1.2rem;
-  min-height:0;
-  flex:none;
-  margin-top:.2rem;
-}
-
-.hp {
-  position:absolute;
-  left:-9999px;
-}
-
-#result {
-  grid-column:1/-1;
-  border:2px solid var(--brand);
-  border-radius:8px;
-  padding:1rem;
-}
-
-#result pre {
-  white-space:pre-wrap;
-  overflow-wrap:anywhere;
-  font:inherit;
-  font-size:.95rem;
-}
-
-#err {
-  color:var(--c4);
-  font-weight:600;
-}
-
-#resultText {
-  font-weight:700;
-  margin-bottom:.5rem;
-}
-
-footer {
-  border-top:1px solid var(--line);
-  background:var(--surface);
-}
-
-footer .wrap {
-  padding-block:2rem;
-  color:var(--muted);
-  font-size:.92rem;
-  display:grid;
-  gap:.5rem;
-}
-
-.quick {
-  display:flex;
-  flex-wrap:wrap;
-  gap:.6rem;
-  margin-top:.9rem;
-}
-
-.btn[aria-disabled="true"] {
-  border-style:dashed;
-  border-color:var(--muted);
-  color:var(--muted);
-  background:transparent;
-  cursor:default;
-}
-
-.tiles {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));
-  gap:1.25rem;
-}
-
-.tile {
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:8px;
-  padding:1.25rem;
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
-  gap:.8rem;
-  min-width:0;
-}
-
-.tile p {color:var(--muted)}
-
-.tile .addr {
-  overflow-wrap:anywhere;
-  user-select:all;
-  color:var(--fg);
-  font-weight:600;
-}
-
-.status {
-  border-radius:6px;
-  padding:.8rem;
-  margin-bottom:1rem;
-  font-weight:600;
-}
-
-.status.success {
-  border:1px solid #268447;
-  color:#268447;
-}
-
-@media(max-width:820px) {
-  .hero .wrap {
-    grid-template-columns:1fr;
-    padding-block:2rem;
+  *{box-sizing:border-box}
+  html,body{
+    margin:0;padding:0;
+    padding-top:env(safe-area-inset-top,0);
+    padding-bottom:env(safe-area-inset-bottom,0);
+    background:var(--bg);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;-webkit-text-size-adjust:100%;
   }
+  img{max-width:100%;height:auto;display:block}
+  [hidden]{display:none!important}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
 
-  nav {display:none}
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+  .logo:hover{text-decoration:none}
+  .logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff;display:grid;place-items:center;font-size:1.1rem}
+  .main-nav{display:flex;align-items:center;gap:1.5rem;font-size:.95rem;font-weight:600}
+  .main-nav a{color:var(--muted)}
+  .main-nav a:hover{color:var(--blue);text-decoration:none}
+  .header-cta{padding:.6rem 1.1rem;border-radius:10px;background:var(--accent);color:#fff!important;font-weight:700}
+  .header-cta:hover{background:var(--accent-dark);text-decoration:none}
+  .nav-toggle{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink)}
 
-  .logo {
-    margin-right:0;
-    width:100%;
+  .hero{background:radial-gradient(900px 400px at 15% 0%,rgba(29,78,216,.12),transparent 60%),radial-gradient(700px 400px at 90% 10%,rgba(249,115,22,.12),transparent 60%),var(--soft);border-bottom:1px solid var(--line)}
+  .hero-inner{padding:4.5rem 0 4rem;max-width:760px}
+  .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);background:rgba(29,78,216,.1);padding:.35rem .75rem;border-radius:999px;margin-bottom:1rem}
+  .hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 1rem;letter-spacing:-.02em}
+  .hero p{font-size:1.1rem;color:var(--muted);margin:0 0 1.75rem;max-width:600px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{display:inline-block;padding:.85rem 1.5rem;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer;border:0;transition:background .15s}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-dark);text-decoration:none}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:var(--accent-dark);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn-ghost:hover{background:var(--soft);text-decoration:none}
+
+  .trust-bar{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;padding:1.5rem 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted);font-weight:600}
+  .trust-bar span{display:flex;align-items:center;gap:.5rem}
+  .trust-bar .dot{width:8px;height:8px;border-radius:50%;background:var(--success)}
+
+  section{padding:4.5rem 0}
+  section.alt{background:var(--soft)}
+  .section-head{max-width:680px;margin-bottom:2.5rem}
+  .section-head h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin:0 0 .75rem;letter-spacing:-.01em}
+  .section-head p{color:var(--muted);font-size:1.05rem;margin:0}
+
+  .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem}
+  .service-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:border-color .15s,box-shadow .15s,transform .15s}
+  .service-card:hover{border-color:var(--blue);box-shadow:0 10px 30px -12px rgba(15,23,42,.18);transform:translateY(-2px)}
+  .service-icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(29,78,216,.1);color:var(--blue);margin-bottom:1rem}
+  .service-icon svg{width:24px;height:24px}
+  .service-card h3{margin:0 0 .4rem;font-size:1.1rem}
+  .service-card p{margin:0;font-size:.92rem;color:var(--muted)}
+
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+  .why-item h3{font-size:1.05rem;margin:0 0 .4rem}
+  .why-item p{color:var(--muted);font-size:.95rem;margin:0}
+
+  .club-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .club-benefits{list-style:none;padding:0;margin:1.5rem 0 0}
+  .club-benefits li{display:flex;gap:.75rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.98rem}
+  .club-benefits li:last-child{border-bottom:0}
+  .check{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--success);color:#fff;display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:2px}
+  .price-tag{display:inline-block;margin-top:1.25rem;padding:.6rem 1rem;background:rgba(249,115,22,.12);color:var(--accent-dark);border-radius:10px;font-weight:700;font-size:.95rem}
+
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.75rem;box-shadow:0 10px 40px -20px rgba(15,23,42,.15)}
+  .form{display:grid;gap:1rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .form label{display:block;font-weight:600;font-size:.9rem;margin-bottom:.35rem;color:var(--ink)}
+  .form input,.form select,.form textarea{width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;font:inherit;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s}
+  .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,78,216,.15)}
+  .form textarea{resize:vertical;min-height:110px}
+  .form input[type="file"]{padding:.5rem;background:var(--soft);cursor:pointer}
+  .form-hint{font-size:.82rem;color:var(--muted);margin-top:.35rem}
+  .form button[type="submit"]{justify-self:start;padding:.85rem 1.75rem;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;font-size:1rem;cursor:pointer;transition:background .15s,opacity .15s}
+  .form button[type="submit"]:hover{background:var(--accent-dark)}
+  .form button[type="submit"]:disabled{opacity:.6;cursor:not-allowed}
+  .form-status{margin:.25rem 0 0;font-weight:600;min-height:1.25rem;font-size:.92rem}
+  .form-status.pending{color:var(--muted)}
+  .form-status.success{color:var(--success)}
+  .form-status.error{color:var(--error)}
+  .required-note{font-size:.8rem;color:var(--muted);margin:0}
+
+  .areas-list{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1.5rem 0 0}
+  .areas-list li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;color:var(--muted)}
+
+  .faq-list{max-width:760px;margin:0 auto}
+  .faq-item{border-bottom:1px solid var(--line);padding:1.25rem 0}
+  .faq-item:first-child{border-top:1px solid var(--line)}
+  .faq-item summary{cursor:pointer;font-weight:700;font-size:1rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";font-size:1.4rem;color:var(--blue);line-height:1}
+  .faq-item[open] summary::after{content:"–"}
+  .faq-item p{margin:.75rem 0 0;color:var(--muted);font-size:.95rem}
+
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+  .contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+  .contact-card h3{margin:0 0 .35rem;font-size:1rem}
+  .contact-card p{margin:0;color:var(--muted);font-size:.95rem}
+  .contact-card a{font-weight:700}
+
+  .site-footer{background:var(--navy);color:#cbd5e1;padding:3rem 0 2rem}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  .site-footer h4{color:#fff;margin:0 0 .75rem;font-size:.95rem}
+  .site-footer p{margin:0 0 .75rem;font-size:.9rem;color:#94a3b8}
+  .site-footer ul{list-style:none;padding:0;margin:0}
+  .site-footer li{margin-bottom:.5rem}
+  .site-footer a{color:#cbd5e1;font-size:.9rem}
+  .site-footer a:hover{color:#fff}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.85rem;color:#94a3b8}
+
+  @media(max-width:860px){.club-layout{grid-template-columns:1fr;gap:2rem}.footer-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:680px){
+    .main-nav{display:none}
+    .main-nav.open{display:flex;flex-direction:column;align-items:flex-start;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:1rem 1.25rem;gap:1rem}
+    .nav-toggle{display:block}
+    .header-cta{display:none}
+    .form-row{grid-template-columns:1fr}
+    .hero-inner{padding:3rem 0 2.5rem}
+    .footer-grid{grid-template-columns:1fr}
+    section{padding:3rem 0}
   }
-}
-
-@media(max-width:520px) {
-  form {grid-template-columns:1fr}
-  header {position:static}
-}
 </style>
 </head>
-
 <body>
 
-<header>
-<div class="wrap">
-
-<a class="logo" href="#top">
-<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-<rect width="38" height="38" rx="8" fill="#0f3a63"/>
-<path d="M8 10l11 19 11-19" fill="none" stroke="#ffc21a" stroke-width="5"/>
-</svg>
-<span>Verity<small>Multiservices Massachusetts</small></span>
-</a>
-
-<nav>
-<a href="#services" data-t="navServices"></a>
-<a href="#work" data-t="navWork"></a>
-<a href="#videos" data-t="navVideos"></a>
-<a href="#connect" data-t="navPay"></a>
-<a href="#safety" data-t="navSafety"></a>
-<a href="#contact" data-t="navContact"></a>
-</nav>
-
-<div class="langs" role="group" aria-label="Language"></div>
-
-</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">★</span><span>Your Company</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#priority-club">Priority Club</a>
+      <a href="#estimate">Free Estimate</a>
+      <a href="#areas">Service Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#estimate">Get a Quote</a>
+  </div>
 </header>
 
 <main id="top">
 
-<div class="hero">
-<div class="wrap">
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">Serving Massachusetts homeowners</span>
+      <h1>Plumbing, roofing, insulation &amp; remodeling — done right.</h1>
+      <p>From a leaky pipe to a full basement finish, we handle the work and keep you informed. Free estimates. Fast response. Se habla español. Falamos português. 我们说中文。</p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#estimate">Request a Free Estimate</a>
+        <a class="btn btn-ghost" href="#priority-club">Join Priority Club</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="trust-bar">
+        <span><span class="dot"></span> Licensed &amp; insured</span>
+        <span><span class="dot"></span> Free estimates</span>
+        <span><span class="dot"></span> Same-week scheduling</span>
+        <span><span class="dot"></span> 4 languages spoken</span>
+      </div>
+    </div>
+  </section>
 
-<div>
-<h1 data-t="h1"></h1>
-<p data-t="sub"></p>
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>What we do</h2>
+        <p>Seven trades, one team. No subcontractor roulette — you get a single point of contact from quote to final walkthrough.</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6m0 0a4 4 0 0 1-4 4H4m8-4a4 4 0 0 0 4 4h4"/><path d="M6 12v4a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4v-4"/></svg></div>
+          <h3>Plumbing</h3>
+          <p>Leaks, water heaters, repiping, drain cleaning, fixture installs, emergency repairs.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 3l9 9"/><path d="M5 10v10h14V10"/></svg></div>
+          <h3>Roofing</h3>
+          <p>Shingle repair, full replacement, leaks, flashing, gutters, storm damage.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v4H4zM4 12h16v4H4zM4 20h16"/></svg></div>
+          <h3>Insulation</h3>
+          <p>Attic, wall, and basement insulation. Spray foam, blown-in, and vapor barriers.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6z"/></svg></div>
+          <h3>Cleaning &amp; Laundry</h3>
+          <p>Deep cleans, move-out cleans, recurring service, and laundry pickup &amp; delivery.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Bathroom Remodeling</h3>
+          <p>Vanities, tile, showers, tub-to-shower conversions, full gut renovations.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M8 21v-8h8v8"/></svg></div>
+          <h3>Kitchen Remodeling</h3>
+          <p>Cabinets, countertops, backsplash, plumbing, electrical, lighting.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-5h6v5"/></svg></div>
+          <h3>Basement Finishing</h3>
+          <p>Framing, drywall, flooring, egress windows, permits, and code compliance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<div class="actions">
-<a class="btn primary" href="#contact" data-t="cta"></a>
-<a class="btn" href="#services" data-t="see"></a>
-</div>
+  <section class="alt" id="why">
+    <div class="container">
+      <div class="section-head">
+        <h2>Why homeowners call us back</h2>
+        <p>No upsells, no surprises, no vanishing crews.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item"><h3>Fixed written quotes</h3><p>You approve the scope and price before anyone picks up a tool.</p></div>
+        <div class="why-item"><h3>One crew, start to finish</h3><p>The same team that quotes your job finishes your job.</p></div>
+        <div class="why-item"><h3>Clean work sites</h3><p>Drop cloths, daily cleanup, and debris hauled away.</p></div>
+        <div class="why-item"><h3>We speak your language</h3><p>English, Español, Português, and 中文 — no middleman translation.</p></div>
+      </div>
+    </div>
+  </section>
 
-<div class="quick" id="quick"></div>
-<p id="heroPhone"></p>
-</div>
+  <section id="priority-club">
+    <div class="container">
+      <div class="club-layout">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <h2>Priority Club Membership</h2>
+            <p>Members get moved to the front of the schedule and pay less per job.</p>
+          </div>
+          <ul class="club-benefits">
+            <li><span class="check">✓</span><span><strong>Front-of-line scheduling</strong> — members jump ahead of non-member jobs.</span></li>
+            <li><span class="check">✓</span><span><strong>15% off every service</strong> — applies to repairs, remodels, and recurring cleans.</span></li>
+            <li><span class="check">✓</span><span><strong>No emergency call fee</strong> — nights, weekends, and holidays included.</span></li>
+            <li><span class="check">✓</span><span><strong>Annual home inspection</strong> — we catch problems before they become expensive.</span></li>
+            <li><span class="check">✓</span><span><strong>Priority phone line</strong> — a real person picks up, not a queue.</span></li>
+          </ul>
+          <span class="price-tag">Memberships start at $19/month</span>
+        </div>
 
-<div class="photo" data-photo="hero"></div>
+        <div class="form-card">
+          <h3 style="margin:0 0 .25rem">Join the Priority Club</h3>
+          <p style="color:var(--muted);font-size:.92rem;margin:0 0 1.25rem">Fill this out and we'll set up your membership. No payment required now.</p>
 
-</div>
-</div>
+          <!-- ============================================================
+               REPLACE YOUR_WEB3FORMS_KEY_HERE WITH YOUR ACCESS KEY
+               Get it free at https://web3forms.com — no activation per form
+               ============================================================ -->
+          <form id="priorityClubForm" class="form"
+                action="https://api.web3forms.com/submit"
+                method="POST" enctype="multipart/form-data" novalidate>
 
-<section class="block" id="services">
-<div class="wrap">
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY_HERE">
+            <input type="hidden" name="subject" value="New Priority Club Membership Request">
+            <input type="hidden" name="from_name" value="Your Company Website">
+            <input type="hidden" name="form_type" value="priority_club">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
-<div class="head">
-<div>
-<h2 data-t="svcTitle"></h2>
-<p data-t="svcSub"></p>
-</div>
+            <div class="form-row">
+              <div>
+                <label for="club-name">Full name *</label>
+                <input id="club-name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div>
+                <label for="club-phone">Phone *</label>
+                <input id="club-phone" name="phone" type="tel" required autocomplete="tel">
+              </div>
+            </div>
 
-<div class="langs" role="group" id="audience">
-<button type="button" class="seg" data-a="home" data-t="forHome"></button>
-<button type="button" class="seg" data-a="biz" data-t="forBiz"></button>
-</div>
-</div>
+            <div>
+              <label for="club-email">Email *</label>
+              <input id="club-email" name="email" type="email" required autocomplete="email">
+            </div>
 
-<div class="grid" id="cards"></div>
-</div>
-</section>
+            <div>
+              <label for="club-address">Service address *</label>
+              <input id="club-address" name="address" type="text" required autocomplete="street-address">
+            </div>
 
-<section class="block">
-<div class="wrap">
-<div class="head"><h2 data-t="howTitle"></h2></div>
-<ol class="steps" id="steps"></ol>
-</div>
-</section>
+            <div>
+              <label for="club-plan">Membership plan *</label>
+              <select id="club-plan" name="plan" required>
+                <option value="">Select a plan…</option>
+                <option value="basic">Basic — $19/month</option>
+                <option value="standard">Standard — $39/month</option>
+                <option value="premium">Premium — $79/month</option>
+              </select>
+            </div>
 
-<section class="block" id="work">
-<div class="wrap">
-<div class="head">
-<div>
-<h2 data-t="workTitle"></h2>
-<p data-t="workSub"></p>
-</div>
-</div>
-<div class="gallery" id="gallery"></div>
-</div>
-</section>
+            <div>
+              <label for="club-notes">Anything we should know?</label>
+              <textarea id="club-notes" name="notes" rows="3"></textarea>
+            </div>
 
-<section class="block" id="videos">
-<div class="wrap">
-<div class="head">
-<div>
-<h2 data-t="vidTitle"></h2>
-<p data-t="vidSub"></p>
-</div>
-</div>
-<div class="tiles" id="vids"></div>
-</div>
-</section>
+            <div>
+              <label for="club-files">Attachments (optional)</label>
+              <input id="club-files" name="attachment" type="file" multiple
+                     accept="image/*,.pdf,.doc,.docx">
+              <p class="form-hint">Photos, documents — up to 5 MB per file.</p>
+            </div>
 
-<section class="block" id="connect">
-<div class="wrap">
+            <p class="required-note">* Required</p>
+            <button type="submit">Join Priority Club</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<div class="head">
-<h2 data-t="conTitle"></h2>
-</div>
+  <section id="estimate" class="alt">
+    <div class="container">
+      <div class="club-layout">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <h2>Request an Estimate</h2>
+            <p>Tell us what you need. We'll reply within one business day with a written quote.</p>
+          </div>
+          <ul class="club-benefits">
+            <li><span class="check">✓</span><span><strong>Free, no-obligation quote</strong> — no charge for the visit or the estimate.</span></li>
+            <li><span class="check">✓</span><span><strong>Attach photos or plans</strong> — helps us quote faster and more accurately.</span></li>
+            <li><span class="check">✓</span><span><strong>Response within 1 business day</strong> — usually sooner.</span></li>
+            <li><span class="check">✓</span><span><strong>No pushy sales calls</strong> — we quote, you decide.</span></li>
+          </ul>
+        </div>
 
-<div class="tiles">
+        <div class="form-card">
+          <h3 style="margin:0 0 .25rem">Tell us about your project</h3>
+          <p style="color:var(--muted);font-size:.92rem;margin:0 0 1.25rem">The more detail you give, the more accurate the estimate.</p>
 
-<div class="tile">
-<h3 data-t="payTitle"></h3>
-<p data-t="paySub"></p>
-<div id="payBtn"></div>
-<p data-t="paySafe"></p>
-</div>
+          <!-- ============================================================
+               SAME access_key — both forms send to the same inbox.
+               Set form_type to tell the two apart in your inbox.
+               ============================================================ -->
+          <form id="estimateForm" class="form"
+                action="https://api.web3forms.com/submit"
+                method="POST" enctype="multipart/form-data" novalidate>
 
-<div class="tile">
-<h3 data-t="callTitle"></h3>
-<p data-t="callSub"></p>
-<div id="videoBtn"></div>
-</div>
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY_HERE">
+            <input type="hidden" name="subject" value="New Estimate Request">
+            <input type="hidden" name="from_name" value="Your Company Website">
+            <input type="hidden" name="form_type" value="estimate_request">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
-<div class="tile">
-<h3 data-t="mailTitle"></h3>
-<p data-t="mailSub"></p>
-<p class="addr" id="mailAddr"></p>
-<div id="mailBtn"></div>
-</div>
+            <div class="form-row">
+              <div>
+                <label for="est-name">Full name *</label>
+                <input id="est-name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div>
+                <label for="est-phone">Phone *</label>
+                <input id="est-phone" name="phone" type="tel" required autocomplete="tel">
+              </div>
+            </div>
 
-</div>
-</div>
-</section>
+            <div>
+              <label for="est-email">Email *</label>
+              <input id="est-email" name="email" type="email" required autocomplete="email">
+            </div>
 
-<section class="block" id="safety">
-<div class="wrap two">
+            <div class="form-row">
+              <div>
+                <label for="est-service">Service needed *</label>
+                <select id="est-service" name="service" required>
+                  <option value="">Select a service…</option>
+                  <option value="plumbing">Plumbing</option>
+                  <option value="roofing">Roofing</option>
+                  <option value="insulation">Insulation</option>
+                  <option value="cleaning">Cleaning &amp; Laundry</option>
+                  <option value="bathroom">Bathroom Remodeling</option>
+                  <option value="kitchen">Kitchen Remodeling</option>
+                  <option value="basement">Basement Finishing</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div>
+                <label for="est-address">Service address</label>
+                <input id="est-address" name="address" type="text" autocomplete="street-address">
+              </div>
+            </div>
 
-<div>
-<h2 data-t="safeTitle"></h2>
-<p data-t="safeSub" style="margin-top:.6rem"></p>
-<dl id="licenses"></dl>
-<p class="warn" data-t="emergency" style="margin-top:1.25rem"></p>
-</div>
+            <div>
+              <label for="est-details">Project details *</label>
+              <textarea id="est-details" name="details" rows="5" required
+                placeholder="What needs to be done? Rough size, timeline, anything you've already tried."></textarea>
+            </div>
 
-<div>
-<h2 data-t="faqTitle"></h2>
-<div id="faq"></div>
-</div>
+            <div>
+              <label for="est-files">Photos, plans, or documents (optional)</label>
+              <input id="est-files" name="attachment" type="file" multiple
+                     accept="image/*,.pdf,.doc,.docx">
+              <p class="form-hint">Up to 5 MB per file. Photos of the problem help a lot.</p>
+            </div>
 
-</div>
-</section>
+            <p class="required-note">* Required</p>
+            <button type="submit">Request Estimate</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="block" id="contact">
-<div class="wrap two">
+  <section id="areas">
+    <div class="container">
+      <div class="section-head">
+        <h2>Where we work</h2>
+        <p>We serve homeowners across eastern and central Massachusetts.</p>
+      </div>
+      <ul class="areas-list">
+        <li>Boston</li><li>Cambridge</li><li>Somerville</li><li>Brookline</li>
+        <li>Newton</li><li>Quincy</li><li>Waltham</li><li>Malden</li>
+        <li>Medford</li><li>Everett</li><li>Revere</li><li>Lynn</li>
+        <li>Framingham</li><li>Lowell</li><li>Worcester</li>
+      </ul>
+    </div>
+  </section>
 
-<div>
-<h2 data-t="contactTitle"></h2>
-<p data-t="contactSub" style="margin-top:.6rem"></p>
-<dl id="info"></dl>
-</div>
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Are estimates really free?</summary><p>Yes. We visit, look at the work, and send you a written quote. No charge, no obligation.</p></details>
+        <details class="faq-item"><summary>How fast can you start?</summary><p>Most jobs are scheduled within a week. Priority Club members get moved to the front of the line.</p></details>
+        <details class="faq-item"><summary>Are you licensed and insured?</summary><p>Yes — fully licensed and insured in Massachusetts. We're happy to send proof before work begins.</p></details>
+        <details class="faq-item"><summary>Do you speak Spanish, Portuguese, or Chinese?</summary><p>Yes — we speak English, Español, Português, and 中文.</p></details>
+        <details class="faq-item"><summary>What if I'm not sure what service I need?</summary><p>Describe the problem in the estimate form and we'll tell you what's involved — no pressure.</p></details>
+      </div>
+    </div>
+  </section>
 
-<form
-  id="form"
-  action="https://formsubmit.co/Verityservicemass@gmail.com"
-  method="POST"
-  enctype="multipart/form-data"
->
-
-<input type="hidden" name="_subject" id="emailSubject" value="New Quote Request - Verity Multiservices">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_url" value="https://veritymultiservicemass.com/">
-<input type="hidden" name="_next" value="https://veritymultiservicemass.com/?submitted=1">
-
-<label>
-<span data-t="fName"></span>
-<input id="name" name="Customer Name" autocomplete="name" required maxlength="80">
-</label>
-
-<label>
-<span data-t="fPhone"></span>
-<input id="phone" name="Phone" type="tel" autocomplete="tel" required maxlength="30">
-</label>
-
-<label>
-<span data-t="fEmail"></span>
-<input id="email" name="email" type="email" autocomplete="email" maxlength="120">
-</label>
-
-<label>
-<span data-t="fTown"></span>
-<input id="town" name="City or Town" autocomplete="address-level2" maxlength="80">
-</label>
-
-<label>
-<span data-t="fService"></span>
-<select id="service" name="Service Requested" required></select>
-</label>
-
-<label>
-<span data-t="fType"></span>
-<select id="ptype" name="Property Type"></select>
-</label>
-
-<label class="full">
-<span data-t="fMsg"></span>
-<textarea id="msg" name="Project Description" rows="4" maxlength="1500"></textarea>
-</label>
-
-<label class="full">
-<span>Upload Photos or Videos (Optional)</span>
-<input
-  type="file"
-  id="attachments"
-  name="attachment"
-  accept="image/*,video/*"
-  multiple
->
-<small>Attach pictures or videos of your project. Maximum combined size: 10 MB.</small>
-</label>
-
-<label class="check full">
-<input type="checkbox" id="ok" name="Consent" value="Yes" required>
-<span data-t="consent"></span>
-</label>
-
-<input class="hp" id="website" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-<button class="btn primary full" id="sendButton" type="submit" data-t="send"></button>
-
-<p class="full" id="err" role="alert" aria-live="polite"></p>
-
-<div id="result" hidden role="status">
-<p id="resultText"></p>
-<pre id="summary"></pre>
-<a class="btn primary" id="mailReq" data-t="mailReq"></a>
-<button type="button" class="btn" id="copy" data-t="copy"></button>
-</div>
-
-</form>
-</div>
-</section>
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact us</h2>
+        <p>Prefer to talk? Call, email, or send a message through the forms above.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Phone</h3><p><a href="tel:+15555555555">(555) 555-5555</a></p></div>
+        <div class="contact-card"><h3>Email</h3><p><a href="mailto:info@your-domain.com">info@your-domain.com</a></p></div>
+        <div class="contact-card"><h3>Hours</h3><p>Mon–Fri 8am–6pm · Sat 9am–3pm · Emergency line 24/7</p></div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer>
-<div class="wrap">
-<p><strong>Verity Multiservices Massachusetts</strong></p>
-<p data-t="privacy"></p>
-<p>© <span id="year"></span> Verity Multiservices Massachusetts</p>
-</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Your Company</h4>
+        <p>Plumbing, roofing, insulation, cleaning, and remodeling for Massachusetts homeowners.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Plumbing</a></li>
+          <li><a href="#services">Roofing</a></li>
+          <li><a href="#services">Insulation</a></li>
+          <li><a href="#services">Remodeling</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#priority-club">Priority Club</a></li>
+          <li><a href="#estimate">Free Estimate</a></li>
+          <li><a href="#areas">Service Areas</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Your Company. All rights reserved.</span>
+      <span>Licensed &amp; insured in Massachusetts</span>
+    </div>
+  </div>
 </footer>
 
 <script>
-
-/* ==========================================================
-   BUSINESS SETTINGS
-   Edit only the information below.
-   ========================================================== */
-
-const CONFIG = {
-
-  phone: "",
-
-  // Public business email displayed on the website.
-  email: "service_quotes@veritymultiservicemass.com",
-
-  // Actual recipient of customer quote requests.
-  formEndpoint: "https://formsubmit.co/Verityservicemass@gmail.com",
-
-  hours: "",
-
-  paymentUrl: "",
-
-  videoCallUrl: "",
-
-  videos: ["", "", ""],
-
-  licenses: {
-    plumbing: "",
-    csl: "",
-    hic: "",
-    insurance: ""
-  },
-
-  // ORIGINAL PHOTO FILENAMES PRESERVED.
-  photos: {
-    hero: "photos/Complete Home Improvement Services Collage (1).png",
-    plumbing: "photos/Friendly Kitchen Plumbing Inspection.png",
-    roofing: "photos/Sunset Rooftop Roofing Crew.png",
-    insulation: "photos/Installing Pink Fiberglass Insulation.png",
-    cleaning: "photos/Smiling Woman Folding Laundry.png",
-    building: "photos/Collaborative Kitchen Renovation Planning.png",
-
-    work1: "photos/work1.png",
-    work2: "photos/work2.png",
-    work3: "photos/work3.png",
-    work4: "photos/work4.png",
-    work5: "photos/work5.png",
-    work6: "photos/work6.png"
-  }
-};
-
-
-/* ==========================================================
-   SERVICES
-   ========================================================== */
-
-const SERVICES = [
-  ["plumbing","--c1"],
-  ["roofing","--c4"],
-  ["insulation","--c2"],
-  ["cleaning","--c6"],
-  ["building","--c5"]
-];
-
-
-/* ==========================================================
-   TRANSLATIONS
-   ========================================================== */
-
-const T = {
-
-en: {
-label:"EN",
-html:"en",
-
-navVideos:"Videos",
-navPay:"Pay online",
-vidTitle:"Videos",
-vidSub:"See our team and our work.",
-vid:"Video",
-watch:"Watch video",
-conTitle:"Payments, video calls and email",
-
-payTitle:"Online payment",
-paySub:"Pay your invoice or deposit on a secure payment page.",
-paySafe:"Pay only the amount on your written estimate or invoice. For home improvement work, Massachusetts limits the deposit before work starts, generally to one third of the price. We never ask for gift cards.",
-payNow:"Pay online",
-
-callTitle:"Video call",
-callSub:"Show us the problem with your phone.",
-callNow:"Video call",
-
-mailTitle:"Email",
-mailSub:"Send us your questions and photos.",
-mailNow:"Send email",
-
-soon:"coming soon",
-
-navServices:"Services",
-navWork:"Our work",
-navSafety:"Licenses",
-navContact:"Contact",
-
-h1:"One call for your home or business in Massachusetts",
-sub:"One company for plumbing, roofing, insulation, cleaning, laundry, and bathroom, kitchen and basement projects.",
-
-cta:"Request an estimate",
-see:"See services",
-call:"Call or text",
-
-svcTitle:"Our services",
-svcSub:"Choose home or business to see the kind of work we take on.",
-forHome:"For home",
-forBiz:"For business",
-ask:"Request this service",
-photo:"Photo",
-
-s: {
-plumbing:["Plumbing","Repairs, installations and drain work.",["Leaks and clogged drains","Water heaters","Kitchen and bathroom fixtures"],["Restroom and kitchen plumbing","Drain maintenance","Fixtures for new tenant space"]],
-roofing:["Roofing","Repairs and replacement for New England weather.",["Shingle roofs","Leak and storm repairs","Gutters and flashing"],["Flat roofs","Membrane repairs","Roof inspections"]],
-insulation:["Insulation","Insulation and air sealing for New England winters and summers.",["Attic insulation","Wall and basement insulation","Air sealing and drafts"],["Wall and ceiling insulation","Roof insulation","Pipe insulation"]],
-cleaning:["Cleaning and laundry","Regular or one-time cleaning, plus wash and fold laundry.",["House and apartment cleaning","Deep, move-in and move-out cleaning","Wash and fold: ask about pickup and delivery"],["Offices and common areas","After-construction cleanup","Uniforms and linens"]],
-building:["Building projects","Bathrooms, kitchens and basements, remodeled or newly built.",["Bathrooms","Kitchens","Basements"],["Restrooms","Kitchens and break rooms","Basements and storage areas"]]
-},
-
-howTitle:"How it works",
-
-steps:[
-["Tell us what you need","Send the form or email us. Photos of the problem help."],
-["We review and visit","We ask questions and visit the site when needed."],
-["You get a written estimate","Price and scope in writing before work starts."],
-["We do the work","We agree on a date and check the result with you."]
-],
-
-workTitle:"Our work",
-workSub:"Photos of recent projects.",
-
-safeTitle:"Licenses and safety",
-safeSub:"Massachusetts requires licenses for many of these trades. Ask us to show them before work begins.",
-
-lic:{
-plumbing:"Plumbing and gas",
-csl:"Construction supervisor",
-hic:"Home improvement registration",
-insurance:"Insurance"
-},
-
-pending:"Number to be added",
-
-emergency:"Do you smell gas, see fire or hear a carbon monoxide alarm? Leave the building now and call 911 from outside. Do not wait for a form reply.",
-
-faqTitle:"Common questions",
-
-faq:[
-["Do you work with both homes and businesses?","Yes. Choose home or business in the form."],
-["Can I ask for more than one service?","Yes. Pick the main one and describe the others in the message."],
-["Which languages can I use?","You can write to us in English, Spanish, Portuguese or Chinese."],
-["Do you help with permits?","Many plumbing, roofing, insulation and building jobs need a permit. Ask us who will apply for it, and make sure your written estimate says so."]
-],
-
-contactTitle:"Request an estimate",
-contactSub:"Tell us about the job. Your name, phone number and service are required.",
-
-fName:"Your name",
-fPhone:"Phone",
-fEmail:"Email (optional)",
-fTown:"City or town",
-fService:"Service",
-fType:"Property",
-choose:"Choose a service",
-types:["Home","Business"],
-fMsg:"What do you need?",
-consent:"You may contact me about this request.",
-send:"Send request",
-
-errReq:"Please add your name, phone number and service, and check the consent box.",
-errEmail:"Please check the email address.",
-sent:"Thank you. Your request was submitted. We will contact you soon.",
-failed:"Your request could not be submitted. Please email us directly.",
-ready:"Your request has not been sent yet.",
-copy:"Copy request",
-copied:"Copied",
-
-phone:"Phone",
-email:"Email",
-hours:"Hours",
-area:"Service area",
-toAdd:"To be added",
-
-areaValue:"Massachusetts",
-mailReq:"Email this request",
-
-privacy:"We use the information you send only to respond to your request. Please do not include card numbers, Social Security numbers or passwords."
-},
-
-
-es: {
-label:"ES",
-html:"es",
-
-navVideos:"Videos",
-navPay:"Pagar en línea",
-vidTitle:"Videos",
-vidSub:"Conozca a nuestro equipo y nuestro trabajo.",
-vid:"Video",
-watch:"Ver video",
-conTitle:"Pagos, videollamadas y correo",
-
-payTitle:"Pago en línea",
-paySub:"Pague su factura o depósito en una página de pago segura.",
-paySafe:"Pague solo la cantidad de su presupuesto o factura escrita. En mejoras del hogar, Massachusetts limita el depósito antes de empezar, por lo general a un tercio del precio. Nunca pedimos tarjetas de regalo.",
-payNow:"Pagar en línea",
-
-callTitle:"Videollamada",
-callSub:"Muéstrenos el problema desde su teléfono.",
-callNow:"Videollamada",
-
-mailTitle:"Correo electrónico",
-mailSub:"Envíenos sus preguntas y fotos.",
-mailNow:"Enviar correo",
-
-soon:"próximamente",
-
-navServices:"Servicios",
-navWork:"Trabajos",
-navSafety:"Licencias",
-navContact:"Contacto",
-
-h1:"Una sola llamada para su casa o negocio en Massachusetts",
-sub:"Una sola empresa para plomería, techos, aislamiento, limpieza, lavandería y proyectos de baños, cocinas y sótanos.",
-
-cta:"Pedir presupuesto",
-see:"Ver servicios",
-call:"Llame o envíe texto",
-
-svcTitle:"Nuestros servicios",
-svcSub:"Elija hogar o negocio para ver los trabajos que hacemos.",
-forHome:"Hogar",
-forBiz:"Negocio",
-ask:"Pedir este servicio",
-photo:"Foto",
-
-s:{
-plumbing:["Plomería","Reparaciones, instalaciones y desagües.",["Fugas y desagües tapados","Calentadores de agua","Accesorios de cocina y baño"],["Plomería de baños y cocinas","Mantenimiento de desagües","Instalaciones para locales nuevos"]],
-roofing:["Techos","Reparación y reemplazo para el clima de Nueva Inglaterra.",["Techos de tejas","Goteras y daños por tormenta","Canaletas y tapajuntas"],["Techos planos","Reparación de membranas","Inspección de techos"]],
-insulation:["Aislamiento","Aislamiento y sellado para los inviernos y veranos de Nueva Inglaterra.",["Aislamiento de ático","Aislamiento de paredes y sótanos","Sellado contra corrientes de aire"],["Aislamiento de paredes y cielos rasos","Aislamiento de techos","Aislamiento de tuberías"]],
-cleaning:["Limpieza y lavandería","Limpieza regular o de una sola vez, además de lavado y doblado de ropa.",["Casas y apartamentos","Limpieza profunda y de mudanza","Lavado y doblado: pregunte por recogida y entrega"],["Oficinas y áreas comunes","Limpieza después de obra","Uniformes y lencería"]],
-building:["Proyectos de construcción","Baños, cocinas y sótanos, remodelados o nuevos.",["Baños","Cocinas","Sótanos"],["Baños para personal y clientes","Cocinas y salas de descanso","Sótanos y áreas de almacén"]]
-},
-
-howTitle:"Cómo funciona",
-
-steps:[
-["Díganos qué necesita","Envíe el formulario o escríbanos. Las fotos del problema ayudan."],
-["Revisamos y visitamos","Hacemos preguntas y visitamos el lugar si es necesario."],
-["Recibe un presupuesto escrito","Precio y alcance por escrito antes de empezar."],
-["Hacemos el trabajo","Acordamos una fecha y revisamos el resultado con usted."]
-],
-
-workTitle:"Nuestros trabajos",
-workSub:"Fotos de proyectos recientes.",
-
-safeTitle:"Licencias y seguridad",
-safeSub:"Massachusetts exige licencias para muchos de estos oficios. Pida verlas antes de comenzar.",
-
-lic:{
-plumbing:"Plomería y gas",
-csl:"Supervisor de construcción",
-hic:"Registro de mejoras del hogar",
-insurance:"Seguro"
-},
-
-pending:"Número por agregar",
-
-emergency:"¿Huele a gas, ve fuego o escucha la alarma de monóxido de carbono? Salga del edificio ya y llame al 911 desde afuera. No espere respuesta del formulario.",
-
-faqTitle:"Preguntas frecuentes",
-
-faq:[
-["¿Trabajan con casas y negocios?","Sí. Elija hogar o negocio en el formulario."],
-["¿Puedo pedir más de un servicio?","Sí. Elija el principal y describa los demás en el mensaje."],
-["¿En qué idiomas puedo escribir?","En inglés, español, portugués o chino."],
-["¿Ayudan con los permisos?","Muchos trabajos de plomería, techos, aislamiento y construcción requieren permiso. Pregúntenos quién lo tramita e inclúyalo en el presupuesto escrito."]
-],
-
-contactTitle:"Pedir presupuesto",
-contactSub:"Cuéntenos sobre el trabajo. Nombre, teléfono y servicio son obligatorios.",
-
-fName:"Su nombre",
-fPhone:"Teléfono",
-fEmail:"Correo (opcional)",
-fTown:"Ciudad o pueblo",
-fService:"Servicio",
-fType:"Propiedad",
-choose:"Elija un servicio",
-types:["Hogar","Negocio"],
-fMsg:"¿Qué necesita?",
-consent:"Pueden contactarme sobre esta solicitud.",
-send:"Enviar solicitud",
-
-errReq:"Escriba su nombre, teléfono y servicio, y marque la casilla de permiso.",
-errEmail:"Revise el correo electrónico.",
-sent:"Gracias. Su solicitud fue enviada.",
-failed:"Su solicitud no se envió. Envíela por correo.",
-ready:"Su solicitud todavía no se ha enviado.",
-copy:"Copiar solicitud",
-copied:"Copiado",
-
-phone:"Teléfono",
-email:"Correo",
-hours:"Horario",
-area:"Área de servicio",
-toAdd:"Por agregar",
-
-areaValue:"Massachusetts",
-mailReq:"Enviar por correo",
-
-privacy:"Usamos sus datos solo para responder su solicitud. No incluya números de tarjeta, de Seguro Social ni contraseñas."
-},
-
-
-pt: {
-label:"PT",
-html:"pt-BR",
-
-navVideos:"Vídeos",
-navPay:"Pagar online",
-vidTitle:"Vídeos",
-vidSub:"Conheça nossa equipe e nosso trabalho.",
-vid:"Vídeo",
-watch:"Ver vídeo",
-conTitle:"Pagamentos, videochamadas e e-mail",
-
-payTitle:"Pagamento online",
-paySub:"Pague sua fatura ou sinal em uma página de pagamento segura.",
-paySafe:"Pague apenas o valor do orçamento ou fatura por escrito. Em reformas residenciais, Massachusetts limita o sinal antes do início, em geral a um terço do preço. Nunca pedimos cartões-presente.",
-payNow:"Pagar online",
-
-callTitle:"Videochamada",
-callSub:"Mostre o problema pelo seu celular.",
-callNow:"Videochamada",
-
-mailTitle:"E-mail",
-mailSub:"Envie suas perguntas e fotos.",
-mailNow:"Enviar e-mail",
-
-soon:"em breve",
-
-navServices:"Serviços",
-navWork:"Trabalhos",
-navSafety:"Licenças",
-navContact:"Contato",
-
-h1:"Uma só ligação para sua casa ou empresa em Massachusetts",
-sub:"Uma só empresa para encanamento, telhados, isolamento, limpeza, lavanderia e reformas de banheiros, cozinhas e porões.",
-
-cta:"Pedir orçamento",
-see:"Ver serviços",
-call:"Ligue ou mande mensagem",
-
-svcTitle:"Nossos serviços",
-svcSub:"Escolha casa ou empresa para ver os trabalhos que fazemos.",
-forHome:"Casa",
-forBiz:"Empresa",
-ask:"Pedir este serviço",
-photo:"Foto",
-
-s:{
-plumbing:["Encanamento","Consertos, instalações e desentupimento.",["Vazamentos e ralos entupidos","Aquecedores de água","Louças e metais de cozinha e banheiro"],["Banheiros e cozinhas comerciais","Manutenção de drenagem","Instalações para novos pontos"]],
-roofing:["Telhados","Consertos e troca para o clima da Nova Inglaterra.",["Telhados de telha asfáltica","Goteiras e danos de tempestade","Calhas e rufos"],["Telhados planos","Reparo de membranas","Inspeção de telhados"]],
-insulation:["Isolamento térmico","Isolamento e vedação para o inverno e o verão da Nova Inglaterra.",["Isolamento de sótão","Isolamento de paredes e porões","Vedação contra correntes de ar"],["Isolamento de paredes e forros","Isolamento de telhados","Isolamento de tubulações"]],
-cleaning:["Limpeza e lavanderia","Limpeza regular ou avulsa, além de lavar e dobrar roupas.",["Casas e apartamentos","Faxina pesada e de mudança","Lavar e dobrar: pergunte sobre coleta e entrega"],["Escritórios e áreas comuns","Limpeza pós-obra","Uniformes e enxoval"]],
-building:["Obras e reformas","Banheiros, cozinhas e porões, reformados ou novos.",["Banheiros","Cozinhas","Porões"],["Banheiros comerciais","Cozinhas e copas","Porões e áreas de depósito"]]
-},
-
-howTitle:"Como funciona",
-
-steps:[
-["Conte o que precisa","Envie o formulário ou escreva para nós. Fotos do problema ajudam."],
-["Avaliamos e visitamos","Fazemos perguntas e visitamos o local quando necessário."],
-["Você recebe um orçamento escrito","Preço e escopo por escrito antes de começar."],
-["Fazemos o serviço","Combinamos a data e conferimos o resultado com você."]
-],
-
-workTitle:"Nossos trabalhos",
-workSub:"Fotos de projetos recentes.",
-
-safeTitle:"Licenças e segurança",
-safeSub:"Massachusetts exige licença para muitos desses ofícios. Peça para ver antes do início.",
-
-lic:{
-plumbing:"Encanamento e gás",
-csl:"Supervisor de obras",
-hic:"Registro de reforma residencial",
-insurance:"Seguro"
-},
-
-pending:"Número a adicionar",
-
-emergency:"Sentiu cheiro de gás, viu fogo ou ouviu o alarme de monóxido de carbono? Saia do prédio agora e ligue para o 911 do lado de fora. Não espere resposta do formulário.",
-
-faqTitle:"Perguntas frequentes",
-
-faq:[
-["Atendem casas e empresas?","Sim. Escolha casa ou empresa no formulário."],
-["Posso pedir mais de um serviço?","Sim. Escolha o principal e descreva os outros na mensagem."],
-["Em quais idiomas posso escrever?","Em inglês, espanhol, português ou chinês."],
-["Vocês ajudam com as licenças de obra (permits)?","Muitos serviços de encanamento, telhado, isolamento e construção precisam de permit. Pergunte quem vai solicitar e inclua isso no orçamento escrito."]
-],
-
-contactTitle:"Pedir orçamento",
-contactSub:"Conte sobre o serviço. Nome, telefone e serviço são obrigatórios.",
-
-fName:"Seu nome",
-fPhone:"Telefone",
-fEmail:"E-mail (opcional)",
-fTown:"Cidade",
-fService:"Serviço",
-fType:"Imóvel",
-choose:"Escolha um serviço",
-types:["Casa","Empresa"],
-fMsg:"Do que você precisa?",
-consent:"Podem entrar em contato comigo sobre este pedido.",
-send:"Enviar pedido",
-
-errReq:"Preencha nome, telefone e serviço, e marque a autorização.",
-errEmail:"Confira o e-mail.",
-sent:"Obrigado. Seu pedido foi enviado.",
-failed:"Seu pedido não foi enviado. Mande por e-mail.",
-ready:"Seu pedido ainda não foi enviado.",
-copy:"Copiar pedido",
-copied:"Copiado",
-
-phone:"Telefone",
-email:"E-mail",
-hours:"Horário",
-area:"Área de atendimento",
-toAdd:"A adicionar",
-
-areaValue:"Massachusetts",
-mailReq:"Enviar por e-mail",
-
-privacy:"Usamos seus dados apenas para responder ao pedido. Não inclua números de cartão, Social Security ou senhas."
-},
-
-
-zh: {
-label:"中文",
-html:"zh-CN",
-
-navVideos:"视频",
-navPay:"在线支付",
-vidTitle:"视频",
-vidSub:"看看我们的团队和工程。",
-vid:"视频",
-watch:"观看视频",
-conTitle:"付款、视频通话与邮件",
-
-payTitle:"在线支付",
-paySub:"在安全的支付页面支付账单或定金。",
-paySafe:"请只按书面报价或账单上的金额付款。家居装修工程在开工前的定金，麻州规定一般不得超过总价的三分之一。我们绝不要求用礼品卡付款。",
-payNow:"在线支付",
-
-callTitle:"视频通话",
-callSub:"用手机向我们展示问题。",
-callNow:"视频通话",
-
-mailTitle:"电子邮件",
-mailSub:"发送您的问题和照片。",
-mailNow:"发送邮件",
-
-soon:"即将开通",
-
-navServices:"服务项目",
-navWork:"工程实例",
-navSafety:"执照",
-navContact:"联系我们",
-
-h1:"麻州住宅与商业服务，一个电话搞定",
-sub:"水管、屋顶、保温隔热、清洁与洗衣，以及浴室、厨房和地下室装修，一家公司全包。",
-
-cta:"索取报价",
-see:"查看服务",
-call:"电话或短信",
-
-svcTitle:"服务项目",
-svcSub:"选择住宅或商业，查看我们承接的工作。",
-forHome:"住宅",
-forBiz:"商业",
-ask:"预约此服务",
-photo:"照片",
-
-s:{
-plumbing:["水管工程","维修、安装和下水道疏通。",["漏水和堵塞","热水器","厨房和卫浴设备"],["商用卫生间和厨房管道","下水道保养","新租户空间安装"]],
-roofing:["屋顶工程","适应新英格兰气候的维修与更换。",["瓦片屋顶","漏水和风暴维修","排水槽和防水板"],["平屋顶","防水膜维修","屋顶检查"]],
-insulation:["保温隔热","适应新英格兰冬夏气候的保温与密封。",["阁楼保温","墙体和地下室保温","密封缝隙、防漏风"],["墙体和天花板保温","屋顶保温","管道保温"]],
-cleaning:["清洁与洗衣","定期或单次清洁，并提供衣物洗涤折叠。",["住宅和公寓清洁","深度清洁与搬家清洁","洗衣折叠：取送服务请咨询"],["办公室和公共区域","装修后清洁","员工制服和布草"]],
-building:["建筑装修","浴室、厨房和地下室的翻新与新建。",["浴室","厨房","地下室"],["商用卫生间","厨房和员工休息室","地下室和储物区"]]
-},
-
-howTitle:"服务流程",
-
-steps:[
-["告诉我们您的需求","填写表格或发送邮件。附上问题照片更有帮助。"],
-["评估与上门","我们了解情况，必要时上门查看。"],
-["收到书面报价","开工前书面说明价格和工作范围。"],
-["施工","约定日期，完工后与您一起验收。"]
-],
-
-workTitle:"工程实例",
-workSub:"近期项目照片。",
-
-safeTitle:"执照与安全",
-safeSub:"麻州规定许多工种必须持有执照。开工前请要求查看。",
-
-lic:{
-plumbing:"水管与燃气",
-csl:"建筑主管执照",
-hic:"家居装修注册",
-insurance:"保险"
-},
-
-pending:"编号待补充",
-
-emergency:"闻到燃气味、看到火情或一氧化碳报警器响起？请立即离开建筑物，到室外拨打 911。不要等待表格回复。",
-
-faqTitle:"常见问题",
-
-faq:[
-["住宅和商业都做吗？","都做。请在表格中选择住宅或商业。"],
-["可以同时预约多项服务吗？","可以。选择主要项目，其他内容写在留言中。"],
-["可以用哪些语言留言？","英语、西班牙语、葡萄牙语或中文。"],
-["能协助办理施工许可吗？","许多水管、屋顶、保温和建筑工程需要许可。请询问由谁申请，并写入书面报价。"]
-],
-
-contactTitle:"索取报价",
-contactSub:"请说明工作内容。姓名、电话和服务项目为必填。",
-
-fName:"姓名",
-fPhone:"电话",
-fEmail:"电子邮箱（选填）",
-fTown:"城市或城镇",
-fService:"服务项目",
-fType:"物业类型",
-choose:"请选择服务",
-types:["住宅","商业"],
-fMsg:"您需要什么服务？",
-consent:"同意就此请求与我联系。",
-send:"提交请求",
-
-errReq:"请填写姓名、电话和服务项目，并勾选同意。",
-errEmail:"请检查电子邮箱。",
-sent:"谢谢，您的请求已发送。",
-failed:"请求未发送成功。请通过邮件发送。",
-ready:"您的请求尚未发送。",
-copy:"复制内容",
-copied:"已复制",
-
-phone:"电话",
-email:"邮箱",
-hours:"营业时间",
-area:"服务区域",
-toAdd:"待补充",
-
-areaValue:"马萨诸塞州（麻州）",
-mailReq:"通过邮件发送",
-
-privacy:"您提供的信息仅用于回复您的请求。请勿填写银行卡号、社会安全号或密码。"
-}
-
-};
-
-
-/* ==========================================================
-   WEBSITE JAVASCRIPT
-   ========================================================== */
-
-const $ = selector => document.querySelector(selector);
-const $$ = selector => [...document.querySelectorAll(selector)];
-
-const el = (tag,text,cls) => {
-  const element = document.createElement(tag);
-  if (text !== undefined && text !== null) {
-    element.textContent = text;
-  }
-  if (cls) element.className = cls;
-  return element;
-};
-
-
-/* LANGUAGE STORAGE */
-
-const store = {
-  get() {
-    try {
-      return localStorage.getItem("lang");
-    } catch(error) {
-      return null;
-    }
-  },
-
-  set(value) {
-    try {
-      localStorage.setItem("lang",value);
-    } catch(error) {}
-  }
-};
-
-let lang = store.get() ||
-  (navigator.language || "en").slice(0,2).toLowerCase();
-
-if (!T[lang]) lang = "en";
-
-let audience = "home";
-
-
-/* PHOTO LOADING */
-
-function photo(box,key,label) {
-
-  box.replaceChildren();
-  box.classList.remove("filled");
-
-  box.textContent = T[lang].photo + ": " + label;
-
-  if (!CONFIG.photos[key]) return;
-
-  const img = el("img");
-  img.alt = label;
-  img.decoding = "async";
-  img.loading = "lazy";
-
-  img.onload = () => {
-    box.replaceChildren(img);
-    box.classList.add("filled");
-  };
-
-  img.onerror = () => {
-    box.classList.remove("filled");
-  };
-
-  img.src = CONFIG.photos[key];
-}
-
-
-/* SERVICE CARDS */
-
-function cards() {
-
-  const t = T[lang];
-
-  $("#cards").replaceChildren(
-    ...SERVICES.map(([id,color]) => {
-
-      const [name,desc,home,biz] = t.s[id];
-
-      const card = el("article","","card");
-
-      card.style.setProperty("--c",`var(${color})`);
-
-      const pic = el("div","","photo");
-
-      photo(pic,id,name);
-
-      const ul = el("ul");
-
-      (audience === "home" ? home : biz)
-        .forEach(item => ul.append(el("li",item)));
-
-      const a = el("a",t.ask,"btn");
-
-      a.href = "#contact";
-
-      a.addEventListener("click",() => {
-        $("#service").value = id;
-        $("#ptype").value = audience === "home" ? "0" : "1";
-      });
-
-      card.append(
-        pic,
-        el("h3",name),
-        el("p",desc),
-        ul,
-        a
-      );
-
-      return card;
-    })
-  );
-
-  $$("#audience button").forEach(button => {
-    button.setAttribute(
-      "aria-pressed",
-      button.dataset.a === audience
-    );
-  });
-}
-
-
-/* LABEL AND VALUE PAIRS */
-
-function pairs(target,rows) {
-
-  $(target).replaceChildren(
-    ...rows.flatMap(([key,value]) => [
-      el("dt",key),
-      el("dd",value)
-    ])
-  );
-}
-
-
-/* BUTTONS AND LINKS */
-
-function action(label,url,primary) {
-
-  const valid = /^(https:\/\/|mailto:|tel:)/.test(url);
-
-  const a = el(
-    "a",
-    valid ? label : label + " (" + T[lang].soon + ")",
-    primary ? "btn primary" : "btn"
-  );
-
-  if (valid) {
-
-    a.href = url;
-
-    if (url.startsWith("https://")) {
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-    }
-
-  } else {
-
-    a.setAttribute("aria-disabled","true");
-    a.setAttribute("tabindex","-1");
-
+(function () {
+  'use strict';
+
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
   }
 
-  return a;
-}
+  var MAX_FILE_SIZE = 5 * 1024 * 1024; // Web3Forms limit is 5 MB per file
 
+  function wireForm(formId) {
+    var form = document.getElementById(formId);
+    if (!form) return;
 
-/* PAYMENT, EMAIL, VIDEO */
+    var status = form.querySelector('.form-status');
+    var button = form.querySelector('button[type="submit"]');
+    var fileInput = form.querySelector('input[type="file"]');
 
-function extras() {
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
 
-  const t = T[lang];
+      if (!form.checkValidity()) { form.reportValidity(); return; }
 
-  const mail = CONFIG.email
-    ? "mailto:" + CONFIG.email
-    : "";
-
-  const make = () => [
-    action(t.mailNow,mail),
-    action(t.callNow,CONFIG.videoCallUrl),
-    action(t.payNow,CONFIG.paymentUrl,true)
-  ];
-
-  $("#quick").replaceChildren(...make());
-
-  const [m,c,p] = make();
-
-  $("#mailBtn").replaceChildren(m);
-  $("#videoBtn").replaceChildren(c);
-  $("#payBtn").replaceChildren(p);
-
-  $("#mailAddr").textContent = CONFIG.email;
-
-  $("#vids").replaceChildren(
-    ...CONFIG.videos.map((src,index) => {
-
-      const box = el("div","","photo");
-
-      const name = t.vid + " " + (index+1);
-
-      if (/^https:\/\//.test(src)) {
-
-        box.append(
-          action(t.watch + " " + (index+1),src)
-        );
-
-      } else if (src) {
-
-        const video = el("video");
-
-        video.src = src;
-        video.controls = true;
-        video.preload = "metadata";
-        video.playsInline = true;
-        video.setAttribute("aria-label",name);
-
-        box.append(video);
-        box.classList.add("filled");
-
-      } else {
-
-        box.textContent = name;
-
+      if (fileInput && fileInput.files) {
+        for (var i = 0; i < fileInput.files.length; i++) {
+          if (fileInput.files[i].size > MAX_FILE_SIZE) {
+            status.textContent =
+              'File "' + fileInput.files[i].name + '" is over 5 MB. Please compress it.';
+            status.className = 'form-status error';
+            return;
+          }
+        }
       }
 
-      return box;
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      status.className = 'form-status pending';
 
-    })
-  );
-}
+      try {
+        var res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
 
+        var json = {};
+        try { json = await res.json(); } catch (_) {}
 
-/* WEBSITE RENDERING */
+        if (res.ok && json.success) {
+          form.reset();
+          status.textContent =
+            'Thank you! We received your request and will contact you shortly.';
+          status.className = 'form-status success';
+        } else {
+          throw new Error(json.message || 'Submission failed');
+        }
+      } catch (err) {
+        console.error('[form]', formId, err);
+        status.textContent =
+          'Something went wrong. Please call us directly at (555) 555-5555.';
+        status.className = 'form-status error';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
 
-function render() {
-
-  const t = T[lang];
-
-  document.documentElement.lang = t.html;
-
-  $$("[data-t]").forEach(element => {
-
-    const key = element.dataset.t;
-
-    if (t[key] !== undefined) {
-      element.textContent = t[key];
-    }
-
+  document.addEventListener('DOMContentLoaded', function () {
+    wireForm('priorityClubForm');
+    wireForm('estimateForm');
   });
-
-  photo(
-    $('[data-photo="hero"]'),
-    "hero",
-    "Verity"
-  );
-
-  cards();
-
-  extras();
-
-  $("#steps").replaceChildren(
-    ...t.steps.map(([heading,description]) => {
-
-      const li = el("li");
-
-      li.append(
-        el("h3",heading),
-        el("p",description)
-      );
-
-      return li;
-
-    })
-  );
-
-  $("#gallery").replaceChildren(
-    ...[1,2,3,4,5,6].map(number => {
-
-      const box = el("div","","photo");
-
-      photo(
-        box,
-        "work" + number,
-        t.workTitle + " " + number
-      );
-
-      return box;
-
-    })
-  );
-
-  pairs(
-    "#licenses",
-    Object.keys(t.lic).map(key => [
-      t.lic[key],
-      CONFIG.licenses[key] || t.pending
-    ])
-  );
-
-  pairs(
-    "#info",
-    [
-      [t.phone,CONFIG.phone],
-      [t.email,CONFIG.email],
-      [t.hours,CONFIG.hours],
-      [t.area,t.areaValue]
-    ].filter(row => row[1])
-  );
-
-  $("#faq").replaceChildren(
-    ...t.faq.map(([question,answer]) => {
-
-      const details = el("details");
-
-      details.append(
-        el("summary",question),
-        el("p",answer)
-      );
-
-      return details;
-
-    })
-  );
-
-  const heroPhone = $("#heroPhone");
-
-  heroPhone.replaceChildren();
-
-  if (CONFIG.phone) {
-
-    const link = el("a",CONFIG.phone);
-
-    link.href = "tel:" + CONFIG.phone.replace(/[^\d+]/g,"");
-
-    heroPhone.append(
-      t.call + ": ",
-      link
-    );
-
-  }
-
-  const serviceValue = $("#service").value;
-  const propertyValue = $("#ptype").value;
-
-  $("#service").replaceChildren(
-    new Option(t.choose,""),
-    ...SERVICES.map(([id]) =>
-      new Option(t.s[id][0],id)
-    )
-  );
-
-  $("#ptype").replaceChildren(
-    ...t.types.map((name,index) =>
-      new Option(name,String(index))
-    )
-  );
-
-  $("#service").value = serviceValue;
-  $("#ptype").value = propertyValue || "0";
-
-  $("#err").textContent = "";
-
-  $$(".langs [data-lang]").forEach(button => {
-
-    button.setAttribute(
-      "aria-pressed",
-      button.dataset.lang === lang
-    );
-
-  });
-
-}
-
-
-/* LANGUAGE BUTTONS */
-
-Object.keys(T).forEach(key => {
-
-  const button = el("button",T[key].label,"seg");
-
-  button.type = "button";
-  button.dataset.lang = key;
-  button.lang = T[key].html;
-
-  button.addEventListener("click",() => {
-
-    lang = key;
-
-    store.set(key);
-
-    render();
-
-  });
-
-  $("header .langs").append(button);
-
-});
-
-
-/* HOME / BUSINESS BUTTONS */
-
-$$("#audience button").forEach(button => {
-
-  button.addEventListener("click",() => {
-
-    audience = button.dataset.a;
-
-    cards();
-
-  });
-
-});
-
-
-/* ==========================================================
-   CUSTOMER REQUEST FORM
-   ========================================================== */
-
-const form = $("#form");
-
-
-/* DISPLAY SUCCESS AFTER FORM SUBMISSION */
-
-const params = new URLSearchParams(window.location.search);
-
-if (params.get("submitted") === "1") {
-
-  const result = $("#result");
-
-  result.hidden = false;
-
-  $("#resultText").textContent = T[lang].sent;
-
-  $("#summary").textContent =
-    "Your request was submitted successfully. Thank you for contacting Verity Multiservices.";
-
-  result.scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
-
-}
-
-
-/* PREVENT DUPLICATE SUBMISSION */
-
-let submitting = false;
-
-
-/* VALIDATION AND FORM SUBMISSION */
-
-form.addEventListener("submit",event => {
-
-  $("#err").textContent = "";
-
-  if (submitting) {
-    event.preventDefault();
-    return;
-  }
-
-
-  /* SPAM PROTECTION */
-
-  if ($("#website").value) {
-
-    event.preventDefault();
-
-    return;
-
-  }
-
-
-  /* REQUIRED FIELDS */
-
-  const name = $("#name").value.trim();
-  const phone = $("#phone").value.trim();
-  const email = $("#email").value.trim();
-  const service = $("#service").value;
-
-  if (
-    !name ||
-    !phone ||
-    !service ||
-    !$("#ok").checked
-  ) {
-
-    event.preventDefault();
-
-    $("#err").textContent = T[lang].errReq;
-
-    return;
-
-  }
-
-
-  /* EMAIL VALIDATION */
-
-  if (email && !$("#email").checkValidity()) {
-
-    event.preventDefault();
-
-    $("#err").textContent = T[lang].errEmail;
-
-    return;
-
-  }
-
-
-  /* ATTACHMENT SIZE VALIDATION */
-
-  const files = Array.from($("#attachments").files);
-
-  const totalSize = files.reduce(
-    (total,file) => total + file.size,
-    0
-  );
-
-  const maximumSize = 10 * 1024 * 1024;
-
-  if (totalSize > maximumSize) {
-
-    event.preventDefault();
-
-    $("#err").textContent =
-      "Attachments exceed 10 MB. Please select smaller files.";
-
-    return;
-
-  }
-
-
-  /* PREVENT EMPTY FILE SELECTION ERRORS */
-
-  const invalidFile = files.some(file => {
-
-    return !(
-      file.type.startsWith("image/") ||
-      file.type.startsWith("video/")
-    );
-
-  });
-
-  if (invalidFile) {
-
-    event.preventDefault();
-
-    $("#err").textContent =
-      "Please upload image or video files only.";
-
-    return;
-
-  }
-
-
-  /* DYNAMIC EMAIL SUBJECT */
-
-  $("#emailSubject").value =
-    "NEW QUOTE REQUEST | " +
-    name +
-    " | " +
-    phone;
-
-
-  /* ALLOW NORMAL FORM SUBMISSION */
-
-  submitting = true;
-
-  const button = $("#sendButton");
-
-  button.disabled = true;
-
-  button.textContent =
-    "Sending request...";
-
-  /*
-    IMPORTANT:
-    Do not call preventDefault() here.
-
-    FormSubmit receives the complete form using
-    multipart/form-data, including uploaded files.
-
-    The customer is redirected to the website
-    after submission through the _next field.
-  */
-
-});
-
-
-/* ==========================================================
-   COPY REQUEST DETAILS
-   ========================================================== */
-
-function getRequestSummary() {
-
-  const serviceText =
-    $("#service").selectedOptions[0]?.textContent || "";
-
-  const propertyText =
-    $("#ptype").selectedOptions[0]?.textContent || "";
-
-  return [
-    "VERITY MULTISERVICES MASSACHUSETTS",
-    "",
-    "CUSTOMER QUOTE REQUEST",
-    "",
-    "Name: " + $("#name").value,
-    "Phone: " + $("#phone").value,
-    "Email: " + $("#email").value,
-    "City or town: " + $("#town").value,
-    "Service: " + serviceText,
-    "Property: " + propertyText,
-    "",
-    "Project description:",
-    $("#msg").value,
-    "",
-    "Attachments: " +
-      ($("#attachments").files.length || "None")
-  ].join("\n");
-
-}
-
-
-/* COPY BUTTON */
-
-$("#copy").addEventListener("click",async () => {
-
-  try {
-
-    await navigator.clipboard.writeText(
-      getRequestSummary()
-    );
-
-    $("#copy").textContent = T[lang].copied;
-
-  } catch(error) {
-
-    $("#summary").textContent = getRequestSummary();
-
-    $("#summary").focus();
-
-  }
-
-});
-
-
-/* EMAIL REQUEST BUTTON */
-
-$("#mailReq").href =
-  "mailto:" +
-  CONFIG.email +
-  "?subject=" +
-  encodeURIComponent("Customer Quote Request") +
-  "&body=" +
-  encodeURIComponent(getRequestSummary());
-
-
-/* YEAR */
-
-$("#year").textContent = new Date().getFullYear();
-
-
-/* INITIALIZE WEBSITE */
-
-render();
-
+})();
 </script>
 
 </body>
