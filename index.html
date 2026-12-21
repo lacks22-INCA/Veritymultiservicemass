@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://veritymultiservicemass.com/">
 <meta property="og:url" content="https://veritymultiservicemass.com/">
 <meta property="og:title" content="Verity Multiservices Massachusetts">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 38 38%27%3E%3Crect width=%2738%27 height=%2738%27 rx=%278%27 fill=%27%230f3a63%27/%3E%3Cpath d=%27M8 10l11 19 11-19%27 fill=%27none%27 stroke=%27%23ffc21a%27 stroke-width=%275%27/%3E%3C/svg%3E">
 <title>Verity Multiservices Massachusetts</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..850&family=Public+Sans:wght@400;600;700&display=swap">
 <style>
@@ -101,10 +102,7 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <div><h1 data-t="h1"></h1><p data-t="sub"></p>
 <div class="actions"><a class="btn primary" href="#contact" data-t="cta"></a><a class="btn" href="#services" data-t="see"></a></div>
 <div class="quick" id="quick"></div><p id="heroPhone"></p></div>
-<div class="photo filled" data-photo="hero">
-  <img src="photos/Complete%20Home%20Improvement%20Services%20Collage.png"
-       alt="Verity Multiservice home improvement services">
-</div>
+<div class="photo" data-photo="hero"></div>
 </div></div>
 
 <section class="block" id="services"><div class="wrap">
@@ -169,10 +167,10 @@ const CONFIG = {
     insurance: ""       // insurer and policy number
   },
   photos: {             // save pictures in a "photos" folder with these names and they appear by themselves
-    hero: "photos/hero.jpg", plumbing: "photos/plumbing.jpg", roofing: "photos/roofing.jpg",
-    insulation: "photos/insulation.jpg", cleaning: "photos/cleaning.jpg", building: "photos/building.jpg",
-    work1: "photos/work1.jpg", work2: "photos/work2.jpg", work3: "photos/work3.jpg",
-    work4: "photos/work4.jpg", work5: "photos/work5.jpg", work6: "photos/work6.jpg"
+    hero: "photos/hero.png", plumbing: "photos/plumbing.png", roofing: "photos/roofing.png",
+    insulation: "photos/insulation.png", cleaning: "photos/cleaning.png", building: "photos/building.png",
+    work1: "photos/work1.png", work2: "photos/work2.png", work3: "photos/work3.png",
+    work4: "photos/work4.png", work5: "photos/work5.png", work6: "photos/work6.png"
   }
 };
 
@@ -287,7 +285,7 @@ function photo(box, key, label){
   box.replaceChildren(); box.classList.remove("filled");
   box.textContent = T[lang].photo + ": " + label;
   if (!CONFIG.photos[key]) return;
-  const i = el("img"); i.alt = label;
+  const i = el("img"); i.alt = label; i.decoding = "async";
   i.onload = () => { box.replaceChildren(i); box.classList.add("filled"); };  // the label stays if the file is missing
   i.src = CONFIG.photos[key];
 }
