@@ -302,6 +302,7 @@ privacy:"您提供的信息仅用于回复您的请求。请勿填写银行卡�
 /* ---------- Site code (no need to edit below to change text or details) ---------- */
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
+   $("#form").action = CONFIG.formEndpoint;
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const store = { get(){ try { return localStorage.getItem("lang"); } catch(e) { return null; } }, set(v){ try { localStorage.setItem("lang", v); } catch(e) {} } };
 let lang = store.get() || (navigator.language || "en").slice(0,2).toLowerCase();
