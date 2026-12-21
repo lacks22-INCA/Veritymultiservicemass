@@ -102,7 +102,7 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <div class="actions"><a class="btn primary" href="#contact" data-t="cta"></a><a class="btn" href="#services" data-t="see"></a></div>
 <div class="quick" id="quick"></div><p id="heroPhone"></p></div>
 <div class="photo filled" data-photo="hero">
-  <img src="photos/store-front.jpg" alt="Verity Multiservice storefront">
+  <img src="photos/Complete Home Improvement Services Collage.png" alt="Verity Multiservice storefront">
 </div>
 </div></div>
 
