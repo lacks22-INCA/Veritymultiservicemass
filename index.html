@@ -399,42 +399,30 @@ $("#form").addEventListener("submit", async ev => {
   if (v("email") && !$("#email").checkValidity()) { $("#err").textContent = t.errEmail; return; }
   const data = { name:v("name"), phone:v("phone"), email:v("email"), town:v("town"), service:T.en.s[v("service")][0], property:T.en.types[v("ptype")], language:T[lang].html, message:v("msg") };
   const summary = [[t.fName,data.name],[t.fPhone,data.phone],[t.fEmail,data.email],[t.fTown,data.town],[t.fService,t.s[v("service")][0]],[t.fType,t.types[v("ptype")]],[t.fMsg,data.message]].filter(r => r[1]).map(r => r.join(": ")).join("\n");
+
 let state = "ready";
 
-if (CONFIG.formEndpoint) {
-  const btn = $('#form [type="submit"]');
-  btn.disabled = true;
+// FormSubmit will receive the complete form,
+// including customer information and uploaded files.
+// Submission is handled by the browser using multipart/form-data.
 
-  try {
-    const fd = new FormData();
+const form = $("#form");
 
-    Object.entries(data).forEach(([key, value]) => {
-      fd.append(key, value || "");
-    });
+form.action = CONFIG.formEndpoint;
+form.method = "POST";
+form.enctype = "multipart/form-data";
 
-    fd.append("_subject", "New Estimate Request - Verity Multiservice");
-    fd.append("_captcha", "true");
-    fd.append("_template", "table");
+const subject = document.createElement("input");
+subject.type = "hidden";
+subject.name = "_subject";
+subject.value = "NEW QUOTE REQUEST - Verity Multiservice";
+form.appendChild(subject);
 
-    const response = await fetch(CONFIG.formEndpoint, {
-      method: "POST",
-      body: fd,
-      headers: {
-        "Accept": "application/json"
-      }
-    });
-
-    const result = await response.json();
-
-    state = response.ok && result.success ? "sent" : "failed";
-
-  } catch (error) {
-    console.error("Email submission error:", error);
-    state = "failed";
-  }
-
-  btn.disabled = false;
-}
+const template = document.createElement("input");
+template.type = "hidden";
+template.name = "_template";
+template.value = "table";
+form.appendChild(template);
   $("#resultText").textContent = t[state];
   $("#summary").textContent = state === "sent" ? "" : summary;
   $("#copy").hidden = state === "sent"; $("#copy").textContent = t.copy;
