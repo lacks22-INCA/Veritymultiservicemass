@@ -143,23 +143,36 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <label><span data-t="fEmail"></span><input id="email" name="Email" type="email" autocomplete="email" maxlength="120"></label>
 
 <label><span data-t="fTown"></span><input id="town" name="City or Town" autocomplete="address-level2" maxlength="80"></label>
+<label>
+  <span data-t="fService"></span>
+  <select id="service" required></select>
+</label>
 
-<label><span data-t="fService"></span><select id="service" name="Service Requested" required></select></label>
+<label>
+  <span data-t="fType"></span>
+  <select id="ptype"></select>
+</label>
 
-<label><span data-t="fType"></span><select id="ptype" name="Property Type"></select></label>
+<input type="hidden" id="serviceEmail" name="Service Requested">
+<input type="hidden" id="propertyEmail" name="Property Type">
 
 <label class="full"><span data-t="fMsg"></span><textarea id="msg" name="Project Description" rows="4" maxlength="1500"></textarea></label>
 
 <label class="full">
 <span>Upload Photos or Videos (Optional)</span>
-<input type="file" id="attachments" name="attachments" accept="image/*,video/*" multiple>
+<input
+  type="file"
+  id="attachments"
+  name="attachments"
+  accept="image/*,video/*"
+  multiple
+>
 <small>Attach pictures or videos of your project. Maximum combined size: 10 MB.</small>
 </label>
 
 <label class="check full"><input type="checkbox" id="ok" name="Consent" value="Yes" required><span data-t="consent"></span></label>
 
 <input class="hp" id="website" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <input type="hidden" name="_template" value="table">
 
 <button class="btn primary full" type="submit" data-t="send"></button>
 
@@ -393,6 +406,7 @@ $$("#audience button").forEach(b => b.addEventListener("click", () => { audience
 
 
 $("#form").addEventListener("submit", ev => {
+
   const form = $("#form");
   const v = id => $("#" + id).value.trim();
   const files = $("#attachments").files;
@@ -408,19 +422,20 @@ $("#form").addEventListener("submit", ev => {
   // Required information
   if (!v("name") || !v("phone") ||
       !v("service") || !$("#ok").checked) {
+
     ev.preventDefault();
     $("#err").textContent = T[lang].errReq;
     return;
   }
 
-  // Email validation
+  // Check email if provided
   if (v("email") && !$("#email").checkValidity()) {
     ev.preventDefault();
     $("#err").textContent = T[lang].errEmail;
     return;
   }
 
-  // Attachment size validation
+  // Check combined attachment size
   const totalSize = Array.from(files)
     .reduce((sum, file) => sum + file.size, 0);
 
@@ -431,34 +446,42 @@ $("#form").addEventListener("submit", ev => {
     return;
   }
 
-  // Dynamic email subject
-  let subject = form.querySelector('[name="_subject"]');
+  // Customer-readable service and property
+  $("#serviceEmail").value =
+    $("#service").selectedOptions[0]?.textContent || "";
 
-  if (!subject) {
-    subject = document.createElement("input");
-    subject.type = "hidden";
-    subject.name = "_subject";
-    form.appendChild(subject);
+  $("#propertyEmail").value =
+    $("#ptype").selectedOptions[0]?.textContent || "";
+
+  // Reply directly to the customer
+  let replyTo = form.querySelector('[name="_replyto"]');
+
+  if (!replyTo) {
+    replyTo = document.createElement("input");
+    replyTo.type = "hidden";
+    replyTo.name = "_replyto";
+    form.appendChild(replyTo);
   }
 
-  subject.value =
-    "NEW QUOTE | " + v("name") + " | " + v("phone");
+  replyTo.value = v("email");
 
-  // FormSubmit configuration
+  // Dynamic email subject
+  const subject = form.querySelector('[name="_subject"]');
+
+  subject.value =
+    "NEW QUOTE REQUEST | " + v("name") + " | " + v("phone");
+
+  // FormSubmit native submission
   form.action = CONFIG.formEndpoint;
   form.method = "POST";
   form.enctype = "multipart/form-data";
 
-  // Prevent double submission
-  const btn = form.querySelector('[type="submit"]');
-  btn.disabled = true;
+  // IMPORTANT:
+  // Do not call preventDefault() here.
+  // The browser must submit the actual files and form data.
+
 });
-$("#copy").addEventListener("click", () => {
-  navigator.clipboard.writeText($("#summary").textContent)
-    .then(() => $("#copy").textContent = T[lang].copied)
-    .catch(() => getSelection().selectAllChildren($("#summary")));
-});
-$("#year").textContent = new Date().getFullYear();
+   $("#year").textContent = new Date().getFullYear();
 render();
 </script>
 </body>
