@@ -390,46 +390,67 @@ Object.keys(T).forEach(k => {
 });
 $$("#audience button").forEach(b => b.addEventListener("click", () => { audience = b.dataset.a; cards(); }));
 
-$("#form").addEventListener("submit", async ev => {
-  ev.preventDefault();
-  const t = T[lang], v = id => $("#"+id).value.trim();
-  $("#result").hidden = true; $("#err").textContent = "";
-  if ($("#website").value) return;  // spam trap: real visitors leave this empty
-  if (!v("name") || !v("phone") || !v("service") || !$("#ok").checked) { $("#err").textContent = t.errReq; return; }
-  if (v("email") && !$("#email").checkValidity()) { $("#err").textContent = t.errEmail; return; }
-  const data = { name:v("name"), phone:v("phone"), email:v("email"), town:v("town"), service:T.en.s[v("service")][0], property:T.en.types[v("ptype")], language:T[lang].html, message:v("msg") };
-  const summary = [[t.fName,data.name],[t.fPhone,data.phone],[t.fEmail,data.email],[t.fTown,data.town],[t.fService,t.s[v("service")][0]],[t.fType,t.types[v("ptype")]],[t.fMsg,data.message]].filter(r => r[1]).map(r => r.join(": ")).join("\n");
 
-let state = "ready";
+$("#form").addEventListener("submit", ev => {
+  const form = $("#form");
+  const v = id => $("#" + id).value.trim();
+  const files = $("#attachments").files;
 
-// FormSubmit will receive the complete form,
-// including customer information and uploaded files.
-// Submission is handled by the browser using multipart/form-data.
+  $("#err").textContent = "";
 
-const form = $("#form");
+  // Spam protection
+  if ($("#website").value) {
+    ev.preventDefault();
+    return;
+  }
 
-form.action = CONFIG.formEndpoint;
-form.method = "POST";
-form.enctype = "multipart/form-data";
+  // Required information
+  if (!v("name") || !v("phone") ||
+      !v("service") || !$("#ok").checked) {
+    ev.preventDefault();
+    $("#err").textContent = T[lang].errReq;
+    return;
+  }
 
-const subject = document.createElement("input");
-subject.type = "hidden";
-subject.name = "_subject";
-subject.value = "NEW QUOTE REQUEST - Verity Multiservice";
-form.appendChild(subject);
+  // Email validation
+  if (v("email") && !$("#email").checkValidity()) {
+    ev.preventDefault();
+    $("#err").textContent = T[lang].errEmail;
+    return;
+  }
 
-const template = document.createElement("input");
-template.type = "hidden";
-template.name = "_template";
-template.value = "table";
-form.appendChild(template);
-  $("#resultText").textContent = t[state];
-  $("#summary").textContent = state === "sent" ? "" : summary;
-  $("#copy").hidden = state === "sent"; $("#copy").textContent = t.copy;
-  $("#mailReq").hidden = state === "sent" || !CONFIG.email;
-  $("#mailReq").href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Estimate request: " + data.service) + "&body=" + encodeURIComponent(summary);
-  $("#result").hidden = false;
-  if (state === "sent") $("#form").reset();
+  // Attachment size validation
+  const totalSize = Array.from(files)
+    .reduce((sum, file) => sum + file.size, 0);
+
+  if (totalSize > 10 * 1024 * 1024) {
+    ev.preventDefault();
+    $("#err").textContent =
+      "Attachments exceed 10 MB. Please select smaller files.";
+    return;
+  }
+
+  // Dynamic email subject
+  let subject = form.querySelector('[name="_subject"]');
+
+  if (!subject) {
+    subject = document.createElement("input");
+    subject.type = "hidden";
+    subject.name = "_subject";
+    form.appendChild(subject);
+  }
+
+  subject.value =
+    "NEW QUOTE | " + v("name") + " | " + v("phone");
+
+  // FormSubmit configuration
+  form.action = CONFIG.formEndpoint;
+  form.method = "POST";
+  form.enctype = "multipart/form-data";
+
+  // Prevent double submission
+  const btn = form.querySelector('[type="submit"]');
+  btn.disabled = true;
 });
 $("#copy").addEventListener("click", () => {
   navigator.clipboard.writeText($("#summary").textContent)
