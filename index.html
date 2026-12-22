@@ -122,7 +122,35 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <div class="tile"><h3 data-t="callTitle"></h3><p data-t="callSub"></p><div id="videoBtn"></div></div>
 <div class="tile"><h3 data-t="mailTitle"></h3><p data-t="mailSub"></p><p class="addr" id="mailAddr"></p><div id="mailBtn"></div></div>
 </div></div></section>
+<section class="block" id="club"><div class="wrap two">
+<div><h2>Verity Priority Club</h2><p style="margin-top:.6rem">Leave your details and our team will contact you about the club.</p></div>
 
+<form id="clubForm" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New Priority Club Sign-up">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next">
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<label><span data-t="fName"></span><input name="Customer Name" autocomplete="name"></label>
+<label><span data-t="fPhone"></span><input name="Phone" type="tel" autocomplete="tel"></label>
+<label><span data-t="fEmail"></span><input name="email" type="email" autocomplete="email"></label>
+<label><span data-t="fTown"></span><input name="City or Town" autocomplete="address-level2"></label>
+<label class="full"><span data-t="fMsg"></span><textarea name="Message" rows="4"></textarea></label>
+
+<div class="full">
+<span>Upload Photos, Videos or Documents (Optional)</span>
+<input type="file" name="attachment1" accept="image/*,video/*,.pdf,.doc,.docx">
+<input type="file" name="attachment2" accept="image/*,video/*,.pdf,.doc,.docx">
+<input type="file" name="attachment3" accept="image/*,video/*,.pdf,.doc,.docx">
+<small>Maximum combined size: 10 MB.</small>
+</div>
+
+<label class="check full"><input type="checkbox" name="Consent" value="Yes"><span data-t="consent"></span></label>
+<button class="btn primary full" type="submit" data-t="send"></button>
+<p class="full note" role="status"></p>
+</form>
+</div></section>
 <section class="block" id="safety"><div class="wrap two">
 <div><h2 data-t="safeTitle"></h2><p data-t="safeSub" style="margin-top:.6rem"></p><dl id="licenses"></dl><p class="warn" data-t="emergency" style="margin-top:1.25rem"></p></div>
 <div><h2 data-t="faqTitle"></h2><div id="faq"></div></div>
