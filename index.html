@@ -132,59 +132,34 @@ footer .wrap{padding-block:2rem;color:var(--muted);font-size:.92rem;display:grid
 <div><h2 data-t="contactTitle"></h2><p data-t="contactSub" style="margin-top:.6rem"></p><dl id="info"></dl></div>
 
 <form id="form" method="POST" enctype="multipart/form-data">
-
 <input type="hidden" name="_subject" value="New Quote Request - Verity Multiservices">
 <input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next">
 
-<label><span data-t="fName"></span><input id="name" name="Customer Name" autocomplete="name" required maxlength="80"></label>
-
-<label><span data-t="fPhone"></span><input id="phone" name="Phone" type="tel" autocomplete="tel" required maxlength="30"></label>
-
-<label><span data-t="fEmail"></span><input id="email" name="Email" type="email" autocomplete="email" maxlength="120"></label>
-
+<label><span data-t="fName"></span><input id="name" name="Customer Name" autocomplete="name" maxlength="80"></label>
+<label><span data-t="fPhone"></span><input id="phone" name="Phone" type="tel" autocomplete="tel" maxlength="30"></label>
+<label><span data-t="fEmail"></span><input id="email" name="email" type="email" autocomplete="email" maxlength="120"></label>
 <label><span data-t="fTown"></span><input id="town" name="City or Town" autocomplete="address-level2" maxlength="80"></label>
-<label>
-  <span data-t="fService"></span>
-  <select id="service" required></select>
-</label>
-
-<label>
-  <span data-t="fType"></span>
-  <select id="ptype"></select>
-</label>
-
+<label><span data-t="fService"></span><select id="service"></select></label>
+<label><span data-t="fType"></span><select id="ptype"></select></label>
 <input type="hidden" id="serviceEmail" name="Service Requested">
 <input type="hidden" id="propertyEmail" name="Property Type">
-
 <label class="full"><span data-t="fMsg"></span><textarea id="msg" name="Project Description" rows="4" maxlength="1500"></textarea></label>
 
-<label class="full">
-<span>Upload Photos or Videos (Optional)</span>
-<input
-  type="file"
-  id="attachments"
-  name="attachments"
-  accept="image/*,video/*"
-  multiple
->
-<small>Attach pictures or videos of your project. Maximum combined size: 10 MB.</small>
-</label>
-
-<label class="check full"><input type="checkbox" id="ok" name="Consent" value="Yes" required><span data-t="consent"></span></label>
-
-<input class="hp" id="website" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-<button class="btn primary full" type="submit" data-t="send"></button>
-
-<p class="full" id="err" role="alert"></p>
-
-<div id="result" hidden role="status">
-<p id="resultText"></p>
-<pre id="summary"></pre>
-<a class="btn primary" id="mailReq" data-t="mailReq"></a>
-<button type="button" class="btn" id="copy" data-t="copy"></button>
+<div class="full">
+<span>Upload Photos, Videos or Documents (Optional)</span>
+<input type="file" name="attachment1" accept="image/*,video/*,.pdf,.doc,.docx">
+<input type="file" name="attachment2" accept="image/*,video/*,.pdf,.doc,.docx">
+<input type="file" name="attachment3" accept="image/*,video/*,.pdf,.doc,.docx">
+<small>Maximum combined size: 10 MB.</small>
 </div>
 
+<label class="check full"><input type="checkbox" id="ok" name="Consent" value="Yes"><span data-t="consent"></span></label>
+<input class="hp" id="website" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn primary full" type="submit" data-t="send"></button>
+<p class="full" id="err" role="alert"></p>
+<div id="result" hidden></div>
 </form>
 </div></section>
 <footer><div class="wrap"><p><strong>Verity Multiservices Massachusetts</strong></p><p data-t="privacy"></p><p>© <span id="year"></span> Verity Multiservices Massachusetts</p></div></footer>
