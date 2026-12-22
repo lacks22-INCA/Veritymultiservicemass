@@ -408,81 +408,36 @@ Object.keys(T).forEach(k => {
 $$("#audience button").forEach(b => b.addEventListener("click", () => { audience = b.dataset.a; cards(); }));
 
 
-$("#form").addEventListener("submit", ev => {
-
-  const form = $("#form");
-  const v = id => $("#" + id).value.trim();
-  const files = $("#attachments").files;
-
-  $("#err").textContent = "";
-
-  // Spam protection
-  if ($("#website").value) {
-    ev.preventDefault();
-    return;
-  }
-
-  // Required information
-  if (!v("name") || !v("phone") ||
-      !v("service") || !$("#ok").checked) {
-
-    ev.preventDefault();
-    $("#err").textContent = T[lang].errReq;
-    return;
-  }
-
-  // Check email if provided
-  if (v("email") && !$("#email").checkValidity()) {
-    ev.preventDefault();
-    $("#err").textContent = T[lang].errEmail;
-    return;
-  }
-
-  // Check combined attachment size
-  const totalSize = Array.from(files)
-    .reduce((sum, file) => sum + file.size, 0);
-
-  if (totalSize > 10 * 1024 * 1024) {
-    ev.preventDefault();
-    $("#err").textContent =
-      "Attachments exceed 10 MB. Please select smaller files.";
-    return;
-  }
-
-  // Customer-readable service and property
-  $("#serviceEmail").value =
-    $("#service").selectedOptions[0]?.textContent || "";
-
-  $("#propertyEmail").value =
-    $("#ptype").selectedOptions[0]?.textContent || "";
-
-  // Reply directly to the customer
-  let replyTo = form.querySelector('[name="_replyto"]');
-
-  if (!replyTo) {
-    replyTo = document.createElement("input");
-    replyTo.type = "hidden";
-    replyTo.name = "_replyto";
-    form.appendChild(replyTo);
-  }
-
-  replyTo.value = v("email");
-
-  // Dynamic email subject
-  const subject = form.querySelector('[name="_subject"]');
-
-  subject.value =
-    "NEW QUOTE REQUEST | " + v("name") + " | " + v("phone");
-
-  // FormSubmit native submission
+// Sends both forms straight to the company email
+$$("#form, #clubForm").forEach(form => {
+  const quote = form.id === "form";
+  const note = form.querySelector('[role="alert"], .note');
   form.action = CONFIG.formEndpoint;
-  form.method = "POST";
-  form.enctype = "multipart/form-data";
+  form.noValidate = true;
 
-  // IMPORTANT:
-  // Do not call preventDefault() here.
-  // The browser must submit the actual files and form data.
+  form.addEventListener("submit", ev => {
+    const size = [...form.querySelectorAll('input[type="file"]')]
+      .reduce((sum, i) => sum + [...i.files].reduce((n, f) => n + f.size, 0), 0);
+    if (size > 10 * 1024 * 1024) {
+      ev.preventDefault();
+      note.textContent = "Attachments exceed 10 MB. Please select smaller files.";
+      return;
+    }
+    if (quote) {
+      const id = $("#service").value;
+      $("#serviceEmail").value = id ? T.en.s[id][0] : "Not selected";
+      $("#propertyEmail").value = T.en.types[$("#ptype").value] || "";
+    }
+    const who = [...form.querySelectorAll('[name="Customer Name"], [name="Phone"]')]
+      .map(i => i.value.trim()).filter(Boolean).join(" | ");
+    form.elements["_subject"].value = (quote ? "NEW QUOTE REQUEST" : "NEW PRIORITY CLUB SIGN-UP") + " | " + who;
+    form.elements["_next"].value = location.origin + location.pathname +
+      (quote ? "?sent=quote#contact" : "?sent=club#club");
+  });
 
+  // Thank-you message after sending
+  if (new URLSearchParams(location.search).get("sent") === (quote ? "quote" : "club"))
+    setTimeout(() => { note.textContent = T[lang].sent; });
 });
    $("#year").textContent = new Date().getFullYear();
 render();
